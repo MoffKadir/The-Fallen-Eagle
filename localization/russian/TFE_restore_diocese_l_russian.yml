@@ -1,0 +1,3 @@
+﻿l_russian:
+ TFE_restore_diocese_no_high_tier_vassals_tt:0 "No vassal within the diocesan region holds a title equal to or above the tier of a [kingdom|E], excluding the realm head"
+ TFE_restore_diocese_roman_imperial_gov_tt:0 "All direct vassals holding a county in the diocesan region operate under the [roman_imperial_government|E], excluding [tribal_government|E] vassals"

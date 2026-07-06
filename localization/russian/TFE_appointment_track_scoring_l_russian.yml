@@ -1,0 +1,3 @@
+﻿l_russian:
+ tfe_governor_track_level_desc: "[GetTrait('governor').GetName( GetNullCharacter )] lifestyle track level"
+ tfe_commander_track_level_desc: "[GetTrait('commander').GetName( GetNullCharacter )] career track level"

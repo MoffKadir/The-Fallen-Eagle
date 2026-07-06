@@ -1,0 +1,7 @@
+﻿l_russian:
+ tfe_return_to_canonical_capital_decision:0 "Return Court to Diocesan Capital"
+ tfe_return_to_canonical_capital_decision_desc:0 "The praeses holding the canonical seat of your diocese is a direct vassal — reclaim the capital duchy and its capital county from them, granting them your current capital duchy and county in exchange. The court relocates to the historical capital."
+ tfe_return_to_canonical_capital_decision_tooltip:0 "Swap your held duchy and capital county with the praeses currently holding the diocesan capital."
+ tfe_return_to_canonical_capital_decision_confirm:0 "It shall be done."
+ tfe_return_to_canonical_capital_decision_duchy_tt:0 "The canonical capital duchy of your diocese is held by one of your direct vassals"
+ tfe_return_to_canonical_capital_decision_county_tt:0 "That same vassal also holds the canonical capital county"

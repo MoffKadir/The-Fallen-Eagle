@@ -1,0 +1,68 @@
+﻿l_russian:
+ # Diocese loyalty breakdown panel in the landed title window.
+
+ TFE_DIOCESE_LOYALTY_HEADER:0 "Diocese Loyalty"
+ game_concept_tfe_diocese_loyalty:0 "Diocese Loyalty"
+ game_concept_tfe_diocese_loyalty_desc:0 "How the diocese collectively feels about the Augustus — combining the opinions of the vicar, praeses, and field army with the Augustus's standing and external conditions.\n\nLevels:\n- #color_dark_green Loyal#! +30 and above\n- #color_green Aligned#! 0 to +30\n- #color_yellow Wavering#! -30 to 0\n- #color_light_red Restive#! -60 to -30\n- #color_red Discontent#! -90 to -60\n- #X Seething#! below -90"
+ TFE_DIOCESE_LOYALTY_INLINE_LABEL_VALUE:0 "[tfe_diocese_loyalty|E]: [TitleViewWindow.GetTitle.MakeScope.ScriptValue('tfe_diocese_loyalty_display_value')|0]"
+
+ # Bucket-colored variants — selected by visible= gates in window_title.gui.
+ # Using CK3's named #color_* codes which are reliable across patches.
+ # |0 (no sign-modifier) avoids the auto green/red coloring that |+0 forces.
+ TFE_DIOCESE_LOYALTY_LINE_LOYAL:0 "[tfe_diocese_loyalty|E]: #color_dark_green +[TitleViewWindow.GetTitle.MakeScope.ScriptValue('tfe_diocese_loyalty_display_value')|0]#!"
+ TFE_DIOCESE_LOYALTY_LINE_ALIGNED:0 "[tfe_diocese_loyalty|E]: #color_green +[TitleViewWindow.GetTitle.MakeScope.ScriptValue('tfe_diocese_loyalty_display_value')|0]#!"
+ TFE_DIOCESE_LOYALTY_LINE_WAVERING:0 "[tfe_diocese_loyalty|E]: #color_yellow [TitleViewWindow.GetTitle.MakeScope.ScriptValue('tfe_diocese_loyalty_display_value')|0]#!"
+ TFE_DIOCESE_LOYALTY_LINE_RESTIVE:0 "[tfe_diocese_loyalty|E]: #color_light_red [TitleViewWindow.GetTitle.MakeScope.ScriptValue('tfe_diocese_loyalty_display_value')|0]#!"
+ TFE_DIOCESE_LOYALTY_LINE_DISCONTENT:0 "[tfe_diocese_loyalty|E]: #color_red [TitleViewWindow.GetTitle.MakeScope.ScriptValue('tfe_diocese_loyalty_display_value')|0]#!"
+ TFE_DIOCESE_LOYALTY_LINE_SEETHING:0 "[tfe_diocese_loyalty|E]: #X [TitleViewWindow.GetTitle.MakeScope.ScriptValue('tfe_diocese_loyalty_display_value')|0]#!"
+
+ # Component labels — concept links so hovering shows the explanation tooltip.
+ tfe_affection_e1_personal_loyalty:0 "[tfe_affection_personal_loyalty|E]"
+ tfe_affection_e2_imperial_prestige:0 "[tfe_affection_imperial_prestige|E]"
+ tfe_affection_e3_imperial_legitimacy:0 "[tfe_affection_imperial_legitimacy|E]"
+ tfe_affection_e4_personal_authority:0 "[tfe_affection_personal_authority|E]"
+ tfe_affection_e5_war_record:0 "[tfe_affection_war_record|E]"
+ tfe_affection_e6_provincial_officers:0 "[tfe_affection_provincial_officers|E]"
+ tfe_affection_e7_field_army:0 "[tfe_affection_field_army|E]"
+ tfe_affection_e7a_general:0 "[tfe_affection_general|E]"
+ tfe_affection_e7b_duces:0 "[tfe_affection_duces|E]"
+ tfe_affection_distance:0 "[tfe_affection_distance|E]"
+ tfe_affection_treasury:0 "[tfe_affection_treasury|E]"
+ tfe_affection_dread:0 "[tfe_affection_dread|E]"
+
+ # Game concept names + qualitative descriptions, ≤2 sentences each.
+ game_concept_tfe_affection_personal_loyalty:0 "Opinion of vicar"
+ game_concept_tfe_affection_personal_loyalty_desc:0 "The vicar's personal opinion of the Augustus. The single largest source of variance — court politics, gifts, marriages, and personality clashes all funnel through this channel."
+
+ game_concept_tfe_affection_provincial_officers:0 "Opinion of praeses"
+ game_concept_tfe_affection_provincial_officers_desc:0 "Collective opinion of the diocese's civilian governors toward the Augustus. Praeses are the day-to-day eyes and ears of the diocese — their disposition reflects how administration on the ground feels about the regime."
+
+ game_concept_tfe_affection_general:0 "Opinion of field army general"
+ game_concept_tfe_affection_general_desc:0 "The deployed field army general's opinion of the Augustus. Under entrenched regency, the general's true loyalty leans toward the regent more than the nominal Augustus."
+
+ game_concept_tfe_affection_duces:0 "Opinion of border duces"
+ game_concept_tfe_affection_duces_desc:0 "Combined disposition of the border duces stationed in the diocese. They hold the legions in the field — their attitude can tip a diocese from grudging compliance to open revolt."
+
+ game_concept_tfe_affection_imperial_prestige:0 "Imperial prestige"
+ game_concept_tfe_affection_imperial_prestige_desc:0 "The Augustus's prestige level. Storied Augusti command loyalty; weak ones see vicars quietly contemplate alternatives."
+
+ game_concept_tfe_affection_imperial_legitimacy:0 "Imperial legitimacy"
+ game_concept_tfe_affection_imperial_legitimacy_desc:0 "The Augustus's legitimacy level. A properly invested Augustus is an easier overlord to serve than a contested or usurper claimant."
+
+ game_concept_tfe_affection_personal_authority:0 "Imperial authority"
+ game_concept_tfe_affection_personal_authority_desc:0 "The Augustus's personal political weight — senior Augusti carry natural authority, while usurpers are perpetually distrusted by the provinces."
+
+ game_concept_tfe_affection_war_record:0 "Recent war record"
+ game_concept_tfe_affection_war_record_desc:0 "Living memory of the Augustus's recent victories and defeats. A victorious Augustus is obeyed without question; one whose legions have just been routed sees vicars start to reassess."
+
+ game_concept_tfe_affection_treasury:0 "Imperial treasury"
+ game_concept_tfe_affection_treasury_desc:0 "Applied when the Augustus's coffers run dry. A bankrupt Augustus cannot pay the legions or fund the provinces, and the diocese notices within months."
+
+ game_concept_tfe_affection_dread:0 "Imperial dread"
+ game_concept_tfe_affection_dread_desc:0 "How feared the Augustus is. A dreaded Augustus cows even unhappy vicars into compliance — the empire's blunt instrument when affection runs dry."
+
+ game_concept_tfe_affection_distance:0 "Distance from imperial capital"
+ game_concept_tfe_affection_distance_desc:0 "Geographic distance between the diocese capital and the Augustus's own capital. Far-flung dioceses always feel some neglect, but the drag is gentle — never enough to block defection on its own."
+
+ game_concept_tfe_affection_field_army:0 "Field army standing"
+ game_concept_tfe_affection_field_army_desc:0 "Combined disposition of the local field army — the general plus the border duces. Shown as two separate breakdown rows for clarity."

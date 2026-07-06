@@ -1,0 +1,3 @@
+﻿l_english:
+ TFE_BOOKMARK_SUBHEADING_MINISTER: "[BookmarkCharacter.GetTitleName]"
+ TFE_BOOKMARK_SUBHEADING_MILITARY: "Field General of [BookmarkCharacter.GetTitleName]"

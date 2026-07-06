@@ -1,0 +1,5 @@
+﻿l_russian:
+ tfe_diocese_relocate_picker_title:0 "Move the Imperial Court"
+ tfe_diocese_relocate_picker_desc:0 "Choose a diocese for the new imperial capital. The court, bureaucracy, and army will follow Our standard to the new seat. The displaced vicar will relocate within their own diocese to make room for Us."
+ tfe_diocese_relocate_picker_option:0 "Relocate Here"
+ tfe_diocese_relocate_picker_cancel:0 "Cancel"

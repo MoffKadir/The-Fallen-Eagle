@@ -1,0 +1,135 @@
+﻿l_russian:
+ # Dynamic Augustus title name — resolves at create_dynamic_title time
+ # via [coup_diocese.GetAdjective] (the kingdom-tier diocese where the
+ # acclamation occurred). E.g. Comes Britanniae's acclamation produces
+ # "Britanno Roman Empire" / "Britanno-Roman" adjective form.
+ TFE_AUGUSTUS_DYNAMIC_NAME:0 "[coup_diocese.GetAdjective] Roman Empire"
+ TFE_AUGUSTUS_DYNAMIC_ADJ:0 "[coup_diocese.GetAdjective] Roman"
+ # Fallback when diocese resolution fails (no military command title found).
+ TFE_AUGUSTUS_GENERIC:0 "Roman Empire"
+ TFE_AUGUSTUS_GENERIC_ADJ:0 "Roman"
+
+ # Consolidated acclamation notification — replaces the per-step toast flood.
+ # Shown only to the player who became Augustus. The dynamic title's name was
+ # cached via set_title_name_dynamic at creation time, so [new_title.GetNameNoTier]
+ # resolves to e.g. "Britannian Roman Empire" / "Gallian Roman Empire".
+ TFE_AUGUSTUS_ACCLAIMED_NOTIFICATION_TITLE:0 "Acclaimed Augustus"
+ TFE_AUGUSTUS_ACCLAIMED_NOTIFICATION_DESC:0 "The armies have hailed [new_augustus.GetTitledFirstName] as Augustus of the [new_title.GetNameNoTier]. The purple is yours, and it will certainly be recognized by the Senior Augustus"
+
+ # Loyalist army spawned on acclamation
+ TFE_ACCLAMATION_LOYALIST_ARMY_NAME:0 "Loyalist Army"
+
+ # Usurper trait applied on acclamation, stripped on Senior recognition.
+ trait_usurper:0 "Usurper"
+ trait_usurper_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] has claimed the purple without official Imperial recognition, and now stands as a mere usurper."
+
+ # Debug decision — fires the diocese defection event chain. Gated by debug_only = yes; only visible in -debug_mode.
+
+ tfe_debug_defect_decision:0 "DEBUG Defect to a Rival Augustus"
+ tfe_debug_defect_decision_desc:0 "Event test"
+ tfe_debug_defect_decision_tooltip:0 "gildo moment"
+ tfe_debug_defect_decision_confirm:0 "Defect!"
+
+ # Self-acclaim Augustus ambition decision (player-only).
+
+ tfe_self_acclaim_augustus_decision:0 "Claim the Purple"
+ tfe_self_acclaim_augustus_decision_desc:0 "It is no secret that the people are unsatisfied with the reign of the current [augustus|E], but the time has come to end their reign of terror, the exploitation of the masses, and corrupt handling of the treasury! But who better to lead the Empire into the future... but me!"
+ tfe_self_acclaim_augustus_decision_tooltip:0 "The time has come!"
+ tfe_self_acclaim_augustus_decision_confirm:0 "Historia nomen meum memoria tenebit."
+
+ # Custom tooltips for the strict self-acclaim composite trigger
+ #the auto-generated clause text from any_held_title nesting + diarchy parameter checks is unreadable in 1.19, so we wrap with clean loc.
+
+ tfe_self_acclaim_held_command_tt: "You must hold a [kingdom|E]-[tfe_title_tier|E] [tfe_field_army_command|E]."
+ tfe_self_acclaim_not_augustus_tt: "You are not already an [augustus|E]."
+ tfe_self_acclaim_not_regent_bound_tt: "You must not currently be bound by an entrenched regency."
+
+ # Game concept tooltips for the strict self-acclaim trigger.
+ game_concept_tfe_field_army_command:0 "Field-Army Command"
+ game_concept_tfe_field_army_command_desc:0 "A [kingdom|E]-tier military command title held by a Magister Militum or Comes, the regional field army of a Roman diocese. Appointed by the [augustus|E], the command stands distinct from the civil diocesan vicariate and follows the appointment-succession line, transferring to whichever character the Augustus designates."
+ game_concept_tfe_dux:0 "Border-Army Command"
+ game_concept_tfe_dux_desc:0 "A [duchy|E]-tier military command title — the Roman frontier general responsible for a border garrison. Appointed by the [augustus|E] and held distinct from any civilian diocesan vicariate; a successful Dux is the natural promotion candidate to lead a regional [field_army_command|E]."
+ game_concept_tfe_title_tier:0 "Tier"
+ game_concept_tfe_title_tier_desc:0 "The level of a landed title in the feudal hierarchy: from highest to lowest - [empire|E], [kingdom|E], [duchy|E], [county|E], and barony."
+
+ # Diocese cascade defection event (vicar swears fealty to a rival Augustus).
+ tfe_diocese_cascade.0001.t:0 "Questionable Loyalty"
+ # Multi-stage chain follow-up event titles.
+ tfe_diocese_cascade.0001.desc:0 "It is clear that I perhaps have not been very satisfied with [current_augustus.GetName]'s rule, rumors are spreading of a possible defection to [rival_E_best.GetName]. That possibility has been tempting me as of late, [rival_E_best.GetName] is seemingly open to the idea, as well as our prases and the Magister Militum stationed in our lands.\nThe final decision, however, rests in my hands."
+ tfe_diocese_cascade.0001.a:0 "We shall swear fealty to [rival_E_best.GetFirstName]."
+ tfe_diocese_cascade.0001.b:0 "Nonsense! My loyalty rests with [current_augustus.GetFirstName]."
+ tfe_diocese_cascade.0001.b.tt:0 "#N [tfe_diocese.GetName] will not be eligible to defect again for 10 years."
+
+ tfe_diocese_cascade.0010.t:0 "Defection!"
+ tfe_diocese_cascade.0010.desc:0 "My envoys bring the news to me: [tfe_defecting_vicar.GetName] has defected to [tfe_rival_augustus.GetName]! This is outrageous! How could [tfe_rival_augustus.GetName] accept such a proposal without consulting me first?"
+ tfe_diocese_cascade.0010.a:0 "So be it."
+ tfe_diocese_cascade.0010.b:0 "Preposterous! Demand the province's return immediately!"
+ tfe_diocese_cascade.0010.b.tt:0 "Demands [tfe_diocese.GetName] back. if they refuse, we will be granted a [pressed_claim|E]."
+
+ tfe_diocese_cascade.0011.opening:0 "To the treacherous [ROOT.GetCharacter.GetFirstNameNoTooltip],"
+ tfe_diocese_cascade.0011.desc:0 "I have heard that you have in fact willingly taken in the province of [tfe_diocese.GetName] and all of it's armies, but for the sake of peace and stability of the Empire, I hereby demand the full return of the province. Effective immediately, or risk face military action, after all, it is my rightful province."
+ tfe_diocese_cascade.0011.a:0 "It isn't worth risking war over such a petty dispute."
+ tfe_diocese_cascade.0011.b:0 "Tell [tfe_former_augustus.GetHerHim] to be quiet."
+ tfe_diocese_cascade.0011.b.tt:0 "[tfe_former_augustus.GetFirstName] will gain a [pressed_claim|E] on [tfe_diocese.GetName]."
+
+ tfe_diocese_cascade.0012.opening:0 "Greetings, [ROOT.GetCharacter.GetFirstNameNoTooltip],"
+ tfe_diocese_cascade.0012.desc:0 "I formally apologize for my erratic behavior, I should have expected your negative response to the whole affair, therefore I shall return the entirety of the province of [tfe_diocese.GetName] and it's armies to your sphere."
+ tfe_diocese_cascade.0012.a:0 "Just so."
+
+ tfe_diocese_cascade.0013.opening:0 "Greetings, [ROOT.GetCharacter.GetFirstNameNoTooltip],"
+ tfe_diocese_cascade.0013.desc:0 "I understand your worries, however I firmly believe that [tfe_diocese.GetName] is in better hands now, don't worry, I will treat it well, better than you ever could."
+ tfe_diocese_cascade.0013.a:0 "This is unacceptable!"
+
+ tfe_diocese_cascade.0020.t:0 "Defection?"
+ tfe_diocese_cascade.0020.desc:0 "A letter from [tfe_defecting_vicar.GetName] arrives informing me of [tfe_defecting_vicar.GetHerHis] intentions to swear fealty to me, offering to bring the armies and lands of all [tfe_diocese.GetName]."
+ tfe_diocese_cascade.0020.a:0 "Welcome them!"
+ tfe_diocese_cascade.0020.b:0 "Welcome them with gifts and honors!"
+ tfe_diocese_cascade.0020.c:0 "Why would I take in a potentially disloyal subject?"
+
+ tfe_opinion_diocese_usurper:0 "Usurped Our Diocese"
+ tfe_opinion_diocese_traitor:0 "Betrayed Us"
+ tfe_welcomed_defector_opinion:0 "Welcomed Our Defection"
+ tfe_rewarded_defector_opinion:0 "Rewarded Our Loyalty"
+ tfe_distrusted_defector_opinion:0 "Questioned Our Loyalty"
+ tfe_returned_diocese_opinion:0 "Returned Our Diocese"
+ tfe_returned_against_my_will:0 "Returned Me Against My Will"
+
+ # Acclamation event chain. Fires when the diocese cascade
+ # driver's Path B resolves: the local field-army general is acclaimed
+ # Augustus by the diocesan vicar + their prases + the army.
+ tfe_diocese_cascade.0002.t:0 "Imperial Acclamation!"
+ tfe_diocese_cascade.0002.desc:0 "My soldiers stand before me, shields lifted, voices joined. #italic \"Ave [ROOT.GetCharacter.GetFirstNameNoTooltip] Augustus!\" they shout. Me? An [augustus|E]? Such an opportunity to be seen alongside the mighty and the great is tempting, but is it wise?."
+ tfe_diocese_cascade.0002.a:0 "At last!"
+ tfe_diocese_cascade.0002.a.tt:0 "Spawn a new Augustus title from [coup_diocese.GetName], gain the [GetTrait('usurper').GetName( GetNullCharacter )] trait, and inherit the diocese with its vicar, prases, and military commands."
+ tfe_diocese_cascade.0002.b:0 "This is ridiculous! Stop!"
+ tfe_diocese_cascade.0002.b.tt:0 "Mutual +35 opinion between us and [tfe_former_augustus.GetFirstName] for the next 10 years. We will not be acclaimable again for 10 years."
+
+ tfe_diocese_cascade.0030.t:0 "Rise of a new Usurper!"
+ tfe_diocese_cascade.0030.desc:0 "I cannot believe it, the armies of [coup_diocese.GetName] are in full rebellion! [tfe_acclaimed_augustus.GetName] now stands as a usurper, acclaimed by the armies under [tfe_acclaimed_augustus.GetHerHis] command. And with [tfe_acclaimed_augustus.GetHerHim], [tfe_acclaimed_augustus.GetSheHe] took The Diocese, its prases, and its standards."
+ tfe_diocese_cascade.0030.a:0 "We shall crush them."
+
+ tfe_diocese_cascade.0040.t:0 "A New Augustus?"
+ tfe_diocese_cascade.0040.desc:0 "Word reaches us from [coup_diocese.GetName]: [tfe_acclaimed_augustus.GetName] has been acclaimed Augustus by the field army, and [tfe_former_augustus.GetName] has lost control over the diocese. A new pretender wears the purple, and claims another seat at the imperial table. The question of if we should support their claims, however, is still up in the air."
+ tfe_diocese_cascade.0040.a:0 "Remain silent, for now..."
+ tfe_diocese_cascade.0040.b:0 "Provide informal support."
+ tfe_diocese_cascade.0040.b.tt:0 "Show diplomatic civility towards [tfe_acclaimed_augustus.GetFirstName]."
+
+ tfe_refused_purple_loyalty_opinion:0 "Refused to Grant the Purple"
+ tfe_refused_defection_loyalty_opinion:0 "Refused to Bend the Knee Elsewhere"
+ tfe_my_loyal_augustus_opinion:0 "My Rightful Augustus"
+ tfe_acclaimed_usurper_opinion:0 "Attempted to Take Purple from Us"
+ tfe_dispossessed_augustus_opinion:0 "Refuses to Yield the Purple"
+ tfe_peer_augustus_v_usurper_opinion:0 "Usurper"
+ tfe_unrecognized_acclamation_opinion:0 "Refuses to Recognize My Claims"
+ rival_tfe_acclaimed_against_me:0 "Acclaimed Against Us"
+ tfe_opinion_recognized_acclamation:0 "Supported Our Acclamation"
+ tfe_hailed_as_augustus_opinion:0 "Hailed Them as Augustus"
+ tfe_hailed_as_augustus_opinion_desc:0 "Stood under the same standards on the day of the acclamation — purple-bought loyalty that fades only as memory does."
+
+ # Standing Proud celebration event (fires on the new Augustus).
+ tfe_diocese_cascade.0050.t:0 "A New Augustus!"
+ tfe_diocese_cascade.0050.desc:0 "The army and people of [coup_diocese.GetName] have risen up against the tyranny of [tfe_former_augustus.GetName]! At long last! I finally stand as the true and legitimate [augustus|E]! all that now remains is to await the world's reception to my ascension, and inevitably recognize me as true Emperor of the Romans!"
+ tfe_diocese_cascade.0050.a:0 "#italic Ave Me!"
+
+ # Debug — primes the Gildo scenario in the 395 bookmark.
+

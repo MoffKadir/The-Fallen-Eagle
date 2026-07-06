@@ -1,0 +1,24 @@
+﻿l_english:
+ gallic_empire.0001.t:0 "The Gallic Roman Empire Reforged"
+ gallic_empire.0001.desc:0 "Once again, the eagle has risen from the ashes. The [tfe_augustus_empire_title.GetName] thrives under [founder.GetTitledFirstName]'s name. My rule stretches from the ancient imperial seat of [GetTitleByKey('c_trier').GetName] and the loyal strongholds of [GetTitleByKey('d_valois').GetName], down the vital river valleys to the Mediterranean ports of [GetTitleByKey('d_provence').GetName] and the wealthy estates of [GetTitleByKey('d_aquitaine').GetName]. The provinces of Gaul are united once more, and from this reclaimed heartland, I shall defend civilization and forge a new Roman destiny in the West."
+ gallic_empire.0001.a:0 "Roma Invicta!"
+
+ gallic_empire.0002.t:0 "The Gallic Roman Empire Rises"
+ gallic_empire.0002.desc:0 "Word arrives that [founder.GetTitledFirstName] has proclaimed the [tfe_augustus_empire_title.GetName]. I now serve within an empire reborn."
+ gallic_empire.0002.a:0 "Ave Imperator!"
+ gallic_empire.0002.b:0 "May our fortunes rise with theirs..."
+
+ gallic_empire.0003.t:0 "$gallic_empire.0002.t$"
+ gallic_empire.0003.desc:0 "[founder.GetTitledFirstName] of the [tfe_augustus_empire_title.GetName] has raised the eagle in the west. The Germanic peoples must decide how to answer this restored imperial power."
+ gallic_empire.0003.a:0 "Their eagle rises again."
+ gallic_empire.0003.b:0 "The old walls stand once more."
+
+ gallic_empire.0004.t:0 "$gallic_empire.0002.t$"
+ gallic_empire.0004.desc:0 "[founder.GetTitledFirstName] has proclaimed the [tfe_augustus_empire_title.GetName]. A resurgent Roman power now looks westward from the Rhine."
+ gallic_empire.0004.a:0 "A neighbor grows strong."
+ gallic_empire.0004.b:0 "So be it."
+
+ gallic_empire.0005.t:0 "$gallic_empire.0002.t$"
+ gallic_empire.0005.desc:0 "Envoys from the west bring news: [founder.GetTitledFirstName] has proclaimed the [tfe_augustus_empire_title.GetName], reviving an imperial dignity long consigned to history."
+ gallic_empire.0005.a:0 "News from far away."
+ gallic_empire.0005.b:0 "Interesting times."
