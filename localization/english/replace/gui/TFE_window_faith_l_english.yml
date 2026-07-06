@@ -1,0 +1,21 @@
+﻿l_english:
+ deities_button_tab:0 "Deities"
+ deities_taranis_label:0 "Taranis"
+ deities_epona_label:0 "Epona"
+ deities_cernunnos_label:0 "Cernunnos"
+ deities_brigid_label:0 "Brigid"
+ deities_lugh_label:0 "Lugh"
+
+ deities_page_not_availavle_1:0 "Patronage for other religions will come in later updates."
+ deities_page_not_availavle_2:0 "Not available for [FaithWindow.GetFaith.GetReligion.GetNameNoTooltip] rulers."
+
+
+ deities_effect_learning_2:0 "[learning|E]:[learning_i]#P +2#!"
+ deities_effect_piety_2:0 "Monthly [piety|E]:[piety_i]#P +20%#!"
+ deities_effect_health_2:0 "Medium [health|E] Boost"
+ deities_effect_learning_1:0 "[learning|E]:[learning_i]#P +1#!"
+ deities_effect_stewardship_2:0 "[stewardship|E]:[stewardship_i]#P +2#!"
+ deities_effect_income_2:0 "Monthly [income|E]:[gold_i]#P +5%#!"
+ deities_effect_lifestyle_exp_2:0 "[lifestyle_experience|E]:#P +25%#!" 
+ deities_effect_martial_2:0 "[martial|E]:[martial_i]#P +2#!"
+ 

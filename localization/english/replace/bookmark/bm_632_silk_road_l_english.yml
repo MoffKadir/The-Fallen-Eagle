@@ -1,0 +1,24 @@
+﻿l_english:
+ bm_632_silk_road:0 "Journey to the West" # The Silk Road
+ bm_632_silk_road_desc:0 "Xuanzang, the celebrated Buddhist monk, pilgrim, and adventurer from China, began his journey to India in 629 AD. Over the years, his journey to the Western Regions would take him across many kingdoms, cities, and lands. The record of his travels would later inspire one of the so-called #italic Four Great Classical Novels#! of Chinese literature.#!\n\nXuanzang recorded information about the lives, cultures, and beliefs of the tapestry of peoples who dwelled across Asia during this period. New empires, specifically the Tang Dynasty, Arab Caliphate, and Tibet, are on the rise, hungry to control the wealth of the Silk Road; smaller states seek to survive the crossfire, or become powerful empires of their own. Meanwhile, new faiths, artistic traditions, and ideas spread across the region's trade routes.\n\n#bold The Silk Road is at a crossroads. What will Xuanzang record about the region when he returns home to China?#!"
+
+
+ # Ishbara Yabghu, Tukhara Yabghu
+ bookmark_silk_road_ishbara_yabghu:0 "Ishbara"
+ bookmark_silk_road_ishbara_yabghu_desc:0 "Years ago, your grandfather, the Turkic Khagan, gave your father Tokharistan to rule. Yet now your base desires might be the undoing of the Ashina clan here in Bactria. You've caused quite the scandal by falling in love with your beautiful stepmother and aunt, and then poisoning your father, so you could marry her! Alas, Buddhist doctrine is clear: murdering a parent is one of the most heinous sins possible.\n\n#bold Can you purify your irredeemably negative karma to become a good king, or will you be condemned as a patricide who lusted after your own stepmother?#!"
+ bookmark_silk_road_ishbara_yabghu_alt_qu_wife:0 "Qu Fangmei"
+ bookmark_silk_road_ishbara_yabghu_alt_kanag:0 "Kanag"
+
+ # Barhatakin, ancestor of the Zunbils and Kabul Shahis
+ bookmark_silk_road_barhatakin:0 "Barhatakin"
+ bookmark_silk_road_barhatakin_desc:0 "xxx\n\n#bold Praise the sun! Fulfill your destiny and unite the squabbling, chaotic tribes of Afghanistan's highlands under a new glorious dynasty in the name of Zun, the Justice-Giver!#!"
+ bookmark_silk_road_barhatakin_alt_gharilchi:0 "Ghar-ilchi"
+
+ # Songtsen Gampo, founder of the Tibetan Empire
+ bookmark_silk_road_songtsen_gampo:0 "Songtsen Gampo"
+ bookmark_silk_road_songtsen_gampo_desc:0 "As the courageous warrior-king who recently brought Buddhism to Tibet,\n\n#bold Your journey is just beginning: complete the conquest of the Tibetan Plateau, and create an empire famed for its military might, political savvy, and religious piety!#!"
+ bookmark_silk_road_songtsen_gampo_alt_bhrikuti_devi:0 "Bhrikuti Devi"
+ bookmark_silk_road_songtsen_gampo_alt_likmikya:0 "Likmikya"
+
+
+

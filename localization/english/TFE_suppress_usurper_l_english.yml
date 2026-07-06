@@ -1,0 +1,41 @@
+﻿l_english:
+ # ─── Suppress Usurper casus belli ───────────────────────────────────
+ TFE_SUPPRESS_USURPER_CB_NAME:0 "Suppress Usurper"
+ TFE_SUPPRESS_USURPER_WAR_NAME:0 "[ATTACKER.GetTitledFirstName]'s War to Suppress [DEFENDER.GetTitledFirstName]"
+ TFE_SUPPRESS_USURPER_WAR_NAME_BASE:0 "War to Suppress the Usurper"
+
+ tfe_suppress_usurper_cb_victory_defender_desc:0 "You are suppressed."
+ tfe_suppress_usurper_cb_victory_desc:0 "[defender.GetShortUIName|U] is suppressed."
+ tfe_suppress_usurper_cb_defeat_defender_desc:0 "You keep the purple."
+ tfe_suppress_usurper_cb_defeat_desc:0 "[defender.GetShortUIName|U] keeps the purple."
+ tfe_suppress_usurper_cb_white_peace_desc:0 "Status Quo Ante Bellum."
+
+ # ─── Same-College CB block tooltip ──────────────────────────────────
+ cannot_attack_imperial_college_peer:0 "Imperial College peers may only be attacked via the Suppress Usurper or Roman Civil War casus belli"
+
+ # ─── Roman Civil War casus belli ────────────────────────────────────
+ TFE_ROMAN_CIVIL_WAR_CB_NAME:0 "Roman Civil War"
+ tfe_roman_civil_war_cb_prestige_cost_desc:0 "#R Declaring war against an established [augustus|E] costs -100 [legitimacy|E] and -200 vs Senior Augustus)"
+ TFE_ROMAN_CIVIL_WAR_WAR_NAME:0 "[ATTACKER.GetTitledFirstName]'s Civil War against [DEFENDER.GetTitledFirstName]"
+ TFE_ROMAN_CIVIL_WAR_WAR_NAME_BASE:0 "Roman Civil War"
+
+ tfe_roman_civil_war_cb_victory_attacker_desc:0 "You gain the contested [title|E]."
+ tfe_roman_civil_war_cb_victory_desc:0 "[attacker.GetShortUIName|U] gains the contested [title|E]."
+ tfe_roman_civil_war_cb_defeat_desc:0 "The sitting Augustus weathers the storm."
+ tfe_roman_civil_war_cb_white_peace_desc:0 "Status Quo Ante Bellum."
+ tfe_roman_civil_war_cb_defeat_defender_desc:0 "You keep the contested titles. [attacker.GetShortUIName|U] must pay you war reparations."
+ tfe_roman_civil_war_cb_defeat_attacker_desc:0 "[defender.GetShortUIName|U] keeps the contested titles. You must pay [defender.GetHerHim] war reparations."
+ tfe_roman_civil_war_cb_defeat_desc:0 "[defender.GetShortUIName|U] keeps the contested titles, and [attacker.GetShortUIName] must pay [defender.GetHerHim] war reparations."
+
+
+
+
+ # ─── Civil War aftermath event ──────────────────────────────────────
+ tfe_civil_war_aftermath.0001.t:0 "The Fate of [tfe_defeated_augustus.GetTitledFirstName]"
+ tfe_civil_war_aftermath.0001.desc:0 "[tfe_defeated_augustus.GetTitledFirstName] kneels before me in chains, wearing nothing but rags, how fitting. The decision, however, is not yet done, what shall be [tfe_defeated_augustus.GetHerHis] fate?"
+ tfe_civil_war_aftermath.0001.a:0 "Go in peace, [tfe_defeated_augustus.GetFirstNameNoTooltip]."
+ tfe_civil_war_aftermath.0001.b:0 "I'm not quite done with you."
+ tfe_civil_war_aftermath.0001.c:0 "[tfe_defeated_augustus.GetSheHe|U] shall take the vows."
+
+ #Odoacer Nepos modifier Loc
+ odoacer_success_chance_modifier:0 "Nepos Vulnerable"

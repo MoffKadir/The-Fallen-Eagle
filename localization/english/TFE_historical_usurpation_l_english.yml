@@ -1,0 +1,32 @@
+﻿l_english:
+ # Constantine III usurpation (historical 407)
+ # Acclamation popup itself reuses tfe_diocese_cascade.0002 loc — no bespoke
+ # event keys needed. This file holds the opinion modifier for the 395
+ # historical-loyalty seed and the peer-broadcast event fired at the chain's
+ # stage 2->3 acclamation moment.
+
+ tfe_supports_constantine_iii_395:0 "Loyal to Constantinus"
+ tfe_supports_constantine_iii_395_desc:0 "Personal devotion to Constantinus, who shares their background and concerns. This loyalty fades over a generation as cultural memory dims."
+ tfe_supports_constantine_iii_acclamation:0 "Sympathies with the British Acclamation"
+ tfe_supports_constantine_iii_acclamation_desc:0 "The diocese has watched Britain raise its own Augustus and finds itself drawn to the same banner — the same complaints of distant rule, unpaid legions, and absent emperors weigh as heavily here as across the Channel."
+
+ # 476 seed on Zeno toward Julius Nepos — the East refused to acknowledge
+ # the West as vacant after Odoacer's coup, recognizing Nepos in exile.
+ tfe_zeno_supports_nepos_476:0 "Recognizes Nepos as Rightful Augustus"
+ tfe_zeno_supports_nepos_476_desc:0 "Even after Odoacer deposed Romulus Augustulus and sent the Western regalia east, the palace at Constantinople still speaks of the West as ruled — by [ROOT.Char.GetFirstName], its rightful Augustus in exile. The East will not be the emperor who declares the western half of the empire vacant."
+
+ # Peer-Augustus broadcast — fires on every other Roman emperor in the
+ # Imperial College when Constantine III acclaims himself in Britain.
+ tfe_historical_usurpation.0001.t:0 "A New Augustus in Britain"
+ tfe_historical_usurpation.0001.desc.with_gaul:0 "Word reaches us from across the western waters. Britain has been in spasms — in a single season the legions hailed [tfe_first_pretender.GetFirstName] as [augustus|E], only to murder him when his rule proved hollow. Then came [tfe_second_pretender.GetFirstName], crowned by the same hands and met with the same mutinous end. And now they raise [tfe_constantine.GetFirstName] — a commander of weight, bearing the name that turned the world to Christ a century ago, evoking the memory of the Great [tfe_constantine_the_great.GetFirstName] himself. The Gallic legions have recognized his claim: the diocese of Gaul has thrown in its lot with him — the [GetTitleByKey('k_gallia').GetName], the [GetTitleByKey('k_comes_galliae').GetName], border duces and all. The western half of the world looks to him as their [augustus|E]. A pretender the Imperial College never recognized has, in a season of British storms, conjured an empire to rival the rest of us."
+ tfe_historical_usurpation.0001.desc.britain_only:0 "Word reaches us from across the western waters. Britain has been in spasms — in a single season the legions hailed [tfe_first_pretender.GetFirstName] as [augustus|E], only to murder him when his rule proved hollow. Then came [tfe_second_pretender.GetFirstName], crowned by the same hands and met with the same mutinous end. And now they raise [tfe_constantine.GetFirstName] — a commander of weight, bearing the name that turned the world to Christ a century ago, evoking the memory of the Great [tfe_constantine_the_great.GetFirstName] himself. He sits behind the Channel for now, a pretender the Imperial College never recognized — but the throne of Britain once more draws the eyes of the western world."
+ tfe_historical_usurpation.0001.a:0 "Acknowledge his standing"
+ tfe_historical_usurpation.0001.a.tt:0 "Recognize [tfe_constantine.GetFirstName] as a peer Augustus."
+ tfe_historical_usurpation.0001.b:0 "Refuse the pretender"
+
+ # Constantine III acclamation popup
+ tfe_historical_usurpation.0002.t:0 "The Legions Acclaim You Augustus"
+ tfe_historical_usurpation.0002.desc:0 "The British legions have raised — and murdered — two emperors in a single season. First Marcus, struck down when he could not pay them. Then Gratianus, struck down when he forbade them to cross the Channel.\n\nNow they turn to you: a common soldier with a lucky name — the name of Constantine the Great, who took the purple from this same island a century ago. They crowd the parade ground at [GetTitleByKey('c_middlesex').GetName] and hail you Augustus. They want a soldier-emperor who will take them across the water and save Gaul before it is lost.\n\nDo you take the purple?"
+ tfe_historical_usurpation.0002.a:0 "Take the purple — march on Gaul"
+ tfe_historical_usurpation.0002.a.tt:0 "Accept acclamation. The Britannian Roman Empire transfers to you with all its vassals, the prior pretender is killed by his legions, and Gaul defects if its vicar still serves the absent Augustus."
+ tfe_historical_usurpation.0002.b:0 "Refuse — the legions chose poorly"

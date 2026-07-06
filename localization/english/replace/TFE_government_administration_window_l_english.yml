@@ -1,0 +1,4 @@
+﻿l_english:
+ ADMINISTRATIVE_GOVERNMENT_HEADER: "[SelectLocalization( GetPlayer.GetTopLiege.GetGovernment.IsType( 'roman_imperial_government' ), 'TFE_ROMAN_ADMINISTRATIVE_GOVERNMENT_HEADER', 'TFE_VANILLA_ADMINISTRATIVE_GOVERNMENT_HEADER' )]"
+ TFE_ROMAN_ADMINISTRATIVE_GOVERNMENT_HEADER: "[GetPlayer.GetTopLiege.GetGovernment.GetNameNoTooltip] Government"
+ TFE_VANILLA_ADMINISTRATIVE_GOVERNMENT_HEADER: "[GetPlayer.GetTopLiege.GetPrimaryTitle.GetAdjectiveNoTooltip] [GetPlayer.GetTopLiege.GetGovernment.GetNameNoTooltip] Government"

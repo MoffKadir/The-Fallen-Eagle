@@ -1,0 +1,8 @@
+﻿l_english:
+ tfe_admin_vassal_civilian_icon_concept: "@civilian_administration!"
+ tfe_admin_vassal_military_icon_concept: "@military_administration!"
+ game_concept_roman_generalship: "Generalship"
+ game_concept_roman_generalship_desc: "A Roman military command office. These titles represent formal generalships rather than civilian governorships or noble family estates."
+ ROMAN_GENERALSHIP: "Generalship"
+ ROMAN_GENERALSHIP_TOOLTIP: "[ROOT.Char.GetVassalContract.GetAdminDivisionTextIcon] [SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE', '' )] Generalship"
+ ROMAN_MINISTER_TOOLTIP: "[SelectLocalization( ROOT.Char.GetGovernment.IsValid(), 'GOVERNMENT_ADJECTIVE', '' )] Minister"

@@ -1,0 +1,9 @@
+﻿l_english:
+ tfe_restitutor_orbis.0001.t:0 "Restitutor Orbis — The World Restored"
+ tfe_restitutor_orbis.0001.desc:0 "From the Pillars of Hercules to the sands of Syria, from the Antonine Wall to the cataracts of the Nile, the standards of Rome again fly over every diocese the divine Theodosius once ruled. The Praefecturae are whole. The legions march unbroken roads. In the great basilica, senators, magistri, and bishops stand silent as the herald reads the proclamation: [ROOT.Char.GetTitledFirstName] stands as the Restorer of the World. The dark centuries are ended."
+ tfe_restitutor_orbis.0001.desc.christian:0 "From the Pillars of Hercules to the sands of Syria, the Cross and the Eagle ride together once more across every diocese the blessed Theodosius once governed. The bishops sing the Te Deum; the patriarchs embrace; the Senate rises as one. Surely the hand of the Almighty has guided [ROOT.Char.GetTitledFirstName] to this hour — for what mortal strength could have rebuilt what had so utterly fallen? The Empire stands whole, and Christendom with it. Restitutor Orbis: by the grace of God, the World Restored."
+ tfe_restitutor_orbis.0001.desc.pagan:0 "The augurs have read the entrails; the haruspices have blessed the eagles; the Genius of the Roman People walks again from the Atlantic to the Euphrates. Every diocese of the divine Theodosius answers once more to the throne. In the Forum the old triumphal arches are garlanded; on the Capitoline the ancient rites are kept. Fortuna and Tyche have shown their favour — and [ROOT.Char.GetTitledFirstName] is named Restitutor Orbis, Restorer of the World, as the divi of old once were."
+ tfe_restitutor_orbis.0001.a:0 "Let Rome stand eternal."
+
+ tfe_restitutor_orbis_glory_modifier:0 "Restitutor Orbis Glory"
+ tfe_restitutor_orbis_glory_modifier_desc:0 "The realm stands witness to the restoration of Rome to its Theodosian glory. No vassal forgets the day the world was made whole again."

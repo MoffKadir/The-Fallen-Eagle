@@ -1,0 +1,5 @@
+﻿l_english:
+ tfe_promote_appointment_interaction:0 "Promote Appointment"
+ tfe_promote_appointment_interaction_desc:0 "Promote [recipient.GetTitledFirstName] by granting them an unheld de jure parent title from their realm, elevating them one step in the [administrative_government|E] hierarchy. Every direct vassal holding a de jure county under the granted title is re-lieged under them; their counties remain in their hands."
+ tfe_promote_appointment_interaction_short_desc:0 "Promote Appointment"
+ tfe_promote_appointment_interaction_notification:0 "[actor.GetTitledFirstName] has promoted [recipient.GetTitledFirstName]."

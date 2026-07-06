@@ -2,3 +2,5 @@
 
 CULTURE_PILLAR_TOOLTIP_HERITAGE_EFFECT:1 "#P +[EmptyScope.ScriptValue('same_heritage_cultural_acceptance')|0]#! [cultural_acceptance_baseline|E] with Cultures sharing this Heritage"
 CULTURE_PILLAR_TOOLTIP_LANGUAGE_EFFECT:1 "#P +[EmptyScope.ScriptValue('same_language_cultural_acceptance')|0]#! [cultural_acceptance_baseline|E] with Cultures sharing this Language"
+
+MY_REALM_WINDOW_LAWS_PROVINCIAL_LAWS_DESC: "Only the Top Liege can change the Provincial laws"

@@ -1,0 +1,55 @@
+﻿l_english:
+ # Overrides vanilla title_appointment_window_l_english.yml strings for the
+ # "not in line" tooltip cases. For Roman Imperial government the merit-rank
+ # explanation is replaced with Roman-specific appointment messaging.
+
+ TITLE_APPOINTMENT_POOL_TOOLTIP_POSITION_NONE: "[SelectLocalization( Character.GetGovernment.IsType( 'roman_imperial_government' ), 'TFE_ROMAN_APPOINTMENT_POOL_TOOLTIP_POSITION_NONE', 'TFE_VANILLA_APPOINTMENT_POOL_TOOLTIP_POSITION_NONE' )]"
+ TFE_VANILLA_APPOINTMENT_POOL_TOOLTIP_POSITION_NONE: "[OVERRIDE_ACTIVE] Not in line for any [AdminMeritPool.GetTitleTierName] [title_tier|E] [AdminMeritPool.GetPoolTypeName] [title|E].\nCurrently holding a [Character.GetPrimaryTitle.GetTierAsName] [title_tier|E] title, which might be too high for the current [merit_level|E].\n\n"
+ TFE_ROMAN_APPOINTMENT_POOL_TOOLTIP_POSITION_NONE: "Not in line for any [AdminMeritPool.GetTitleTierName] [title_tier|E] [AdminMeritPool.GetPoolTypeName] [title|E].\n[SelectLocalization( AdminMeritPool.IsMilitary, 'TFE_ROMAN_APPOINTMENT_NOT_IN_LINE_MILITARY', 'TFE_ROMAN_APPOINTMENT_NOT_IN_LINE_CIVIL' )]\n\n"
+
+ TITLE_APPOINTMENT_POOL_TOOLTIP_POSITION_NO_POS: "[SelectLocalization( Character.GetGovernment.IsType( 'roman_imperial_government' ), 'TFE_ROMAN_APPOINTMENT_POOL_TOOLTIP_POSITION_NONE', 'TFE_VANILLA_APPOINTMENT_POOL_TOOLTIP_POSITION_NO_POS' )]"
+ TFE_VANILLA_APPOINTMENT_POOL_TOOLTIP_POSITION_NO_POS: "Not in line for any [AdminMeritPool.GetTitleTierName] [title_tier|E] [AdminMeritPool.GetPoolTypeName] [title|E].\nIncrease your [merit_i|E][merit_level|E] to become eligible.\n\n"
+
+ TFE_ROMAN_APPOINTMENT_NOT_IN_LINE_CIVIL: "[Character.Custom('tfe_roman_civil_not_in_line_reason')]"
+ TFE_ROMAN_APPOINTMENT_NOT_IN_LINE_MILITARY: "[Character.Custom('tfe_roman_military_not_in_line_reason')]"
+
+ # Civil eligibility reason
+ tfe_roman_civil_not_in_line_general: "Does not currently meet the [influence_level|E] or title requirements for this civilian appointment."
+
+ # Candidate score desc
+ tfe_roman_same_tier_prominence_desc: "Prominence below current posting"
+
+ # HUD widget track icons (text icons already defined in subject contract localization)
+ tfe_roman_track_civil_icon: "@civilian_administration!"
+ tfe_roman_track_military_icon: "@military_administration!"
+ tfe_roman_track_unassigned_icon: "@frontier_administration!"
+
+ # HUD widget tier short labels (shown in banner strip)
+ tfe_roman_tier_county_short: "County"
+ tfe_roman_tier_duchy_short: "Duchy"
+ tfe_roman_tier_kingdom_short: "Kingdom"
+ tfe_roman_tier_none_short: "None"
+
+ # HUD widget tooltips
+ tfe_roman_tooltip_civil_track: "#T @civilian_administration! Civilian Candidate: [GetPlayer.Custom('tfe_roman_tier_short')] Tier#!\n[GetPlayer.Custom('tfe_roman_civil_pool_status')]\n\n#i Click view candidate list#!"
+ tfe_roman_tooltip_military_track: "#T @military_administration! Military Candidate: [GetPlayer.Custom('tfe_roman_tier_short')] Tier#!\n[GetPlayer.Custom('tfe_roman_military_pool_status')]\n\n#i Click view candidate list#!"
+ tfe_roman_tooltip_unassigned: "#T @frontier_administration! Roman Administration: No Office#!\nNo Roman civil or military office is currently tracked on the primary title.\n\n#i Click view candidate list#!"
+ 
+ tfe_roman_tooltip_civil_generic: "Roman civilian appointment data is tied to the current office title."
+ tfe_roman_tooltip_civil_county_eligible: "Eligible for the County Tier civilian candidate list."
+ tfe_roman_tooltip_civil_duchy_eligible: "Eligible for the Duchy Tier civilian candidate list."
+ tfe_roman_tooltip_civil_kingdom_eligible: "Eligible for the Kingdom Tier civilian candidate list."
+ tfe_roman_tooltip_civil_county_ineligible: "Current office is County Tier, but current [influence_level|E] is below [GetInfluenceLevelName('(int32)1')]."
+ tfe_roman_tooltip_civil_duchy_ineligible: "Current office is Duchy Tier, but current [influence_level|E] is below [GetInfluenceLevelName('(int32)2')]."
+ tfe_roman_tooltip_civil_kingdom_ineligible: "Current office is Kingdom Tier, but current [influence_level|E] is below [GetInfluenceLevelName('(int32)3')]."
+ 
+ tfe_roman_tooltip_military_generic: "Roman military appointment data is tied to the current command title."
+ tfe_roman_tooltip_military_county_eligible: "Eligible for the County Tier military candidate list."
+ tfe_roman_tooltip_military_duchy_eligible: "Eligible for the Duchy Tier military candidate list."
+ tfe_roman_tooltip_military_kingdom_eligible: "Eligible for the Kingdom Tier military candidate list."
+ tfe_roman_tooltip_military_county_ineligible: "Current command is County Tier, but current [prestige_level|E] is below [GetPrestigeLevelName('(int32)1')]."
+ tfe_roman_tooltip_military_duchy_ineligible: "Current command is Duchy Tier, but current [prestige_level|E] is below [GetPrestigeLevelName('(int32)2')]."
+ tfe_roman_tooltip_military_kingdom_ineligible: "Current command is Kingdom Tier, but current [prestige_level|E] is below [GetPrestigeLevelName('(int32)3')]."
+
+ # Military eligibility reason
+ tfe_roman_military_not_in_line_general: "Does not currently meet the [prestige_level|E] or title requirements for this military command."

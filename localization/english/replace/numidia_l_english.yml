@@ -1,0 +1,20 @@
+﻿l_english:
+  create_numidia_decision:0 "Restore the Kingdom of Numidia"
+  create_numidia_decision_desc:0 "Having united the ancient Numidian lands, you may now restore the proud Kingdom of Numidia. This will grant you prestige and solidify your claim over Mauretania and Numidia."
+  create_numidia_decision_tooltip:0 "Restore the Kingdom of Numidia"
+  create_numidia_decision_confirm:0 "Restore the Kingdom of Numidia"
+  become_king_of_numidia_tooltip:0 "You will form the Kingdom of Numidia, gaining prestige and control over the de jure lands of Mauretania and Numidia."
+  
+  numidia.0001.t:0 "The Children of Juba take up arms again!"
+  numidia.0001.desc:0 "With the ancient Numidian lands united under your rule, the kingdom lives once more. Chiefs and nobles bend the knee, Roman holdouts accept your authority, and the people speak your name with pride. Numidia rises not as a memory, but as a power reborn."
+  numidia.0001.a:0 "Long live Numidia!"
+  
+  k_numidia:0 "Numidia"
+  k_numidia_adj:0 "Numidian"
+  
+  d_tlemcen:0 "Mauretania Caesariensis"
+  d_tlemcen_adj:0 "Caesariensian"
+  d_bejaia:0 "Mauretania Sitifensis"
+  d_bejaia_adj:0 "Sitifensian"
+  d_kroumerie:0 "Numidia"
+  d_kroumerie_adj:0 "Numidian"

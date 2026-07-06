@@ -18,6 +18,10 @@
  heritage_celtic_name:0 "Continental Celtic"
  heritage_celtic_collective_noun:0 "Continental Celts"
  language_celtic_name:0 "Continental Celtic"
+ heritage_albanian_name:0 "Illyrian"
+ heritage_albanian_collective_noun:0 "Illyrians"
+ heritage_syriac_name:0 "Semitic"
+ heritage_syriac_collective_noun:0 "Semitics"
 
  # Endonyms
  greek:1 "Hellenic"
@@ -46,19 +50,27 @@
  russian_collective_noun:0 "Rus"
  heritage_iranian_name:0 "Ērānian"
  heritage_iranian_collective_noun:0 "Ērānians"
- bedouin:0 "Arabic"
+ bedouin:0 "Arab"
  bedouin_prefix:0 "Arab"
  bedouin_collective_noun:0 "Arabs"
+ bactrian:0 "Bactrian"
+ bactrian_prefix:0 "Bactro"
+ bactrian_collective_noun:0 "Bactrians"
 
  language_qiangic_name:1 "Qiangic"
  language_wallachian_name:0 "Vlach"
  language_israelite_name:0 "Hebrew"
  heritage_tocharian_name:0 "Serindian"
+ heritage_tocharian_collective_noun:0 "Serindians"
  name_list_latgalian:0 "Lettish"
  cn_gaochan:0 "Gaochang"
  cn_gaochan_adj:0 "Gaochang"
+ heritage_burman_name:0 "Irrawaddy"
+ heritage_burman_collective_noun:0 "Irrawaddians"
+ language_sudanic_name:0 "East Sudanic"
 
  dynn_Kuci:0 "Bai"
+ dynn_Marisid:0 "Ballana"
 
  artifact_arms_of_alex_description:0 "This ancient set of laminated linen armor is said to have once belonged to Alexander the Great. The armor itself carries the legacy of the great conqueror, known from the Mediterranean to the edges of India."
 
@@ -86,11 +98,11 @@
  # basque_religion_adherent:0 "Iberic"
  # basque_religion_adherent_plural:0 "Iberics"
 
- GAME_DATE_STRING:9 "$DAY$ $MONTH$, [Abs_int32(Subtract_int32('(int32)$YEAR$', Select_int32(GreaterThan_int32('(int32)$YEAR$', '(int32)0'), '(int32)0', Select_int32(And(EqualTo_string('$DAY$', '1'), EqualTo_string('$MONTH$', 'January')), '(int32)1', '(int32)2'))))][Select_CString(GreaterThan_int32('(int32)$YEAR$', '(int32)0'),Select_CString(GreaterThan_int32('(int32)$YEAR$', '(int32)200'),'',' AD'),' BC')]"
- GAME_DATE_STRING_SHORT:9 "$DAY$ $MONTH_SHORT$ [Abs_int32(Subtract_int32('(int32)$YEAR$', Select_int32(GreaterThan_int32('(int32)$YEAR$', '(int32)0'), '(int32)0', Select_int32(And(EqualTo_string('$DAY$', '1'), EqualTo_string('$MONTH$', 'January')), '(int32)1', '(int32)2'))))][Select_CString(GreaterThan_int32('(int32)$YEAR$', '(int32)0'),Select_CString(GreaterThan_int32('(int32)$YEAR$', '(int32)200'),'',' AD'),' BC')]"
- GAME_DATE_STRING_LONG:9 "$DAY|O$ of $MONTH$, [Abs_int32(Subtract_int32('(int32)$YEAR$', Select_int32(GreaterThan_int32('(int32)$YEAR$', '(int32)0'), '(int32)0', Select_int32(And(EqualTo_string('$DAY$', '1'), EqualTo_string('$MONTH$', 'January')), '(int32)1', '(int32)2'))))][Select_CString(GreaterThan_int32('(int32)$YEAR$', '(int32)0'), ' AD',' BC')]"
- CULTURE_WINDOW_ERA_JOINED:0 "[Abs_int32(Subtract_int32('(int32)$JOINED$', Select_int32(GreaterThan_int32('(int32)$JOINED$', '(int32)0'), '(int32)0', '(int32)1')))][Select_CString(GreaterThan_int32('(int32)$JOINED$', '(int32)0'),Select_CString(GreaterThan_int32('(int32)$JOINED$', '(int32)200'),'',' AD'),' BC')]"
- CULTURE_WINDOW_ERA_JOINED_LEFT:0 "[Abs_int32(Subtract_int32('(int32)$JOINED$', Select_int32(GreaterThan_int32('(int32)$JOINED$', '(int32)0'), '(int32)0', '(int32)1')))][Select_CString(GreaterThan_int32('(int32)$JOINED$', '(int32)0'),Select_CString(GreaterThan_int32('(int32)$JOINED$', '(int32)200'),'',' AD'),' BC')]"
+ GAME_DATE_STRING:9 "$DAY|q$ $MONTH$, [Abs_int32(Subtract_int32('(int32)$YEAR|q$', Select_int32(GreaterThan_int32('(int32)$YEAR|q$', '(int32)0'), '(int32)0', Select_int32(And(EqualTo_string('$DAY|q$', '1'), EqualTo_string('$MONTH$', 'January')), '(int32)1', '(int32)2'))))][Select_CString(GreaterThan_int32('(int32)$YEAR|q$', '(int32)0'),Select_CString(GreaterThan_int32('(int32)$YEAR|q$', '(int32)200'),'',' AD'),' BC')]"
+ GAME_DATE_STRING_SHORT:9 "$DAY|q$ $MONTH_SHORT$ [Abs_int32(Subtract_int32('(int32)$YEAR|q$', Select_int32(GreaterThan_int32('(int32)$YEAR|q$', '(int32)0'), '(int32)0', Select_int32(And(EqualTo_string('$DAY|q$', '1'), EqualTo_string('$MONTH$', 'January')), '(int32)1', '(int32)2'))))][Select_CString(GreaterThan_int32('(int32)$YEAR|q$', '(int32)0'),Select_CString(GreaterThan_int32('(int32)$YEAR|q$', '(int32)200'),'',' AD'),' BC')]"
+ GAME_DATE_STRING_LONG:9 "$DAY|O$ of $MONTH$, [Abs_int32(Subtract_int32('(int32)$YEAR|q$', Select_int32(GreaterThan_int32('(int32)$YEAR|q$', '(int32)0'), '(int32)0', Select_int32(And(EqualTo_string('$DAY|q$', '1'), EqualTo_string('$MONTH$', 'January')), '(int32)1', '(int32)2'))))][Select_CString(GreaterThan_int32('(int32)$YEAR|q$', '(int32)0'), ' AD',' BC')]"
+ CULTURE_WINDOW_ERA_JOINED:0 "[Abs_int32(Subtract_int32('(int32)$DAY|q$', Select_int32(GreaterThan_int32('(int32)$DAY|q$', '(int32)0'), '(int32)0', '(int32)1')))][Select_CString(GreaterThan_int32('(int32)$DAY|q$', '(int32)0'),Select_CString(GreaterThan_int32('(int32)$DAY|q$', '(int32)200'),'',' AD'),' BC')]"
+ CULTURE_WINDOW_ERA_JOINED_LEFT:0 "[Abs_int32(Subtract_int32('(int32)$DAY|q$', Select_int32(GreaterThan_int32('(int32)$DAY|q$', '(int32)0'), '(int32)0', '(int32)1')))][Select_CString(GreaterThan_int32('(int32)$DAY|q$', '(int32)0'),Select_CString(GreaterThan_int32('(int32)$DAY|q$', '(int32)200'),'',' AD'),' BC')]"
 
  # Guanche religion
  north_african_religion:0 "Guanche"
@@ -183,7 +195,7 @@
  hinduism_religion_desc:0 "Brahmanism is a tradition that developed from the Vedic religion. It includes a multitude of gods and religious practices. Shared is the belief in samsara, the endless cycle of the soul's continuous rebirth into the world, and moksha, the freeing from that cycle."
  
  # Moved from core_l_english.yml
- LOADSCREEN_INITIALIZING_GAME:0 "Reconquering the West . . ."
+ LOADSCREEN_INITIALIZING_GAME:0 "Raising the New Augustus on a Shield . . ."
 
  # Hindu faiths
  vaishnavism:0 "Pauranik Vaishnava"
@@ -302,3 +314,26 @@
  welayta:0 "Omotic"
  welayta_prefix:0 "Omoto"
  welayta_collective_noun:0 "Omotics"
+
+ rabbinism:0 "Jews of the West"
+ rabbinism_adj:0 "Yerushalmi"
+ rabbinism_adherent:0 "Yerushalmi"
+ rabbinism_adherent_plural:0 "Yerushalmis"
+ rabbinism_desc:0 "Being led by the Rabbis of the Great Sanhedrin in Palestine, until its dissolution in 425, the Jews of the West have experienced frequent persecution since the Roman Empire's banning of all religious activity outside Christianity. However, the rule of the barbarians may bring new fortunes for the community, or even greater persecution. Communities of Jews have spread from the Rhineland to Alexandria, and the religion has even began to take converts from various tribes in Arabia."
+
+ malabarism:0 "Jews of the East"
+ malabarism_adj:0 "Bavli"
+ malabarism_adherent:0 "Bavli"
+ malabarism_adherent_plural:0 "Bavlis"
+ malabarism_desc:0 "Being officially recognised by the Persian Empire, the Jews of the East led by the Exilarch are a vital part of the Empire's population. The great academies of Sura and Pumbedita serve as centres of Jewish thought, and Jewish communities from Mesopotamia to Sakastan meld their practices with that of the nations they live among."
+
+ nestorian:0 "Church of the East" # adj and adherent name are still Nestorian
+ nestorian_desc:0 "The Official Church of the Persian Empire, the Church of the East or "Nestorianism" teaches that Jesus Christ has two natures, one divine and one human, a position which leads to disputes with the Churches of the West. Its missionaries have evangelized farther East than any other Church, finding adherents in lands as varied as Transoxiana, India, and China."
+
+ holy_site_baghdad_name:0 "Babylon"
+ dynn_Zhangzhung:0 "Lig"
+
+ building_type_dome_of_the_rock_01:0 "Temple in Jerusalem"
+ building_type_dome_of_the_rock_01_desc:0 "The Church of the Holy Sepulchre was built by Constantine the Great and is considered to be the holiest site in the world for Christians. During the Umayyad Caliphate, the Dome of the Rock would be built in the center of the Temple Mount nearby, where the Temple of Solomon and the Jewish Second Temple stood. The temple's foundation stone is said to be the place where God created the world and the first human, Adam. Abrahamic pilgrims from all around the world flock to this site all year round."
+ building_dome_of_the_rock_01:0 "Temple in Jerusalem"
+ building_dome_of_the_rock_01_desc:0 "$building_type_dome_of_the_rock_01_desc$"

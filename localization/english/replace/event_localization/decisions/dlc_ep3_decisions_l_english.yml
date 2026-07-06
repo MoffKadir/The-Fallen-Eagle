@@ -1,0 +1,7 @@
+﻿l_english:
+### TFE EDIT START - Roman Imperial concept link for FE conversion tooltips ###
+ vassals_can_become_administrative:0 "\nEvery [vassal|E] within your [realm|E] (down to [county|E] tier) currently on [GetGovernment( 'autocratic_government' ).GetName|E], [GetGovernment( 'autocratic_government_ep3' ).GetName|E], [GetGovernment( 'roman_government' ).GetName|E], or [GetGovernment( 'administrative_government' ).GetName|E] [government|E] will adopt [GetGovernment( 'roman_imperial_government' ).GetName|E] [government|E]."
+ powerful_vassals_become_administrative:0 ""
+ vassals_become_administrative:0 ""
+ vassals_who_may_switch_to_administrative:0 ""
+### TFE EDIT END ###

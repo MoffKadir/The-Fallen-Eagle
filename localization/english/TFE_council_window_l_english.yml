@@ -1,0 +1,5 @@
+﻿l_english:
+ # Roman Imperial council window title (custom-loc dispatcher in
+ # TFE_council_window_custom_loc.txt routes Roman emperors to this key).
+ # Capitalized via |U formatter in the GUI consumer string.
+ COUNCIL_WINDOW_TITLE_CONSISTORIUM:0 "consistorium"

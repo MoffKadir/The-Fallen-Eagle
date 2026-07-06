@@ -1,0 +1,5 @@
+﻿l_english:
+tfe_roman_rank_illustres:0 "Illustres"
+tfe_roman_rank_spectabiles:0 "Spectabiles"
+tfe_roman_rank_clarissimi:0 "Clarissimi"
+tfe_roman_rank_score_tt:0 "Roman rank is based on a combined score from [prestige_i]Prestige#! and [influence_i]Influence#!.\n\n#bold Illustres#!: Score is at or above [ScriptValue('roman_rank_illustris_threshold_value')|0]\n#bold Spectabiles#!: Score is at or above [ScriptValue('roman_rank_spectabilis_threshold_value')|0], but below Illustres\n#bold Clarissimi#!: Score is below [ScriptValue('roman_rank_spectabilis_threshold_value')|0]"

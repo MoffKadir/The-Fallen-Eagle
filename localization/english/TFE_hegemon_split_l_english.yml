@@ -1,0 +1,51 @@
+﻿l_english:
+ TFE_HEGEMON_SPLIT_PLANNED_DESC:0 "Upon Our death, the Empire shall be partitioned along the Praetorian boundaries: [ROOT.Char.Var('tfe_split_heir_ere').Char.GetNameNoTooltip] shall receive [GetTitleByKey('e_byzantium').GetName], and [ROOT.Char.Var('tfe_split_heir_wre').Char.GetNameNoTooltip] shall receive [GetTitleByKey('e_western_roman_empire').GetName]."
+ TFE_HEGEMON_DEFAULT_DESC:0 ""
+ TFE_PLANNED_PARTITION_TITLE:0 "Planned Imperial Partition"
+ TFE_PLANNED_PARTITION_ERE:0 "Eastern Roman Empire"
+ TFE_PLANNED_PARTITION_WRE:0 "Western Roman Empire"
+ TFE_PLANNED_PARTITION_TT:0 "Upon the Emperor's death, the realm will be partitioned. The son designated as Augustus of [GetTitleByKey('e_byzantium').GetName] shall inherit the East; the son designated as Augustus of [GetTitleByKey('e_western_roman_empire').GetName] shall inherit the West."
+
+ # ---------- Standalone picker window (gui/custom_gui/tfe_partition_picker_window.gui) ----------
+ TFE_PARTITION_PICKER_TITLE:0 "Designate the Augusti"
+ TFE_PARTITION_PICKER_SUBTITLE:0 "The Imperium must be divided between Our heirs — one Augustus for each half."
+ TFE_PARTITION_SEAL_LABEL:0 "Seal the Partition"
+ TFE_PARTITION_CANCEL_LABEL:0 "Abandon"
+ TFE_PARTITION_CANCEL_TT:0 "Close the council without partitioning the Imperium. The plan will be discarded."
+ TFE_PARTITION_SLOT_EMPTY:0 "#weak (vacant)#!"
+ TFE_PARTITION_ELIGIBLE_SONS_LABEL:0 "Eligible Heirs"
+ TFE_PARTITION_ELIGIBLE_SONS_TT:0 "Sons of age and standing fit to wear the purple. Click #high → West#! to enthrone them in the West, or #high → East#! to enthrone them in the East."
+
+ # ---------- Action buttons under each eligible son ----------
+ TFE_PARTITION_ASSIGN_ERE_LABEL:0 "→ East"
+ TFE_PARTITION_ASSIGN_WRE_LABEL:0 "→ West"
+ TFE_PARTITION_ASSIGN_ERE_TT:0 "Designate [Character.GetFirstNameNoTooltip] as Augustus of the [GetTitleByKey('e_byzantium').GetName]."
+ TFE_PARTITION_ASSIGN_WRE_TT:0 "Designate [Character.GetFirstNameNoTooltip] as Augustus of the [GetTitleByKey('e_western_roman_empire').GetName]."
+
+ # ---------- Slot dismiss button ----------
+ TFE_PARTITION_CLEAR_SLOT_LABEL:0 "Dismiss"
+ TFE_PARTITION_SLOT_CLICK_UNASSIGN_TT:0 "Return [Character.GetFirstNameNoTooltip] to the eligible pool."
+
+ # ---------- Disabled-state tooltips on the assign helpers ----------
+ tfe_partition_already_in_ere_tt:0 "Already designated for the East — clear that seat first."
+ tfe_partition_already_in_wre_tt:0 "Already designated for the West — clear that seat first."
+
+ # ---------- Partition-sealed confirmation event (tfe_title_event.0016) ----------
+ tfe_title_event.0016.t:0 "The Imperium Partitioned"
+ tfe_title_event.0016.desc:0 "It is done. Upon Our death, [ROOT.Var('tfe_split_heir_wre').Char.GetName] shall ascend as Augustus of the [GetTitleByKey('e_western_roman_empire').GetName], and [ROOT.Var('tfe_split_heir_ere').Char.GetName] shall ascend as Augustus of the [GetTitleByKey('e_byzantium').GetName]. Let the heralds carry word to every province from the Pillars of Hercules to the Euphrates."
+ tfe_title_event.0016.a:0 "So be it."
+
+ # ---------- Seal-option disabled-state validation tooltips ----------
+ tfe_partition_ere_unfilled_tt:0 "An Eastern heir must be designated."
+ tfe_partition_wre_unfilled_tt:0 "A Western heir must be designated."
+ tfe_partition_distinct_heirs_tt:0 "The two halves must pass to different heirs."
+ tfe_partition_heirs_alive_tt:0 "Both designated heirs must still be alive."
+ tfe_partition_caesar_constraint_tt:0 "Our designated [caesar|E] must occupy one of the two seats."
+
+ # ---------- Decision re-entry guard ----------
+ split_already_planned_tt:0 "The partition has already been sealed — its plan stands until Our death."
+
+ # ---------- Cascade re-pick notification (tfe_title_event.0015) ----------
+ tfe_title_event.0015.t:0 "An Augustus-Designate Has Fallen"
+ tfe_title_event.0015.desc:0 "[dead_heir.GetFirstNameNoTooltip], whom We had named to inherit one half of the Empire, is dead. Our partition plan is in disarray — let Us designate a new Augustus, lest the Imperium fall undivided into a single hand."
+ tfe_title_event.0015.a:0 "I shall name a new co-Augustus at once."

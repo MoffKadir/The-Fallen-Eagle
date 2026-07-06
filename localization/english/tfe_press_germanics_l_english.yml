@@ -1,0 +1,51 @@
+﻿l_english:
+ ### Character modifier (Coder B)
+ subcontracted_the_west_modifier: "Subcontracted the West"
+ subcontracted_the_west_modifier_desc: "Outsourced the reconquest of Italia to barbarian kings rather than taking it back in person. The Imperial College, the army, and the chronicles will not forget."
+
+ failed_germanic_resettlement: "Failed Germanic Resettlement"
+ failed_germanic_resettlement_desc: "Your diplomatic overture to the Germanic chieftain was rebuffed. Your vassals murmur at the imperial loss of face."
+
+ tfe_tributary_roman_break_free_prestige_tt: "Your #high Fame#! must reach at least #high Distinguished#! ([prestige_level|E] 2)"
+ tfe_tributary_roman_break_free_legitimacy_tt: "Your [legitimacy|E] Level must reach at least Level 2"
+ tfe_tributary_foederati_break_free_tt: "Your Suzerain must no longer be [actor.MakeScope.Var('tfe_foederati_signer').Char.GetTitledFirstName]"
+ tfe_foederati_oath_desc:0 "I struck a foedus with [signer.GetTitledFirstName]. My loyal warband will fight in [signer.GetHerHis] name, so long as [signer.GetHerHis] gold flows and [signer.GetSheHe] wears the imperial purple."
+ tfe_foederati_oath_desc_second_perspective:0 "You struck a foedus with [signer.GetTitledFirstName]. Your loyal warband will fight in [signer.GetHerHis] name, so long as [signer.GetHerHis] gold flows and [signer.GetSheHe] wears the imperial purple."
+ tfe_foederati_oath_desc_third_perspective:0 "[owner.GetTitledFirstName] struck a foedus with [signer.GetTitledFirstName]. [owner.GetHerHis|U] loyal warband will fight in [signer.GetHerHis] name, so long as [signer.GetHerHis] gold flows and [signer.GetSheHe] wears the imperial purple."
+ tributary_foederati: "Foederati"
+ tributary_foederati_desc: "A treaty exchanging military service for Roman land and gold. Romans view this foedus as an eternal state bond, but our loyalty is sworn only to the current Augustus. The pact dies with him."
+ tfe_strike_new_foedus_interaction: "Strike New Foedus"
+ tfe_strike_new_foedus_interaction_desc: "Renew the foedus by striking a new personal oath with the tributary. The new bond will hold only as long as you sit the throne."
+ tfe_foederati_events.0001.t: "A New Foedus"
+ tfe_foederati_events.0001.desc: "Today We struck a new foedus with [recipient.GetTitledFirstName]. The old oath died with Our predecessor, but the bargain stands: Roman gold and Roman land in exchange for [recipient.GetHerHis] warband at Our command. So long as We sit the throne, [recipient.GetHerHis] spears are Ours."
+ tfe_foederati_events.0001.option.a: "The oath is sworn."
+ tfe_renewed_foedus_opinion: "Renewed Our Foedus"
+ tfe_renewed_foedus_opinion_desc: "The new Augustus came to me bearing gold and renewed the bond between Our peoples."
+
+
+ ### Opinion modifiers (Coder C)
+ delegated_italia_reconquest: "Delegated Italia to Barbarians"
+ delegated_italia_reconquest_desc: "An emperor who outsources the reconquest of Italia is no emperor at all."
+ subcontracted_the_west_vassal_opinion: "Sold Italia to the Germanics"
+ subcontracted_the_west_vassal_opinion_desc: "My liege let foreigners take what we, the Romans, should have reclaimed ourselves."
+
+ ### New Consult College event (Coder D)
+ germanic_events.0050.t: "Consult the Imperial College"
+ germanic_events.0050.desc: "Before sending our envoy to the Germanic kings, the other Augusti of the Imperial College must be informed. Their reactions will shape the political fallout of this momentous act."
+ germanic_events.0050.a: "Send word to my fellow Augusti."
+
+ germanic_events.0051.t: "[dispatching_emperor.GetName] Would Outsource the Reconquest"
+ germanic_events.0051.desc: "Word arrives from [dispatching_emperor.GetName] that [dispatching_emperor.GetSheHe] plans to press the Germanic kings to invade Italia. Bringing back the West through Germanic hands — does this honor or dishonor Rome?"
+ germanic_events.0051.a: "I shall observe and remember."
+
+ ### Tributary lock tooltip (Coder E)
+ tfe_client_kingdom_locked_tt: "Client kingdom obligations are locked for 20 years following the original imperial dispatch."
+
+ ### Refusal penalty tooltip (Coder D — used if decision adds visible tooltip)
+ germanic_refusal_penalty_tt: "The Germanic king's refusal further humiliates the Augustus, costing legitimacy and one tier of prestige."
+
+ ### Press-the-Germanics consolidated opinion-loss tooltips
+ ### Rendered under a scope:ere_emperor_0007 header so "Vassals" / "Imperial
+ ### College peers" implicitly refer to Zenon's circle.
+ press_the_ostrogoths_vassal_opinion_tt: "#high Vassals#! lose #N 15#! Opinion for 10 years (Sold Italia to the Germanics)"
+ press_the_ostrogoths_college_opinion_tt: "#high Imperial College peers#! lose #N 15#! Opinion for 10 years (Delegated Italia Reconquest)"

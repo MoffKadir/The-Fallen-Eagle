@@ -1,0 +1,13 @@
+﻿l_english:
+ # Vanilla CK3 1.19: hostile_scheme_discovery.1001.desc_other_target
+ # references [targeted_courtier.GetTitledFirstName], but that scope is
+ # NOT set for non-personal hostile schemes (e.g. celestial_siphon_treasury
+ # from TGP, where the "target" is the player themselves, not a courtier).
+ # Result: ERROR:[targeted_courtier.GetTitledFirstName] rendered to the
+ # player. Drop the courtier ref — the event already mentions the agent
+ # by name, which is enough context. Personal-scheme variants still
+ # render the agent + spymaster cleanly.
+ hostile_scheme_discovery.1001.desc_other_target:0 "My [spymaster.GetCouncilTitle] has come to me with a discovery. [spymaster.GetSheHe|U] is certain that my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('agent'))], [agent.GetTitledFirstName], is scheming against me!"
+ hostile_scheme_discovery.1001.desc_no_spymaster_other_target:0 "I have made a grave discovery. None other than my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('agent'))], [agent.GetTitledFirstName], is scheming against me!"
+ hostile_scheme_discovery.1001.close_relation_other_target:0 "My [spymaster.GetCouncilTitle] has come to me with grave news — my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('agent'))], [agent.GetTitledFirstName], is scheming against me!"
+ hostile_scheme_discovery.1001.close_relation_no_spymaster_other_target:0 "I have made a grave discovery — my own [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('agent'))], [agent.GetTitledFirstName], is scheming against me!"

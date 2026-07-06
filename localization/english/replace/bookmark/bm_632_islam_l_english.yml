@@ -1,0 +1,27 @@
+﻿l_english:
+ bm_632_islam:0 "The Rise of Islam"
+ bm_632_islam_desc:0 "On the 8th of June, 632 AD, the Prophet Muhammed passed away, having spread the nascent religion of Islam across much of the Arabian peninsula through his efforts at amassing a great following. With his death, Abd Allah ibn Abi Quhafa (commonly known as Abu Bakr) succeeds him as the first of the Rashidun caliphs, uniting Arabia under one leader and one faith.\n\nThe rapid consolidation of power in Arabia comes at an inopportune time for the Roman and Sassanian Empires -- both of whom were reeling from a two decade-long conflict that ended four years prior. With both empires vulnerable and the Prophet's own calls for their monarchs to convert to Islam, the Rashidun Caliphate readies itself for war.\n\n#bold Will Allah guide the faithful towards victory, or will the Rise of Islam be halted in Arabia?#!"
+
+ #Abu Bakr
+ bookmark_islam_abu_bakr:0 "Caliph Abu Bakr"
+ bookmark_islam_abu_bakr_desc:0 "Caliph Abu Bakr\n\n#bold xxxxx#!"
+
+ #Heraclius
+ bookmark_islam_heraclius:0 "Emperor Herakleios"
+ bookmark_islam_heraclius_desc:0 "Emperor Herakleios\n\n#bold xxxxx#!"
+ bookmark_islam_heraclius_alt_martina:0 "Martina"
+
+ #Yazdegerd III
+ bookmark_islam_yazdegerd:0 "Shahanshah Yazdegerd III"
+ bookmark_islam_yazdegerd_desc:0 "Shahanshah Yazdegerd III\n\n#bold xxxxx#!"
+ bookmark_islam_yazdegerd_alt_rostam:0 "Rostam Farrokhzad"
+
+ # Maslama
+ bookmark_islam_maslama:0 "Prophet Maslama"
+ bookmark_islam_maslama_desc:0 "Prophet Maslama\n\n#bold xxxxx#!"
+ bookmark_islam_maslama_alt_sajah:0 "Sajah"
+
+ # Qalidurut
+ bookmark_islam_qalidurut:0 "Basiliskos Qalidurut"
+ bookmark_islam_qalidurut_desc:0 "Basiliskos Qalidurut\n\n#bold xxxxx#!"
+ bookmark_islam_qalidurut_alt_aetios:0 "Aetios"

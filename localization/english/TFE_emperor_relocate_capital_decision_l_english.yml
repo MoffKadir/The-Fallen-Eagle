@@ -1,0 +1,6 @@
+﻿l_english:
+ tfe_emperor_relocate_capital_decision:0 "Relocate the Imperial Court"
+ tfe_emperor_relocate_capital_decision_desc:0 "The time has come to relocate the imperial capital. To better govern the realm, the court, the bureaucracy, and the army will leave [ROOT.Char.GetCapitalLocation.GetCounty.GetTitle.GetNameNoTier] and establish a new seat of power."
+ tfe_emperor_relocate_capital_decision_confirm:0 "Commit to the relocation."
+ tfe_emperor_relocate_capital_decision_tooltip:0 "Open the relocation picker to choose a new diocese for the imperial court."
+ tfe_emperor_relocate_has_relocation_target_tt:0 "You have at least one [vassal|E] on [roman_imperial|E] government holding a [kingdom|E]-tier diocese title that is neither your current capital diocese nor your capital county's kingdom (an alternate diocese with a [vicar|E] to displace)."

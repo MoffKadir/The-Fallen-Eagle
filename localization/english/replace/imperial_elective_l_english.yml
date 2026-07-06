@@ -1,0 +1,86 @@
+﻿l_english:
+ imperial_elective_candidates:0 "Close Family, Claimants, and Commanders"
+ imperial_elective_candidates_tooltip:0 "In order to be a valid Candidate under Imperial Elective, a character must fulfill the following conditions:\n$EFFECT_LIST_BULLET$Does not have a disfigured trait\n$EFFECT_LIST_BULLET$Be a legitimate [close_family|E] member of the current ruler\n$EFFECT_LIST_BULLET$#high Or#! be a [claimant|E] to the Empire\n$EFFECT_LIST_BULLET$#high Or#! be a valid powerful [vassal|E] or [knight|E] of the Empire"
+ imperial_elective_electors:0 "Imperial Electors"
+ imperial_elective_electors_tooltip:2 "In order to be a valid [elector|E] under Imperial Succession, a character must fulfill one of the following conditions:\n$EFFECT_LIST_BULLET$Be the current Augustus\n$EFFECT_LIST_BULLET$Be a [praetorian_prefect|E] of the title under election\n$EFFECT_LIST_BULLET$Be a direct [vassal|E] of the Augustus holding any of these court offices: [Concept('minister_grand_marshal', 'Magister Militum')|E], [Concept('chancellor', 'Magister Officiorum')|E], [Concept('marshal', 'Comes Domesticorum')|E], [Concept('spymaster', 'Praepositus Sacri Cubiculi')|E], [Concept('court_chaplain', 'Council Chaplain')|E], or [Concept('minister_of_justice', 'Quaestor Sacri Palatii')|E]\n$EFFECT_LIST_BULLET$Be a direct vassal commanding a kingdom-tier Field Army (Magister Militum)\n$EFFECT_LIST_BULLET$Be a direct duchy-tier vassal of the Augustus (Provincial Duke)\n\nThe Augusta — Empress, Empress-Mother, or imperial sister — does not vote directly, but each Augusta who is close family of a candidate adds #high +15#! to that candidate's score (stacks per Augusta, cap #high +45#!)."
+ imperial_elective_succession_law:1 "Imperial Succession"
+ imperial_elective_succession_law_subname:0 "Imperial Court"
+ imperial_elective_succession_law_effects:0 "[voting_power|E] in this [succession_law|E] is determined by the [title|E] itself. Under the Byzantine Empire, the [martial|E] of an [elector|E] influences [voting_power|E]. Under the Roman Empire, the [diplomacy|E] of an [elector|E] influences [voting_power|E]. Under both, the Emperor's [voting_power|E] is determined by their [diplomacy|E] while [councillors|E] have their [voting_strength|E] influenced by their associated [skill|E]."
+
+ tooltip_imperial_holder_diplo_strength: "Emperor's Diplomacy: $VALUE|=+0$"
+ tooltip_imperial_elective_purple: "Emperor was born in the purple: $VALUE|=+0$"
+ tooltip_imperial_elective_not_disfig: "Emperor is not disfigured: $VALUE|=+0$"
+ tooltip_imperial_elective_rank: "Commander holds a Theme: $VALUE|=+0$"
+ tooltip_imperial_elective_rank_king: "Commander holds a Katepanate: $VALUE|=+0$"
+ tooltip_imperial_elective_prestige: "Commander's Prestige: $VALUE|=+0$"
+ tooltip_imperial_elective_martial: "Commander's Skill: $VALUE|=+0$"
+ tooltip_imperial_elective_spouse: "Spouse of the Emperor: $VALUE|=+0$"
+
+ tooltip_excellent_commander_imperial: "[candidate.GetSheHe|U] is an excellent commander: $VALUE|=+0$"
+ tooltip_good_commander_imperial: "[candidate.GetSheHe|U] is a good commander: $VALUE|=+0$"
+ tooltip_average_commander_imperial: "[candidate.GetSheHe|U] is a competent commander: $VALUE|=+0$"
+ tooltip_poor_commander_imperial: "[candidate.GetSheHe|U] is a poor commander: $VALUE|=+0$"
+ tooltip_terrible_commander_imperial: "[candidate.GetSheHe|U] should not leading the army: $VALUE|=+0$"
+ tooltip_born_purple_is_good: "[candidate.GetSheHe|U] was born in the purple: $VALUE|=+0$"
+ tooltip_excellent_court_imperial: "[candidate.GetSheHe|U] is great at court intrigue: $VALUE|=+0$"
+ tooltip_good_court_imperial: "[candidate.GetSheHe|U] is good at court intrigue: $VALUE|=+0$"
+ tooltip_average_court_imperial: "[candidate.GetSheHe|U] is competent at court intrigue: $VALUE|=+0$"
+ tooltip_poor_court_imperial: "[candidate.GetSheHe|U] is awful at court intrigue: $VALUE|=+0$"
+ tooltip_terrible_court_imperial: "[candidate.GetSheHe|U] will get someone killed in the court: $VALUE|=+0$"
+ tooltip_excellent_diplo_imperial: "[candidate.GetSheHe|U] is an excellent statesman: $VALUE|=+0$"
+ tooltip_good_diplo_imperial: "[candidate.GetSheHe|U] is an good statesman: $VALUE|=+0$"
+ tooltip_average_diplo_imperial: "[candidate.GetSheHe|U] is an competent statesman: $VALUE|=+0$"
+ tooltip_poor_diplo_imperial: "[candidate.GetSheHe|U] is an poor statesman: $VALUE|=+0$"
+ tooltip_terrible_diplo_imperial: "[candidate.GetSheHe|U] will bring enemies from all corners: $VALUE|=+0$"
+ tooltip_imperial_elevtive_prestige_emperor: "Emperor's Prestige: $VALUE|=+0$"
+ tooltip_imperial_elevtive_martial_emperor: "Emperor's Commanding skill: $VALUE|=+0$"
+
+ tooltip_outremer_elective_vote_strength_high_court: "Direct Vassal: $VALUE|=+0$"
+ tooltip_outremer_elector_proximity_by_blood: "[candidate.GetSheHe|U] has Proximity by Blood: $VALUE|=+0$"
+
+ married_into_family_modifier: "Married into Family: $VALUE|=+0$"
+ senate_favours_candidate:0 "Senate favours this candidate: $VALUE|=+0$"
+ imperial_legistlation_high:0 "Senatorial Legistlation: $VALUE|=+0$"
+
+ # ---------------------------------------------------------------
+ # FE-locked Imperial Acclamation vote-strength tooltips.
+ # Per-bloc weight breakdown shown to the player in the election
+ # interface. Closed elector pool: only the named blocs vote on
+ # the Roman Empire title under election.
+ # ---------------------------------------------------------------
+ tfe_imperial_vote_strength_holder:0 "Imperial Dignity: $VALUE|=+0$"
+ tfe_imperial_candidate_score_imperial_house:0 "Member of the Imperial House: $VALUE|=+0$"
+ tfe_partition_caesar_designate_mod:0 "Designated Caesar of the Imperial Partition: $VALUE|=+0$"
+ tfe_partition_ere_designate_mod:0 "Designated [GetTitleByKey('e_byzantium').GetName] heir of the Imperial Partition: $VALUE|=+0$"
+ tfe_partition_wre_designate_mod:0 "Designated [GetTitleByKey('e_western_roman_empire').GetName] heir of the Imperial Partition: $VALUE|=+0$"
+ tfe_imperial_vote_strength_praetorian_prefect:0 "[ROOT.Char.GetSheHe|U] is the [praetorian_prefect|E]: $VALUE|=+0$"
+ tfe_imperial_vote_strength_magister_officiorum:0 "[ROOT.Char.GetSheHe|U] is the [Concept('chancellor', 'Magister Officiorum')|E]: $VALUE|=+0$"
+ tfe_imperial_vote_strength_comes_domesticorum:0 "[ROOT.Char.GetSheHe|U] is the [Concept('marshal', 'Comes Domesticorum')|E]: $VALUE|=+0$"
+ tfe_imperial_vote_strength_praepositus_sacri_cubiculi:0 "[ROOT.Char.GetSheHe|U] is the [Concept('spymaster', 'Praepositus Sacri Cubiculi')|E]: $VALUE|=+0$"
+ tfe_imperial_vote_strength_magister_militum:0 "[ROOT.Char.GetSheHe|U] is the court [Concept('minister_grand_marshal', 'Magister Militum')|E]: $VALUE|=+0$"
+ tfe_imperial_vote_strength_quaestor_sacri_palatii:0 "[ROOT.Char.GetSheHe|U] is the [Concept('minister_of_justice', 'Quaestor Sacri Palatii')|E]: $VALUE|=+0$"
+ tfe_imperial_vote_strength_council_chaplain:0 "[ROOT.Char.GetSheHe|U] is the [Concept('court_chaplain', 'Council Chaplain')|E]: $VALUE|=+0$"
+ tfe_imperial_vote_strength_field_magister_militum:0 "[ROOT.Char.GetSheHe|U] commands a Field Army: $VALUE|=+0$"
+ tfe_imperial_vote_strength_provincial_duke:0 "[ROOT.Char.GetSheHe|U] is a Provincial Duke: $VALUE|=+0$"
+ tfe_imperial_vote_strength_dread:0 "[ROOT.Char.GetSheHe|U] is terrifying: $VALUE|=+0$"
+ tfe_imperial_vote_strength_outsider:0 "[ROOT.Char.GetSheHe|U] is resented by the Senate: $VALUE|=+0$"
+ tfe_imperial_vote_strength_regency_l1_2:0 "[ROOT.Char.GetSheHe|U] is the Regent: $VALUE|=+0$"
+ tfe_imperial_vote_strength_regency_l3:0 "[ROOT.Char.GetSheHe|U] is the entrenched Regent: $VALUE|=+0$"
+ tfe_imperial_vote_strength_regency_l4:0 "[ROOT.Char.GetSheHe|U] is the deeply entrenched Regent: $VALUE|=+0$"
+ tfe_imperial_vote_strength_regency_l5:0 "[ROOT.Char.GetSheHe|U] is the Regent with full control of the capital: $VALUE|=+0$"
+
+ # ---------------------------------------------------------------
+ # FE archetype candidate_score tooltips.
+ # ---------------------------------------------------------------
+ tfe_candidate_score_dynastic_son:0 "Adult biological son of dying Augustus: $VALUE|=+0$"
+ tfe_candidate_score_son_in_law:0 "Married to a daughter or sister of the dying Augustus: $VALUE|=+0$"
+ tfe_candidate_score_augusta_favor:0 "Favoured by the Augusta: $VALUE|=+0$"
+ imperial_legistlation_low:0 "Senatorial Legistlation: $VALUE|=+0$"
+
+### Override vanilla key tooltip_imperial_vote_strength_emperor_unpurpled. Vanilla loc
+### at game/localization/english/elective_succession_l_english.yml:128 passes
+### `Root.Char` (no `.Self`) which renders as literal "ERROR:[...]" inside scripted
+### modifier scope. Use the working `ROOT.Char.Self` form (vanilla precedent:
+### ACTIVITY_GUEST_BORN_IN_THE_PURPLE_REASON in dlc_ep2_activity_guest_join_chance_modifiers_l_english.yml:120,
+### also a scripted_modifier desc). Keeps the trait as a clickable hyperlink.
+ tooltip_imperial_vote_strength_emperor_unpurpled:0 "[ROOT.Char.GetSheHe|U] was not [GetTrait('born_in_the_purple').GetName( ROOT.Char.Self )]: $VALUE|=+0$"

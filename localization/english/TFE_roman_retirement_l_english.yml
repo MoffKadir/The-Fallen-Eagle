@@ -1,0 +1,33 @@
+﻿l_english:
+ # Withdraw from imperial service — Roman flavor of vanilla renounce_governorship_decision.
+ tfe_roman_imperial_retire_decision: "Withdraw from Imperial Service"
+ tfe_roman_imperial_retire_decision_desc: "The years weigh heavy. It is time to lay down my fasces and let the next generation bear the curule chair."
+ tfe_roman_imperial_retire_decision_tooltip: "Step down from your imperial post and retire to private life."
+ tfe_roman_imperial_retire_decision_effect_tt: "Withdraw from your imperial appointment and retire to your estates."
+ tfe_roman_imperial_retire_decision_tier_tt: "Your primary title is of County rank or higher"
+ tfe_roman_imperial_retire_decision_confirm: "Lay Down the Fasces"
+
+ # Step down as head of noble family — Roman flavor of vanilla renounce_noble_family_title_decision.
+ tfe_renounce_noble_family_title_decision: "Retire from Heading the [ROOT.Char.GetHouse.GetNameNoTooltip] House"
+ tfe_renounce_noble_family_title_decision_desc: "I have led the [ROOT.Char.GetHouse.GetName] for many seasons, and the time has come to pass the standards on. Let my heir take up the burdens of family leadership while I retire to private estate."
+ tfe_renounce_noble_family_title_decision_no_heir_desc: "I have led the [ROOT.Char.GetHouse.GetName] for many seasons. Though no clear heir stands ready, the time has come to step aside."
+ tfe_renounce_noble_family_title_decision_tooltip: "Step down as head of your noble family and hand the role to your heir."
+ tfe_renounce_noble_family_title_decision_tt: "You step down as head of your [noble_family|E] and your [heir|E] takes over"
+ tfe_renounce_noble_family_title_decision_tt.title: "You must hold a [noble_family|E] [title|E]"
+ tfe_renounce_noble_family_title_decision_tt.heir: "Your [heir|E] must be an available adult"
+ tfe_renounce_noble_family_title_decision_confirm: "Let the young sprout"
+
+ # Opt out of imperial appointment merit pool.
+ tfe_roman_not_refusing_appointments_desc: "You are #bold not#! refusing future [appointment|E] requests"
+ tfe_roman_refuse_appointments_decision: "Refuse Further Appointments"
+ tfe_roman_refuse_appointments_decision_desc: "The burdens of office weigh heavily, and I have served Rome long enough. Let it be known that I no longer wish to be considered for further imperial appointments — I shall retire to my estates and leave the empire's business to younger men."
+ tfe_roman_refuse_appointments_decision_tooltip: "Let it be known that you no longer want to be considered for #EMP any#! future [appointment|E] requests until further notice."
+ tfe_roman_refuse_appointments_decision_confirm: "Refuse further appointments"
+ tfe_roman_refuse_appointments_decision_refuse_desc: "Refuse future [appointment|E] requests and remove yourself from the [merit_pool|E] of all potential [titles|E]"
+ tfe_roman_refuse_appointments_decision_accept_desc: "Accept future [appointment|E] requests and add yourself to the [merit_pool|E] of eligible [titles|E]"
+
+ # Re-enter the appointment merit pool.
+ tfe_roman_resume_appointments_decision: "Resume Imperial Service"
+ tfe_roman_resume_appointments_decision_desc: "Enough rest. The empire still has need of me, and I have once more the will to serve. Let my name be added back to the rolls of those eligible for imperial appointment."
+ tfe_roman_resume_appointments_decision_tooltip: "Re-enter the imperial [merit_pool|E] and accept future [appointment|E] requests."
+ tfe_roman_resume_appointments_decision_confirm: "Resume imperial service"

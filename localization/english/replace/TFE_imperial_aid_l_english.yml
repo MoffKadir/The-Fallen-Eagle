@@ -1,0 +1,12 @@
+﻿l_english:
+ tfe_send_imperial_treasury_aid:0 "Send Imperial Treasury Aid"
+ tfe_send_imperial_treasury_aid_desc:0 "Aid [recipient.GetShortUIName] by providing much needed [treasury|E] from Our imperial fisc."
+ tfe_send_imperial_treasury_aid_notification:0 "[actor.GetTitledFirstName] has sent Us a subsidy from the imperial fisc."
+ tfe_imperial_treasury_aid_sent_msg:0 "Imperial Subsidy Dispatched to [recipient.GetTitledFirstName]"
+ aid_giver_opinion:0 "Subsidized my treasury"
+ ALREADY_SENT_TREASURY_AID_WARNING:0 "@warning_icon! #X You have already sent [treasury|E] to [recipient.GetShortUIName], sending more will #underline override#! the existing [opinion|E] modifier!#!"
+ TFE_IMPERIAL_AID_RECIPIENT_POOR:0 "#weak [recipient.GetShortUINameNoTooltip] [treasury] is very low and aid is likely to be greatly appreciated#!"
+ tfe_imperial_aid.0001.t:0 "An Imperial Subsidy"
+ tfe_imperial_aid.0001.opening:0 "To my Most August Colleague,"
+ tfe_imperial_aid.0001.desc:0 "I have noticed your financial struggles, and saw fit to transfer a portion of my treasury to support your own."
+ tfe_imperial_aid.0001.a:0 "Much appreciated!"

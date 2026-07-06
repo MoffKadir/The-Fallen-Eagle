@@ -1,0 +1,35 @@
+﻿l_english:
+ # Walls of Constantinople - Great Project Types
+
+ # Upgrade to Theodosian Walls
+ great_project_type_tfe_walls_constantinople_theodosian:0 "Build the Theodosian Walls"
+ great_project_type_tfe_walls_constantinople_theodosian_desc:0 "The city has outgrown the Constantinian walls. A revolutionary triple-layered defense must be constructed — an inner wall of immense height, a lower outer wall, and a deep moat — stretching from the Sea of Marmara to the Golden Horn. This shall be the greatest fortification the world has ever seen."
+ great_project_type_tooltip_tfe_walls_constantinople_theodosian:0 "Upgrades the Constantinian Walls to the Theodosian Walls at Constantinople"
+
+ great_project_type_tfe_walls_constantinople_theodosian_contribution_stone_masonry:0 "Procure Stone and Materials"
+ great_project_type_tfe_walls_constantinople_theodosian_contribution_stone_masonry_desc:0 "An immense quantity of dressed stone, brick, and mortar is required for the triple wall system — far exceeding any previous fortification effort."
+ great_project_type_tfe_walls_constantinople_theodosian_contribution_workforce:0 "Recruit a Workforce"
+ great_project_type_tfe_walls_constantinople_theodosian_contribution_workforce_desc:0 "An army of laborers must be mustered to construct over six kilometers of triple walls, 96 towers, and the great moat."
+ great_project_type_tfe_walls_constantinople_theodosian_contribution_military_engineers:0 "Commission Military Engineers"
+ great_project_type_tfe_walls_constantinople_theodosian_contribution_military_engineers_desc:0 "The revolutionary triple-wall design requires the Empire's finest military engineers to ensure each layer provides overlapping fields of defense."
+ great_project_type_tfe_walls_constantinople_theodosian_contribution_moat_construction:0 "Excavate the Great Moat"
+ great_project_type_tfe_walls_constantinople_theodosian_contribution_moat_construction_desc:0 "A deep moat must be carved before the outer wall — the proteichisma — to break any assault before it reaches the first line of defense."
+
+ # Build the Sea Walls
+ great_project_type_tfe_walls_constantinople_sea_walls:0 "Complete the Sea Walls"
+ great_project_type_tfe_walls_constantinople_sea_walls_desc:0 "With the mighty Theodosian land walls guarding the western approach, the city's maritime flanks along the Golden Horn and the Sea of Marmara remain vulnerable. A complete circuit of sea walls must be raised to render Constantinople truly impregnable from all directions."
+ great_project_type_tooltip_tfe_walls_constantinople_sea_walls:0 "Upgrades the Theodosian Walls to include the Sea Walls, completing Constantinople's defenses"
+
+ great_project_type_tfe_walls_constantinople_sea_walls_contribution_maritime_materials:0 "Procure Maritime Construction Materials"
+ great_project_type_tfe_walls_constantinople_sea_walls_contribution_maritime_materials_desc:0 "Building walls along the shoreline demands specialized materials — waterproof mortar, heavy stone foundations resistant to wave erosion, and iron reinforcements for the sea gates."
+ great_project_type_tfe_walls_constantinople_sea_walls_contribution_workforce:0 "Recruit a Workforce"
+ great_project_type_tfe_walls_constantinople_sea_walls_contribution_workforce_desc:0 "Laborers skilled in maritime construction are needed to build walls along treacherous coastal terrain where the sea itself fights against the builders."
+ great_project_type_tfe_walls_constantinople_sea_walls_contribution_naval_engineers:0 "Commission Naval Engineers"
+ great_project_type_tfe_walls_constantinople_sea_walls_contribution_naval_engineers_desc:0 "Engineers experienced in harbor fortification must design walls that withstand both naval bombardment and the relentless erosion of the sea."
+ great_project_type_tfe_walls_constantinople_sea_walls_contribution_harbor_fortification:0 "Fortify the Harbors"
+ great_project_type_tfe_walls_constantinople_sea_walls_contribution_harbor_fortification_desc:0 "The harbors along the Golden Horn and Sea of Marmara must be sealed with fortified gates, chains, and towers to deny enemy fleets entry to the city's ports."
+
+ # Tooltips
+ tfe_only_single_walls_project_allowed:0 "A project to upgrade the Walls of Constantinople is already underway"
+ tfe_walls_constantinople_upgrade_to_theodosian:0 "The Constantinian Walls of Constantinople will be replaced with the mighty Theodosian Walls"
+ tfe_walls_constantinople_upgrade_to_sea_walls:0 "The Sea Walls will be constructed, completing Constantinople's defensive circuit"

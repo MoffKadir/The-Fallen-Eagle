@@ -1,0 +1,19 @@
+﻿l_english:
+ republican_government_levy_contribution_mult:0 "[republic|E] $MOD_VASSAL_LEVY_CONTRIBUTION_MULT$"
+ pilgrimage_ethiopia_jerusalem_modifier:0 "Tesalami"
+ #pejtt:0 "Because I'm an Ethiopian Christian who journeyed to Jerusalem, I gain extra piety"
+ dynnpat_pre_igbo:0 "'"
+
+ LEGACY_DYNASTY_ASAWIRA_UNLOCK_DESCRIPTION: "Can recruit [GetMaA('pushtigban').GetName] as [men_at_arms|E]"
+ LEGACY_DYNASTY_ASAWIRA_UNLOCK_DESCRIPTION_WARNING: ""
+
+ BOOKMARK_RELATION_TFE_ENEMY:0 "(Enemy)"
+ BOOKMARK_RELATION_TFE_WIFE_STEPMOTHER_AUNT:0 "(Wife/Stepmother)"
+ BOOKMARK_RELATION_TFE_VASSAL:0 "(Vassal)"
+ BOOKMARK_RELATION_TFE_REGENT:0 "(Regent)"
+ BOOKMARK_RELATION_TFE_WIFE_NIECE:0 "(Wife/Niece)"
+
+ saxon_confederation_name_setup:0 "Saxonian Confederation" #what it would be named if it was created in regular gameplay
+ frisian_confederation_name_setup:0 "Frisian Confederation"
+ alemannic_confederation_name_setup:0 "Alemannic Confederation"
+ bavarian_confederation_name_setup:0 "Bavarian Confederation"
