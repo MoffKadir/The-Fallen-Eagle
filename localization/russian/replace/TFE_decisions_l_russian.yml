@@ -4,13 +4,28 @@
  new_official_imperial_faith_decision_desc:0 "Хотя моя вера сильна, и все граждане моей империи стремятся принять её, некоторые сопротивляются, утверждая, что их старые убеждения защищены имперским законом.\n\nПришло время принять новый имперский указ, объявляющий мою конфессию единственной и официальной религией Империи."
  new_official_imperial_faith_decision_confirm:0 "За верующих!"
  new_official_imperial_faith_decision_tooltip:0 "Сделать [ROOT.Char.GetFaith.GetAdjective] единственной [Concept('official_faith', 'официальной религией')|E] империи!"
- must_use_new_official_imperial_faith_decision:0 "Вы должны принять [decision|El] #V $new_official_imperial_faith_decision$#!"
+ must_use_new_official_imperial_faith_decision:0 "You must use the #V $new_official_imperial_faith_decision$! [decision|E] or $change_state_faith$#! [decision|E]"
+ change_official_faith_localization:0 "After changing your Imperial Faith or State Faith, you have to wait 20 years Until you can reject or change it again"
+
+ new_official_imperial_faith_decision_ep3:0 "Proclaim the Official Imperial Faith"
+ # new_official_imperial_faith_decision_ep3_desc:0 "While my faith is strong and all the citizens of my Empire are eager to convert, some resist, arguing instead that their old convictions are protected under Imperial law.\n\nI, along my councillors, have drafted a new Imperial decree declaring my faith to be the sole and official Faith of the Empire. With this new act, thousands of people will become our new brethren, and the Empire will finally be united in spirit as well as in body."
+ new_official_imperial_faith_decision_ep3_desc:0 "While my faith is strong and all the citizens of my Empire are eager to convert, some continue to resist, arguing instead that their old convictions are protected under Imperial law.\n\nIt is time to pass a new Imperial decree, declaring my faith to be the sole and official faith of the empire!"
+ new_official_imperial_faith_decision_ep3_confirm:0 "For the faithful!"
+ new_official_imperial_faith_decision_ep3_tooltip:0 "Make [ROOT.Char.GetFaith.GetName] the only [official_faith|E] of the Empire!"
+ must_use_new_official_imperial_faith_decision_ep3:0 "You must use the #V $new_official_imperial_faith_decision_ep3$! [decision|E] or $change_state_faith$#! [decision|E]"
+ 
+ new_official_imperial_faith_decision_ep3_effect_old_faith_tt:0 "[old_faith.GetName] loses its status of [official_faith|E] within the [empire.GetName]"
+ new_official_imperial_faith_decision_ep3_effect_new_faith_tt:0 "[new_faith.GetName] becomes the new [official_faith|E] of the [empire.GetName]"
+ new_official_imperial_faith_decision_ep3_effect_conversion_tt:0 "Every County within the Empire #N not#! sharing the Emperor's [faith|E]"
+ new_official_imperial_faith_decision_ep3_effect_conversion_non_religion_tt:0 "Has a #V 10%#! chance of converting to [new_faith.GetName] if they #N do not share#! the Emperor's [religion|E]"
+ new_official_imperial_faith_decision_ep3_effect_conversion_religion_tt:0 "Has a #V 40%#! chance of converting to [new_faith.GetName] if they #P share#! the Emperor's [religion|E]"
 
  new_official_imperial_faith_decision_effect_old_faith_tt:0 "[old_faith.GetAdjective] теряет свой статус [Concept('official_faith', 'официальной религии')|E] в границах державы [empire.GetName]"
  new_official_imperial_faith_decision_effect_new_faith_tt:0 "[new_faith.GetAdjective] становится новой [Concept('official_faith', 'официальной религией')|E] в державе [empire.GetName]"
  new_official_imperial_faith_decision_effect_conversion_tt:0 "Каждое графство в пределах империи, #N не#! разделяющее [Concept('faith', 'конфессию')|E] императора"
  new_official_imperial_faith_decision_effect_conversion_non_religion_tt:0 "Имеет #V 10%#! вероятность обращения в [new_faith.GetAdjective], если они #N не разделяют#! [Concept('religion', 'конфессию')|E] императора"
  new_official_imperial_faith_decision_effect_conversion_religion_tt:0 "Имеет #V 40%#! шанс обращения в [new_faith.GetAdjective], если они #P разделяют#! [Concept('religion', 'религию')|E] императора"
+
  new_official_imperial_faith_effect_primary_empire_becomes_hof_title_tt:0 "[empire.GetName] становится новым обладателем [Concept('title', 'титула')|E] [Concept('head_of_faith', 'главы конфессии')|E] [new_faith.GetAdjective]"
  new_official_imperial_faith_effect_can_challenge_hof_title_tt:0 "Поскольку [Concept('title', 'титул')|E] [Concept('head_of_faith', 'главы конфессии')|E] [new_faith.GetAdjective] уже существует, вы получите [casus_belli|El], чтобы #V оспорить его#!"
  reject_official_faith:0 "Отвергнуть официальную имперскую религию"
@@ -99,15 +114,10 @@
  TFE_li_ling_already_done_requirement:0 "Никакая другая [dynasty|El] ещё не пыталась заявить о своём происхождении от Ли Лина."
  han_opinion:0 "Мнение хань"
 
- become_emperor_of_gaul_decision:0 "Возродить Галльскую империю"
- become_emperor_of_gaul_decision_desc:0 "Во время кризиса III века неустойчивое состояние Римской империи привело к образованию двух отколовшихся империй, одной из которых была Галльская империя, сосредоточенная вокруг Галлии и Британии. Несмотря на то, что Аврелиан восстановил римское правление в Галлии и Британии ближе к завершению кризиса, надвигающаяся катастрофа, с которой столкнулась Западная Римская империя, требует необходимого разделения власти; правительство в Медиолане оказалось неспособным управлять домом, растянутым до предела, поэтому восстановление Галльской империи необходимо для сохранения римского правления до тех пор, пока Западный Рим продолжает стоять на милости внутренних и внешних опасностей."
- become_emperor_of_gaul_decision_tooltip:0 "Один шаг к величию..."
- become_emperor_of_gaul_decision_confirm:0 "Империя снова будет существовать!"
-
- integrate_hispania_gallic_empire:0 "Интегрировать Испанию"
- integrate_hispania_gallic_empire_desc:0 "Испания какое-то время была частью Галльской империи. Мы должны вернуть её и интегрировать как провинцию в нашу империю!"
- integrate_hispania_gallic_empire_tooltip:0 "Испания должна снова стать нашей."
- integrate_hispania_gallic_empire_confirm:0 "На шаг ближе к контролю над Римом..."
+ restore_the_gallic_roman_empire:0 "Reunite the Gallic Roman Empire"
+ restore_the_gallic_roman_empire_desc:0 "The loyal provinces of Gaul have been abandoned to ruin and overrun by petty warlords. It falls to me to gather the remnants of the legions, unite the Gallic heartland, and forge a new empire in the West."
+ restore_the_gallic_roman_empire_tooltip:0 "One step to greatness..."
+ restore_the_gallic_roman_empire_confirm:0 "Salus Imperii!"
 
  restore_palmyrene_empire_decision:0 "Возродить Пальмирскую империю"
  restore_palmyrene_empire_desc:0 "Во время кризиса III века неустойчивое состояние Римской империи привело к образованию двух отколовшихся империй, одной из которых была Пальмирская империя с центром в Леванте и Южной Анатолии. Несмотря на то, что царица Зенобия не смогла превзойти успехи своего мужа Одената, шаткое положение Восточной Римской империи привело к необходимости разделения власти для обеспечения римского влияния в восточных провинциях!"
@@ -250,11 +260,11 @@
  aksum_monument.0001.a:0 "Слава Аксуму!"
 
  # Build Djeddar Decision 
- build_djeddar_decision:0 "Построить джеддар для моего предшественника"
+ build_djeddar_decision:0 "Построить базину для моего предшественника"
  build_djeddar_decision_tooltip:0 "Доставить вашего предшественника в место упокоения и получить [piety|El] и [opinion|El] [Concept( 'vassal', 'вассалов' )|E]"
- build_djeddar_decision_desc:0 "Мой предшественник скончался. Традиция диктует, что они должны быть похоронены в джеддаре."
- build_djeddar_decision_confirm:0 "Построить джеддар"
- build_djeddar_vassals:0 "Каждый вассал, который одобряет джеддары"
+ build_djeddar_decision_desc:0 "Мой предшественник скончался. Традиция диктует, что они должны быть похоронены в базину."
+ build_djeddar_decision_confirm:0 "Построить базину"
+ build_djeddar_vassals:0 "Каждый вассал, который одобряет базину"
 
  # Reunite Huns - Become Heir of Attila 
  restore_black_huns_decision:0 "Восстановить империю гуннов"
@@ -523,3 +533,67 @@
  start_amalasuntha_coup_tooltip:0 "Ядро наших земель вновь в безопасности"
  start_amalasuntha_coup_custom_tooltip:0 "Вы потратите 250 престижа"
  start_amalasuntha_coup_confirm:0 "Подтвердить"
+
+ #Alexandria Building Switching
+ build_alexandria_temple:0 "Break Ground at Alexandria for a Temple"
+ build_alexandria_temple_desc:0 "The Library of Alexandria belongs in the dustbin of history. We shall build a temple to better guide our people instead!"
+ build_alexandria_temple_tooltip:0 "Clear ground for a holy building at Alexandria"
+ build_alexandria_temple_custom_tooltip:0 "You will spend 250 Piety"
+ build_alexandria_temple_confirm:0 "Confirm"
+
+ build_alexandria_library:0 "Break Ground at Alexandria for the Library"
+ build_alexandria_library_desc:0 "It is time to lay the groundwork to rebuild the Library of Alexandria"
+ build_alexandria_library_tooltip:0 "Clear ground for the Library of Alexandria"
+ build_alexandria_library_custom_tooltip:0 "You will spend 250 Piety"
+ build_alexandria_library_confirm:0 "Confirm"
+
+ #New Decision Group Types
+ decision_group_type_cultural: "Cultural Decisions"
+ decision_group_type_religious: "Religious Decisions"
+
+ #Found an unlanded kingdom 
+ found_unlanded_kingdom_decision: "Found an Unlanded Kingdom"
+ found_unlanded_kingdom_decision_confirm: "Gather our people"
+ found_unlanded_kingdom_decision_tooltip: "Found a new unlanded kingdom title"
+ create_new_unlanded_kingdom: "You create a new unlanded Kingdom"
+
+ #Form the Bulgarian Empire
+ form_bulgarian_empire_decision:0 "Form the Bulgarian Empire"
+ form_bulgarian_empire_decision_desc:0 "As our people have conquered the Balkans, I suppose we need our own realm, to continue having a foothold in the Balkans."
+ form_bulgarian_empire_decision_tooltip:0 "Found the Bulgarian Empire and go down in History."
+ form_bulgarian_empire_decision_confirm:0 "Our new Home is Forever Ours!"
+ form_bulgarian_empire_decision_effect_tooltip:0 "You gain the title Empire of Bulgaria."
+ form_bulgarian_empire_decision_effect_tooltip_second:0 "Every kingdom in [GetGeographicalRegion('TFE_region_bulgarian_empire').GetName] becomes a de jure member of Bulgaria"
+
+ #Kemet Restoration
+
+ restore_kemet_decision:0 "Restore the Egyptian Kingdom"
+ restore_kemet_decision_desc:0 "For centuries, the peoples of Egypt have been ruled by others. Their lands have been fought over by the Romans, Greeks, and Persians. But no more! It is time we restore the Egyptian Kingdom of old and create a new era for the Egyptian people!"
+ restore_kemet_decision_confirm:0 "Egypt for Egyptians!"
+ restore_kemet_decision_tooltip:0 "It is time we restore the Kingdom of old"
+ kemet_replace_titles_effect_tooltip:0 "Aegyptus and all other Egyptian Kingdom titles will be destroyed"
+
+ TFE_kemet_traditional_borders:0 "Traditional Egyptian Borders"
+
+ kemet_restored.0001.t:0 "Kemet Restored"
+ kemet_restored.0001.desc:0 "My vassals and courtiers gather around me, as I prepare to announce to the people of Egypt their liberation. No more! No more shall Roman rule exploit these lands! No more shall Greek rule corrupt these lands! No more shall Persian rule devastate these lands! These lands belong to the Egyptian people!"
+ kemet_restored.0001.a:0 "Egypt for Egyptians!"
+
+ k_kemet:0 "Kemet"
+ k_kemet_adj:0 "Kemeti"
+
+ TFE_formed_kemet_house_modifier:0 "Rulers of the Nile"
+
+ #Move capital to Rome
+
+ move_capital_to_rome_decision:0 "Move the Capital to Rome"
+ move_capital_to_rome_decision_desc:0 "The city of Rome is the rightful capital and namesake of the Roman Empire, we should move to restore it's rightful place as the beating heart of the Empire."
+ move_capital_to_rome_decision_confirm:0 "Back to where it all began"
+ move_capital_to_rome_decision_tooltip:0 "Back to where it all began"
+ constantinople_to_rome_dev_exchange_tt: 0 "Rome's development will #P greatly increase,#! #N at the expense of Constantinople. #!"
+
+ #Theme Reform Decisions
+ theme_reform_decision_1:0 "Reform the Anatolian Administration"
+ theme_reform_decision_1_desc:0 "With the complete loss of Syria, our heartlands in Anatolia lay in danger, and our current administration is not prepared for it's defense, we must re-organize the current Anatolian administration if our empire is to survive any longer."
+ theme_reform_decision_1_tooltip:0 "May God help the Romans"
+ theme_reform_decision_1_confirm:0 "Re-organize the frontier!"

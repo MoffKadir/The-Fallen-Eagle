@@ -5,6 +5,7 @@
  culture_parameter_unlock_maa_ayyar:0 "Доступны [men_at_arms|El] — [GetMaA('ayyar').GetName]"
  culture_parameter_unlock_maa_metsanvartija:0 "Доступны [men_at_arms|El] — [GetMaA('metsanvartija').GetName]"
  culture_parameter_unlock_maa_horse_archers:0 "Доступны [men_at_arms|El] — [GetMaA('horse_archers').GetName]"
+ unlock_maa_horse_archers_name: "[GetCultureTradition('tradition_horse_lords').GetName]"
  culture_parameter_unlock_maa_mubarizun:0 "Доступны [men_at_arms|El] — [GetMaA('mubarizun').GetName]"
  culture_parameter_unlock_maa_mulaththamun:0 "Доступны [men_at_arms|El] — [GetMaA('mulaththamun').GetName]"
  culture_parameter_unlock_maa_archers_of_the_nile:0 "Доступны [men_at_arms|El] — [GetMaA('archers_of_the_nile').GetName]"
@@ -22,6 +23,13 @@
  culture_parameter_unlock_maa_longbowmen:0 "Доступны [men_at_arms|El] — [GetMaA('longbowmen').GetName]"
  culture_parameter_unlock_maa_huscarls:0 "Доступны [men_at_arms|El] — [GetMaA('huscarl').GetName]"
  culture_parameter_unlock_maa_huanch_vaulter:0 "Доступны [men_at_arms|El] — [GetMaA('guanch_vaulter').GetName]"
+ culture_parameter_unlock_maa_ayrudzi: "Can recruit [GetMaA('ayrudzi').GetName] as [men_at_arms|E]"
+ culture_parameter_unlock_maa_conrois: "Can recruit [GetMaA('conrois').GetName] as [men_at_arms|E]"
+ culture_parameter_unlock_maa_akritai: "Can recruit [GetMaA('akritai').GetName] as [men_at_arms|E]"
+ culture_parameter_unlock_maa_ballistrai: "Can recruit [GetMaA('ballistrai').GetName] as [men_at_arms|E]"
+ culture_parameter_unlock_maa_skoutatoi: "Can recruit [GetMaA('skoutatoi').GetName] as [men_at_arms|E]" 
+ culture_parameter_unlock_maa_varangian_guards: "[emperors|E] have access to the #high $found_varangian_guard_decision$#! [decision|E], which enables [GetMaA('varangian_guards').GetName] as [men_at_arms|E]"
+
 
  # Early Medieval Era 
  culture_parameter_unlock_maa_khandayat:0 "Доступны [men_at_arms|El] — [GetMaA('khandayat').GetName]"
@@ -171,8 +179,8 @@
  innovation_men_at_arms_desc:0 "Обучив и снарядив регулярную армию, которая будет постоянно в распоряжении наших правителей, мы заложим краеугольный камень в основание централизованной власти."
 
  ##Roman MAA 
- innovation_comitatenses:0 "Комитаты"
- innovation_comitatenses_desc:0 "Во время правления Диоклетиана было проведено множество реформ, которые радикально изменили то, как армия сражалась в поле. Основная элитная боевая часть легионов - которые теперь назывались комитатами - была переведена в резервные части, а пограничные войска поддерживали мир и выполняли большую часть работы пехотных частей старого образца."
+ innovation_legio:0 "Legio"
+ innovation_legio_desc:0 "During the reign of Diocletian, many reforms were put into place to drastically change how the army fought in the field. The main elite fighting part of the legions were reorganized into mobile field army units, while border troops kept the peace and did most of the garrison work."
 
  innovation_palatinae:0 "Палатины"
  innovation_palatinae_desc:0 "Palatinae, или дворцовая гвардия, были самыми элитными и ветеранскими войсками, преданными непосредственно самому императору. Эффективно владея мечом и щитом, эти люди могли прорвать любой строй."
@@ -205,11 +213,20 @@
  innovation_african_horse_archers:0 "Африканские конные лучники"
  innovation_african_horse_archers_desc:0 "Конные лучники обеспечивают мощное сочетание мобильности, дальности и наносимого урона. В то время как конные лучники степей могут быть более известными, лучники Западной и Центральной Африки не менее смертоносны."
 
+ innovation_african_cattle_riders:0 "African Cattle Riders"
+ innovation_african_cattle_riders_desc:0 "Bovine mounts were used by nomads in Africa, who preferred them as they were less prone to disease in tropical climates versus horses."
+
  innovation_camel_horse_archers:0 "Верблюжьи лучники"
  innovation_camel_horse_archers_desc:0 "Верблюд особенно подходит для ведения войны в пустыне и засушливых районах. Если мы посадим лучников на верблюдов, нас будет почти не остановить!"
 
  innovation_african_pikemen:0 "Носители длинного щита"
  innovation_african_pikemen_desc:0 "Вы не получите стрелу в колено, если ваш щит достаточно велик."
+
+ innovation_reindeer_cavalry:0 "Reindeer Riders"
+ innovation_reindeer_cavalry_desc:0 "Ho! *Thwack* Ho! *Thwack* Ho! *Thwack*"
+
+ innovation_koursons:0 "Koursons"
+ innovation_koursons_desc:0 "Historically recruited from the Coptic population, these naval brigades were specialized in combat around the Nile."
 
  tradition_tfe_byzantine_army_name:0 "Византийская армия"
  tradition_tfe_byzantine_army_desc:0 "В этой культуре живут армейские традиции Восточной Римской империи."
@@ -222,3 +239,6 @@
 
  tfe_maa_hippo_toxotai:0 "Гиппотоксоты"
  tfe_maa_hippo_toxotai_flavor:0 "Бронированные конные лучники, сражающиеся по тактике гуннского стиля, эти всадники разрывают своих врагов на части до того, как основная часть кавалерии нанесет удар."
+
+ innovation_pole_vault:0 "Pole Vault"
+ innovation_pole_vault_desc:0 "The pole vault, is a simple invention which requires much training and practice to master. A skilled vaulter will be able to propel themselves forward over great gaps and tall rocks, as well as over some fortifications."

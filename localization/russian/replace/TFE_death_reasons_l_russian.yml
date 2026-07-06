@@ -8,3 +8,5 @@
  #death_defenestration_killer: "был выброшен из окна [TARGET_CHARACTER.GetUIName]" #NT!
  death_sacrificed_to_ancestor: "был принесён в жертву при погребении предка"
  death_sacrificed_to_ancestor_killer: "был принесён в жертву при погребении [TARGET_CHARACTER.GetUINamePossessive] предка"
+ death_earthquake:1 "perished in an earthquake"
+ death_tsunami:1 "was killed by a tsunami after an earthquake"

@@ -15,6 +15,7 @@
  MIGRATION_WAR_NAME: "Миграция в [TITLE.GetNameNoTier]"
  MIGRATION_WAR_NAME_BASE: "[ATTACKER.GetPrimaryTitle.GetAdjective][DEFENDER.GetPrimaryTitle.GetName]"
  MIGRATION_NAME_CB: "Миграция"
+ germanic_migration_cb: "Миграция"
  MASS_MIGRATION_WAR_NAME: "Массовая миграция в [TITLE.GetNameNoTier]"
  MASS_MIGRATION_WAR_NAME_BASE: "[ATTACKER.GetPrimaryTitle.GetAdjective][DEFENDER.GetPrimaryTitle.GetName]"
  MASS_MIGRATION_NAME_CB: "Массовая миграция"
@@ -103,9 +104,9 @@
   
  domination_gaul_cb_victory_desc: "Франки берут под контроль все титулы и вассалов в Аквитании и Франции"
  domination_gaul_cb_defeat_desc: "Готы берут под контроль все титулы и вассалов в Аквитании и Франции"
- GAUL_DOMINATION_WAR_NAME: "Война за господство над $e_gaul$"
+ GAUL_DOMINATION_WAR_NAME: "Война за господство над Галией"
  GAUL_DOMINATION_WAR_NAME_BASE: "[ATTACKER.GetPrimaryTitle.GetAdjective][DEFENDER.GetPrimaryTitle.GetName]"
- GAUL_DOMINATION_CB_NAME: "Война за господство над $e_gaul$"
+ GAUL_DOMINATION_CB_NAME: "Война за господство над Галией"
   
  GOTHIC_INVASION_ITALY_WAR_NAME: "Остроготское вторжение в Италию"
   
@@ -136,11 +137,17 @@
  SLAVE_RAID_WAR_NAME_BASE: "[ATTACKER.GetPrimaryTitle.GetAdjective][DEFENDER.GetPrimaryTitle.GetName]"
  SLAVE_RAID_CB_SPECIFIC_NAME: "Рейд за военными рабами против [DEFENDER.GetPrimaryTitle.GetBaseNameNoTier]"
   
- #476 Truces 
+ #361, 476 Truces and modifiers
  ODOACER_TRUCE: "Переворот Одоакра"
+ NEPOS_TRUCE:0 "A chance to reclaim Italy"
+ JULIAN_STORY:0 "An uneasy tension yet to be broken"
  GOTH_TRUCE: "Готские войны"
  SICILY_TRUCE: "Продажа Сицилии" #NT!
-  
+
+ #532 Truce
+ JUSTINIAN_TRUCE_VANDAL:0 "Gelimer's Coup"
+ JUSTINIAN_TRUCE_OSTROGOTH:0 "An Uneasy Peace"
+
  ### Theodoric Wars 
  war_476_theodoric_wars: "Война теодориков"
  THEODORIC_WAR_NAME: "Война теодориков"
@@ -188,7 +195,6 @@
  cb_gothic_wars_amalasuntha: "Готская война"
  cb_gothic_wars_amalasuntha_NAME: "Готская война"
  cb_gothic_wars_amalasuntha_NAME_BASE: "[ATTACKER.GetPrimaryTitle.GetAdjective][DEFENDER.GetPrimaryTitle.GetName]"
- cb_gothic_wars_amalasuntha_NAME: "Готская война"
  cb_gothic_wars_amalasuntha_victory_desc: "Остготы восстановят контроль."
  cb_gothic_wars_amalasuntha_victory_desc_attacker: "Вы получите земли, захваченные римлянами."
  cb_gothic_wars_amalasuntha_victory_desc_defender: "Вы завоюете земли остготов и присягнете на верность римлянам."
@@ -221,3 +227,12 @@
  WHITE_PEACE_ACCEPTED:0 "Наше предложение о мире принято!"
 
  gothic_independence_war:o "Возрождение готов"
+
+ hunnic_subjugation_caucasus_tt:0 "The subjugation of the Caucasus begins"
+
+ italian_gothic_invasion_cb: "Invasion of Italy"
+ italian_gothic_invasion_cb_theodoric: "Invasion of Italy"
+ BOLGHAR_MIGRATION_WAR_NAME:0 "Bolghar Migration to [TITLE.GetNameNoTier]"
+ BOLGHAR_MIGRATION_WAR_NAME_BASE:0 "[ATTACKER.GetPrimaryTitle.GetAdjective][DEFENDER.GetPrimaryTitle.GetName]"
+ BOLGHAR_MIGRATION_NAME_CB:0 "Bolghar Migration"
+ bolghar_migration_cb: "Bolghar Migration"

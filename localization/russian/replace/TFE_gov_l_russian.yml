@@ -1,11 +1,13 @@
 ﻿l_russian:
  city_state_government: "Город-государство"
+ city_state_government_with_icon:0 "@government_type_city_state! $city_state_government$"
  city_state_government_adjective: "Город-государственн"
  city_state_government_realm: "Город-государство"
  city_state_government_desc: "Города-государства - это самоуправляющиеся царства, которые управляют экономической и политической системами на своей территории"
  city_state_government_vassals_label: ""
   
  trade_city_state_government: "Город-государство Оазис" #NT!
+ trade_city_state_government_with_icon:0 "@government_type_trade_city_state! $trade_city_state_government$"
  trade_city_state_government_adjective: "Город-государство Оазис" #NT!
  trade_city_state_government_realm: "Город-государство Оазис" #NT!
  trade_city_state_government_desc: "Города-государства-оазисы — это города или мелкие королевства, которые, несмотря на свои меньшие размеры, обладают большим влиянием и властью, поскольку контролируют ключевые торговые пути. Их успех и неудача во многом зависят от стабильности и прибыльности этих торговых путей." #NT!
@@ -16,38 +18,44 @@
  MONTHLY_EXPENSES_ECOSTAB: "#N Ежемесячные расходы#!" #NT!
  ECOSTAB_OASES_ECOSTAB: "#P Удерживаемые оазисы#!" #NT!
  ECOSTAB_CURRENT: "#V Текущий#!" #NT!
-  
- nomadic_government: "Кочевники"
- nomadic_government_adjective: "Кочевническ"
- nomadic_government_realm: "Кочевники"
- nomadic_government_desc: "Кочевые племена никогда не оседают на одном месте, а постоянно перемещаются в поисках ресурсов."
- nomadic_government_vassals_label: ""
-  
+ 
  autocratic_government: "Автократия"
+ autocratic_government_with_icon:0 "@government_type_autocratic! $autocratic_government$"
  autocratic_government_adjective: "Автократическ"
  autocratic_government_realm: "Автократическое государство"
  autocratic_government_desc: "- Независимые правители используют имперскую компетентность\n\n#F Римская административная система представляла собой сложное сочетание гражданской и военной административной власти. Магистраты назначались для надзора за регионами и обеспечения солдатами и налогами центрального автократического правительства.#!"
  autocratic_government_vassals_label: ""
-  
+
+ autocratic_government_ep3:0 "Autocratic"
+ autocratic_government_ep3_with_icon:0 "@government_type_autocratic! $autocratic_government$"
+ autocratic_government_ep3_adjective:0 "Autocratic"
+ autocratic_government_ep3_realm:0 "Autocratic State"
+ autocratic_government_ep3_desc:1 "- Independent rulers use [imperial_competence|E]\n\n#F The Roman Administrative system was a complex mix of civilian and military administrative power. Magistrates were appointed to oversee regions and insure they provided [soldiers|E] and [taxes|E] to the central Autocratic Government.#!"
+ autocratic_government_ep3_vassals_label:1 ""
+
  legion_government: "Легион"
+ legion_government_with_icon:0 "@government_type_legion! $legion_government$"
  legion_government_adjective: "Легионерск"
  legion_government_realm: "Государство легионеров"
  legion_government_desc: "Города в пределах латинизированного домена могут быть предназначены для вербовки и сбора легионов, предоставляя опытные подразделения для службы на поле боя."
  legion_government_vassals_label: ""
   
  eranshar_government: "Эраншахр"
+ eranshar_government_with_icon:0 "@government_type_eranshar! $eranshar_government$"
  eranshar_government_adjective: "Эраншахрск"
  eranshar_government_realm: "Бюрократия Эраншахра"
  eranshar_government_desc: "Административные учреждения Эраншахра подчинялись власти шаханшаха в рамках сложной бюрократической системы. Она была направлена в первую очередь на централизацию империи и передачу шаханшаху большей части власти в виде [Concept( 'soldiers', 'солдат' )|E] и [Concept( 'tax', 'налогов' )|E]. Это, однако, не мешало многим дворянам игнорировать указы шаханшаха и отправлять только [taxes|El], сохраняя при этом своих [Concept( 'soldiers', 'солдат' )|E]."
  eranshar_government_vassals_label: ""
   
  caliphate_government: "Халифат"
+ caliphate_government_with_icon:0 "@government_type_caliphate! $caliphate_government$"
  caliphate_government_adjective: "Халифатск"
  caliphate_government_realm: "Администрация халифата"
  caliphate_government_desc: "Администрация халифата - это система управления для халифов и претендентов на халифат. Она сосредоточена на управлении религией королевства и даже окружающими независимыми государствами, если таковые имеются. Халиф также должен поддерживать свой авторитет на высоком уровне, чтобы сохранить уважение своего народа. Наконец, халиф может управлять сбором закята и его влиянием на социальное благополучие и распределение богатства."
  caliphate_government_vassals_label: ""
   
  muslim_government: "Клан"
+ muslim_government_with_icon:0 "@government_type_muslim! $muslim_government$"
  muslim_government_adjective: "Кланск"
  muslim_government_realm: "Исламская администрация"
  muslim_government_desc: "Исламская администрация - это система управления для мусульманских правителей, не заинтересованных в том, чтобы стать халифом."
@@ -57,24 +65,51 @@
  caste_opinion: "Благородная чистота"
   
  gupta_government: "Брахмическая бюрократия"
+ gupta_government_with_icon:0 "@government_type_gupta! $gupta_government$"
  gupta_government_adjective: "Брахмическо бюрократическ"
  gupta_government_realm: "Брахмическая бюрократия"
  gupta_government_desc: "Брахмическая бюрократия - основная система управления в империи Гупта. Она была направлена в первую очередь на централизацию империи и передачу большей части власти самратам в виде солдат и налогов. Аристократия империи также придавала большое значение благородной чистоте, поскольку наличие низкородных родителей могло снизить ваш авторитет в их глазах. Брахмическая бюрократия также сосредоточилась на культурной ассимиляции и религиозном обращении жителей империи Гупта."
  gupta_government_vassals_label: ""
   
  imperial_cult_government: "Имперский культ"
+ imperial_cult_government_with_icon:0 "@government_type_imperial_cult! $imperial_cult_government$"
  imperial_cult_government_adjective: "Имперско-Культийск"
  imperial_cult_government_realm: "Имперский культ"
  imperial_cult_government_desc: "- Правители могут владеть храмовыми владениями\n\n#F В некоторых конфессиях должность главы веры занимает император. Император часто считается хотя бы частично божественным, и ослушаться его слова - значит ослушаться богов.#!"
  imperial_cult_government_vassals_label: ""
-  
+
+ administrative_government:1 "Bureaucratic"
+ administrative_government_with_icon:1 "@government_type_imperial! $imperial_government$"
+ administrative_government_adjective:1 "Bureaucratic"
+ administrative_government_realm:1 "Bureaucratic State"
+ administrative_government_desc:1 "- [empire|E]-tier rulers use [imperial_competence|E]\n\n#F The Roman Administrative system was a complex mix of civlian and military administrative power. Magistrates were appointed to oversee regions and insure they provided [soldiers|E] and [taxes|E] to the central imperial government.#!"
+ administrative_government_vassals_label:1 "[administrative|E] [obligations|E] are based on [GetPlayer.Custom('GetProvinceAdministrationConcept')]"
+ administrative_obligations:1 "Bureaucratic Obligations"
+ administrative_themes:1 "Available Bureaucratic Types"
+
+ roman_imperial_government:0 "Roman Imperial"
+ roman_imperial_government_with_icon:0 "@government_type_imperial! $roman_imperial_government$"
+ roman_imperial_government_adjective:0 "Roman Imperial"
+ roman_imperial_government_realm:0 "Roman Imperial State"
+ roman_imperial_government_desc:0 "- Independent rulers use [influence|E]\n- Uses [treasury|E]\n\n#F The Roman Imperial system binds provincial office, military command, and aristocratic estate management into a single hierarchy serving the emperor. Governors and commanders are appointed to administer territories, furnish [soldiers|E], and channel wealth into the central state.#!"
+ roman_imperial_government_vassals_label:1 "[administrative|E] [obligations|E] are based on [GetPlayer.Custom('GetProvinceAdministrationConcept')]"
+ roman_imperial_government_house_attribute_flavor_name:0 "[powerful_family_attribute|E]"
+ roman_imperial_government_house_attribute_flavor_name_no_tooltip:0 "$game_concept_powerful_family_attribute$"
+ roman_imperial_icon_concept:0 "[roman_imperial_i|E]"
+ game_concept_roman_imperial:0 "Roman Imperial"
+ game_concept_roman_imperial_desc:0 "The Roman Imperial system binds provincial office, military command, and aristocratic estate management into a single hierarchy serving the emperor."
+ game_concept_roman_imperial_i:0 "@government_type_imperial!"
+ game_concept_roman_imperial_government:0 "Roman Imperial Government"
+
  roman_government: "Латинская Монархия"
+ roman_government_with_icon:0 "@government_type_roman! $roman_government$"
  roman_government_adjective: "Латинско-Монархическ"
  roman_government_realm: "Латинская монархия"
  roman_government_desc: "Отличаясь от римской бюрократии, правители не управляют империей и ее политикой, вместо этого они проводят время, управляя своим поместьем и добиваясь военной должности или должности в сенате, если таковые имеются в империи.\n\n-Быть $roman_government_realm$ и независимым, медленно заставит вас преобразоваться в $feudal_government$, когда будет открыта Феодализация."
  roman_government_vassals_label: ""
   
  gana_sangha_government: "Гана Сангха"
+ gana_sangha_government_with_icon:0 "@government_type_gana_sangha! $gana_sangha_government$"
  gana_sangha_government_adjective: "Гана Сангха"
  gana_sangha_government_realm: "Гана Сангха"
  gana_sangha_government_desc: "Гана Сангха — это тип племенной конфедерации, где вассалы избирают доблестных лидеров, которые должны защищать свои земли и права и приносить им славу в войне, что представлено [liege_aggressiveness|E]. Лидер может настаивать на централизации правительства со своей родословной в качестве постоянного главы."

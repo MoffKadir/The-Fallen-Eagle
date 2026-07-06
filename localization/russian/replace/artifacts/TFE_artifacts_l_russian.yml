@@ -27,7 +27,7 @@
  artifact_westregalia_description:0 "Регалии, принадлежавшие монархам Западной Римской империи, являются знаком могущества, величия и статуса над вашими вассалами."
   
  artifact_eastregalia_name:0 "Регалии Восточной Римской империи"
- artifact_eastregalia_description:0 "Регалии, принадлежавшие монархам Западной Римской империи, являются знаком могущества, величия и статуса над вашими вассалами."
+ artifact_eastregalia_description:0 "Регалии, принадлежавшие монархам Восточной Римской империи, являются знаком могущества, величия и статуса над вашими вассалами."
 
  artifact_spatha_name:0 "Римская спата"
  artifact_spatha_description:0 "Спата была типом длинного меча, использовавшегося на территории Римской империи в период с I по VI века нашей эры. Римская спата использовалась в военных конфликтах и для гладиаторских боев."
@@ -75,6 +75,9 @@
  artifact_lorica_description:0 "Чешуйчатый корсет состоит из рядов отдельных кожаных чешуек, сшитых вместе в линии, причем каждый ряд затем укладывается под соседним верхним уровнем. Однако в целом кираса была бы наиболее полезна против ножей, дубинок и тому подобного, а не против любого более элитного оружия."
  artifact_aksumhalberd_name:0 "Алебарда-полумесяц"
  artifact_aksumhalberd_description:0 "В основном церемониальная по своей природе, эта алебарда имеет символ полумесяца на навершии, похожий на символы, встречающиеся на многих аксумских монетах."
+
+ artifact_mythicharpoon_name:0 "Harpoon of Faran Maka Bote"
+ artifact_mythicharpoon_description:0 "This unassuming harpoon was said to have speared a fearsome water spirit, saving its wielder's people from its depradations."
 
  artifact_nubianshield_name:0 "Мероитский закалённый щит"
  artifact_nubianshield_description:0 "Этот щит, отличающийся круглой половиной вершины, ограниченной углублениями на узких сторонах, использовался по всей долине Нила."
@@ -138,3 +141,6 @@
 
  artifact_zirah_name:0 "Броня Зира"
  artifact_zirah_description:0 "Этот цепной доспех с трубчатыми пластинами обеспечивал защиту иранской кавалерии, сохраняя при этом необходимую для боя подвижность."
+
+ artifact_peroz_pearl_name:0 "Pearl of Peroz"
+ artifact_peroz_pearl_description:0 "This pearl, the envy of an enormous shark, was obtained for the Shahanshah Kavadh only through the sacrifice of the life of the fisherman who discovered it. "

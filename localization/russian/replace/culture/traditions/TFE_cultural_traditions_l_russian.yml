@@ -22,16 +22,15 @@
   
  tradition_roman_hubris_name:0 "Римское высокомерие"
  tradition_roman_hubris_desc:0 "Римляне считают себя сияющим маяком цивилизации, а другие варварские культуры - низшими по сравнению с ними."
- culture_parameter_unlock_maa_palatinae:0 "Доступны [men_at_arms|El] - [GetMaA('palatinae').GetName]"
- culture_parameter_unlock_maa_comitatenses:0 "Доступны [men_at_arms|El] [GetMaA('comitatenses').GetName]"
+ tradition_roman_hubris_ep3_name:0 "Roman Hubris"
+ tradition_roman_hubris_ep3_desc:1 "The Romans consider themselves a shining beacon of civilisation and other barbaric cultures as inferior."
+ culture_parameter_unlock_maa_scutarii:0 "Can recruit [GetMaA('scutarii').GetName] as [men_at_arms|E]"
+ culture_parameter_unlock_maa_lanciarii:0 "Can recruit [GetMaA('lanciarii').GetName] as [men_at_arms|E]"
  culture_parameter_hybridize_keep_heritage:0 "[heritage|E] должно сохраниться при создании [Concept('hybrid_culture','гибридной культуры')|E]"
  HYBRIDIZE_KEEP_HERITAGE_MUST_KEEP_SAME_HERITAGE:0 "[heritage|E] не сохраняется при формировании [Concept('hybrid_culture','гибридной культуры')|E]"
   
  culture_parameter_unlock_maa_clibanarius:0 "Доступны [men_at_arms|E] - [GetMaA('clibanarius').GetName]"
-  
- tradition_nomadic_migrations_name:0 "Мигрирующие кочевники"
- tradition_nomadic_migrations_desc:0 "Эта культура считает миграцию в плодородные и пышные земли частью своей сущности - это неотъемлемая часть их жизни."
- culture_parameter_unlock_nomadic_migration_cb:0 "Доступен [casus_belli|El] «Переселение кочевников»."
+ culture_parameter_unlock_maa_pushtigban:0 "Can recruit [GetMaA('pushtigban').GetName] as [men_at_arms|E]"
   
  tradition_bread_and_circuses_name:0 "Хлеба и зрелищ"
  tradition_bread_and_circuses_desc:0 "Уже давно, с тех пор, как мы продали свой голос никому, Народ отрекся от своих обязанностей; ибо Народ, который когда-то распределял военное командование, высокие гражданские должности, легионы - все, теперь ограничивает себя и с тревогой надеется только на две вещи: хлеб и зрелища."
@@ -73,7 +72,7 @@
   
  tradition_sacred_springs_name:0 "Священные источники"
  tradition_sacred_springs_desc:0 "Хотя природные источники воды часто являются важными и священными местами для многих людей во всем мире, в этой культуре это выходит на другой уровень - независимо от их веры, люди этой культуры имеют давние различные традиции почитания или паломничества к определенным священным источникам и святым колодцам."
- culture_in_sacred_springs_terrain_desc:0 "Эта [culture|E] не распространена ни в одном [Concept('county', 'графстве')|E] с лесной, джунглевой, сельскохозяйственной, пойменной или болотной [Concept('terrain', 'местности')|E]."
+ culture_in_sacred_springs_terrain_desc:0 "Эта [culture|E] распространена в одном из [Concept('county', 'графств')|E] с лесной, джунглевой, сельскохозяйственной, пойменной или болотной [Concept('terrain', 'местности')|E]."
  sacred_springs_terrain_percentage_desc:0 "#V 30%#! [Concept('counties', 'графств')|E] этой [Concept('culture', 'культуры')|E] не расположены в лесной, джунглевой, сельскохозяйственной, пойменной или болотной [Concept('terrain', 'местности')|E]"
  culture_parameter_unlock_sacred_springs_decisions:0 "Доступны [decisions|El] «Освятить источник» или «Посетить святой источник»."
  culture_parameter_pilgrimage_prestige_bonus:0 "Завершение [Concept('pilgrimage', 'паломничества')|E] предоставляет [prestige_i][prestige|El]"
@@ -85,7 +84,7 @@
  culture_parameter_unlock_maa_desert_hussar:0 "Доступны стремительные [men_at_arms|E] - [GetMaA('desert_hussar').GetName]"
  desert_hussar:0 "Всадники Сахары"
  desert_hussar_flavor:0 "Легкобронированные, вооружённые метательными копьями всадники из Сахары"
- tradition_african_agriculture_name:0 "Африканское сельское хозяйство"
+ tradition_african_agriculture_name:0 "Granary of Africa"
  tradition_african_agriculture_desc:0 "Провинцию Африка часто прозвали «житницей империи», сравнивая с Египтом. Африка производила не только огромное количество пшеницы, но и фиги, финики и даже разнообразные продукты животноводства."
  tradition_desert_wonders_name:0 "Пустынные города"
  tradition_desert_wonders_desc:0 "Гараманты, благодаря сложной системе каналов и колодцев, фугаров или фоггаров, сумели построить в Ливийской пустыне чудесные города, такие как их столица Гарама, чье опасное местоположение защищало жителей. Они часто совершали набеги на Триполитанский лимес, пользуясь быстротой сначала колесниц, затем лошадей и безопасностью пустыни. Город лишь однажды пал перед Римом и был быстро восстановлен Гарамантским царством, но все же наступил неизбежный упадок из-за невозобновляемости источников воды и продвижения пустыни Сахары."
@@ -140,6 +139,9 @@
 
  tradition_gothic_elective_name:0 "Готские выборы"
  tradition_gothic_elective_desc:0 "Эта культура традиционно избирает киндинов (судьей) для решения трудных и сложных вопросов. Естественным следствием этого стала система выборности правителей, хотя во многих случаях один из правящих домов по-прежнему главенствующее положение."
+ tradition_ostrogothic_overlordship_name:0 "Germanic Overlords"
+ tradition_ostrogothic_overlordship_desc:0 "This culture has taken its place as warriors - and rulers - over subjects not of their own. The populations have reached a tense accommodation on their differing religions and cultures, with the locals being allowed to do much of the governing, but the "barbarians" near-exclusively forming the military leadership and membership."
+ gothic_overlord_requirement_tt:0 "At least 75 percent of your realm counties must be of a different culture heritage"
 
  # Misc 
  cannot_have_tradition_orpheus:0 "$cannot_combine_tradition_trigger_desc$ #high $tradition_orpheus_name$#!"
@@ -190,3 +192,17 @@
  tradition_script_tibetan_name:0 "Тибетская письменность"
  tradition_script_tifinagh_name:0 "Тифинагская письменность"
  tradition_script_turkic_name:0 "Тюркская письменность"
+ 
+ #From BAP
+ tradition_laawol_pulaaku_name:0 "Laawol Pulaaku"
+ tradition_laawol_pulaaku_desc:1 "Central to the Fulɓe people's lifestyle is a code of behavior known as Laawol Pulaaku, literally meaning the Pullo Pathway. This is code is passed on by each generation as high moral values of the Fulɓe, enabling this culture to maintain its identity across boundaries and changes of lifestyle."
+ culture_parameter_semteende_traits_less_valued:0 "[GetTrait('wrathful').GetName( GetNullCharacter )], [GetTrait('arrogant').GetName( GetNullCharacter )], and [GetTrait('impatient').GetName( GetNullCharacter )] [traits|E] are considered semteende, or shameful."
+ culture_parameter_pulaaku_trait_bonuses:0 "[GetTrait('brave').GetName( GetNullCharacter )] and [GetTrait('humble').GetName( GetNullCharacter )] [traits|E] are seen as [prestige_i][prestigious|E] and grant increased same [culture|E] [opinion|E]."
+ 
+ tradition_sahel_pastoralists_name:0 "Sahel Pastorialists"
+ tradition_sahel_pastoralists_desc:0 "This culture is at home in the wide and open terrain of the Sahel, where they herd large groups of animals."
+ culture_in_dryland_or_desert_terrain_percentage_desc:0 "The [culture|E] does not have #V 60%#! of its [counties|E] in Dryland [terrain|E], Desert [terrain|E], or the [GetGeographicalRegion('custom_sahel_proper').GetName] [region|E]"
+
+ tradition_savanna_raiders_name:0 "Dryland Raiders"
+ tradition_savanna_raiders_desc:1 "This culture has mastered the use of lightly-armored cavalry to hit the enemy hard, and then fall back across the open grasslands booty in tow."
+ culture_parameter_savanna_raider:0 "Unlocks the ability to [raid|E] regardless of [government|E] type or [religion|E]"

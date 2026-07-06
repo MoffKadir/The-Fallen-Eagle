@@ -34,13 +34,23 @@
  unlock_late_medieval_fortification_buildings:0 "Открывает все [fortification_buildings|El] эпохи позднего Средневековья"
  unlocks_naval_raiding:0 "Открывает возможность устраивать [Concept('raid', 'налеты' )|E] по морю, если вам уже доступны [Concept('raid', 'налеты' )|E]"
  unlocks_sailable_major_rivers:0 "Открывает возможность ходить по крупным рекам"
-  
- unlock_march_contract:0 "Открывает [feudal_contract|El] «#high $special_contract_march_short$#!»"
- unlock_scutage_contract:0 "Открывает [feudal_contract|El] «#high $special_contract_scutage_short$#!»"
- unlock_palatinate_contract:0 "Открывает [feudal_contract|El] «#high $special_contract_palatinate_short$#!»"
- unlock_fortification_rights_contract:0 "Открывает [feudal_contract|El] «#high $fortification_rights$#!»"
- unlock_coinage_rights_contract:0 "Открывает [feudal_contract|El] «#high $coinage_rights$#!»"
-  
+ unlocks_adventure_intent: "Unlocks the #V Adventure#! [raid_intent|E]"
+ unlock_wind_furnaces: "Unlocks the $building_type_wind_furnace_01$ line of [buildings|E] in coastal [holdings|E] in [GetGeographicalRegion('world_india').GetName]"
+ nomad_motte_innovation_bonus: "[SelectLocalization( GetPlayer.GetGovernment.HasGovernmentFlag( 'government_is_nomadic' ), 'nomad_motte_innovation_bonus_desc', 'blank_line' )]"
+ nomad_motte_innovation_bonus_desc: "Increased chance of #V Other Effects#! from [raid_intents|E]"
+ nomad_innovation_development_01_bonus: "[SelectLocalization( GetPlayer.GetGovernment.HasGovernmentFlag( 'government_is_nomadic' ), 'nomad_innovation_development_01_bonus_desc', 'blank_line' )]"
+ nomad_innovation_development_01_bonus_desc: "[nomad|E] [domicile_building|E] [gold|E] Construction Cost: #P -20%#!"
+ nomad_innovation_gavelkind_bonus: "[SelectLocalization( GetPlayer.GetGovernment.HasGovernmentFlag( 'government_is_nomadic' ), 'nomad_innovation_gavelkind_bonus_desc', 'blank_line' )]"
+ nomad_innovation_gavelkind_bonus_desc: "[courtiers|E], [vassals|E], and [tributaries|E] [obedience|E] score: #P +10#!" 
+
+ unlock_march_contract:0 "Unlocks the #high [GetSubjectContractType( 'special_contract' ).GetObligationName( 'special_contract_march' )]#! [vassal_contract|E]"
+ unlock_castellan_contract: "Unlocks the #high [GetSubjectContractType( 'special_contract' ).GetObligationName( 'special_contract_castellan' )]#! [vassal_contract|E]"
+ unlock_scutage_contract:0 "Unlocks the #high [GetSubjectContractType( 'special_contract' ).GetObligationName( 'special_contract_scutage' )]#! [vassal_contract|E]"
+ unlock_palatinate_contract:0 "Unlocks the #high [GetSubjectContractType( 'special_contract' ).GetObligationName( 'special_contract_palatinate' )]#! [vassal_contract|E]"
+ unlock_fortification_rights_contract:0 "Unlocks the #high [GetSubjectContractType( 'fortification_rights' ).GetObligationName( 'fortification_rights_granted' )]#! [vassal_contract|E]"
+ unlock_coinage_rights_contract:0 "Unlocks the #high [GetSubjectContractType( 'coinage_rights' ).GetObligationName( 'coinage_rights_granted' )]#! [vassal_contract|E]"
+
+
  ############## 
  # Tribal Era # 
  ############## 
@@ -54,10 +64,11 @@
 
  innovation_writing:0 "Письменность"
  unlock_writing_traditions:0 "Открывает традиции письма, которые дают:\n[diplomacy|E]: [diplomacy_i]#P +1#!\n[learning|E]: [learning_i]#P +1#!\n[diplomatic_range|E]: #P +25%#! \nРост [Concept('development', 'развития')|E]: #P +10%#!\nПрогресс [Concept('cultural_fascination','культурного интереса')|E]: #P +5%#!"
-
+ eligible_accolade_vanguard_attribute_ACCOLADES_DLC:0 "[knights|E] of this [culture|E] become eligible for [GetAccoladeType('vanguard_attribute').GetName] [accolades|E]"
+ eligible_accolade_vanguard_attribute:1 "[AddLocalizationIf( HasDlcFeature( 'accolades' ), 'eligible_accolade_vanguard_attribute_ACCOLADES_DLC')]"
 
  #vanilla 
-  
+
  innovation_motte:0 "Палисады"
  innovation_motte_desc:0 "Палисад, иногда называемый стеной из кольев или частоколом, обычно представляет собой забор или оборонительную стену, сделанную из железных или деревянных кольев или стволов деревьев и используемый в качестве оборонительного сооружения или ограждения."
 
@@ -76,25 +87,34 @@
  innovation_quilted_armor: "Кольчуга"
  innovation_quilted_armor_desc: "Сшитые из десятка и более слоев льна, эти куртки могут останавливать даже тяжелые стрелы. Это недорогой способ обеспечить броней целый полк."
 
+ unlock_maa_armored_footmen: "Can recruit [GetMaA('armored_footmen').GetName] as [men_at_arms|E]"
+ unlock_maa_onager: "Can recruit [GetMaA('onager').GetName] as [men_at_arms|E]"
+
  #Civic 
   
  #tfe 
   
  innovation_Agriculture:0 "Сельское хозяйство"
  innovation_Agriculture_desc:0 "Сельское хозяйство - это практика выращивания растений и домашнего скота. Сельское хозяйство стало ключевым фактором в становлении оседлой человеческой цивилизации, когда выращивание одомашненных видов создало излишки продовольствия, что позволило людям жить в городах."
+
  innovation_Herding:0 "Кочевое скотоводство"
  innovation_Herding_desc:0 "Выпас - это объединение отдельных животных в стада, содержание группы и перемещение группы с места на место."
+
  innovation_LawCode:0 "Устный свод законов"
  innovation_LawCode_desc:0 "Свод законов, также называемый законодательным или юридическим кодексом, - это вид законодательного акта, который призван исчерпывающе охватить всю систему законов или конкретную область права в том виде, в котором она существовала на момент принятия кодекса."
 
  innovation_BasicIrrigationSystems:0 "Базовое орошение"
  innovation_BasicIrrigationSystems_desc:0 "Ирригация — это искусственный процесс подачи контролируемого количества воды на землю для выращивания сельскохозяйственных культур."
+
  innovation_PP:0 "Политические партии"
  innovation_PP_desc:0 "Политические партии – это группы людей, разделяющих одинаковые взгляды на политику."
+
  innovation_Authority:0 "Авторитет власти"
  innovation_Authority_desc:0 "«Ничто так не укрепляет авторитет, как молчание.» - Леонардо да Винчи"
+
  innovation_inheritance1:0 "Наследование"
  innovation_inheritance1_desc:0 "Наследование. Действие... или искусство... или передача вашего недвижимого имущества наследнику."
+
  ##vanilla 
   
  innovation_gavelkind:0 "Равный раздел"
@@ -157,6 +177,46 @@
 
  innovation_constitutio_geiserici:0 "Constitutio Geiserici"
  innovation_constitutio_geiserici_desc:0 "«Гейзерих, прожив недолго, умер в преклонном возрасте, составив завещание, в котором предписывал вандалам многое, в частности, чтобы королевская власть среди них всегда переходила к тому, кто будет старшим среди всех мужских отпрысков, происходящих от самого Гейзериха.» - Прокопий Кесарийский"
+
+
+
+######################
+# Late Antiquity Era #
+######################
+
+
+ innovation_plane_astrolabe:0 "Plane Astrolabe"
+ innovation_plane_astrolabe_desc:0 "Originally invented in ancient times, the plane astrolabe is seeing increasing use and various improvements to its design. These astronomical instruments are used to chart the stars, calculate astronomical equations, and measure angles and slopes. They are useful for navigation, surveying, seasonal and tide-keeping, and much more."
+
+ innovation_chess_theory:0 "Chess Theory"
+ innovation_chess_theory_desc:0 "The game of chess, which originated in India as Chaturanga, is spreading across the world, with different regional variants like shatranj in Persia, or xiangqi in China. With its growing popularity, prominent players are starting to develop various theories on chess strategies and tactics."
+
+ innovation_negative_numbers:0 "Negative Numbers"
+ innovation_negative_numbers_desc:0 "Once thought to be absurd, the concept of numbers less than zero have proven useful in advancing mathematics and the sciences, as well as for calculating finances."
+
+ innovation_compass:0 "Compass"
+ innovation_compass_desc:0 "The compass is a device using a magnetized object, like a needle or a piece of iron, to help the user with navigation and travel by determining cardinal directions."
+
+ innovation_humoral_theory:0 "Humoral Theory"
+ innovation_humoral_theory_desc:0 "Humoral theory, or humorism, is a medical theory based on the concept that the body consists of various humors, or substances, that need to be balanced in order for people to have good health."
+
+ innovation_legal_codes:0 "Legal Codes"
+ innovation_legal_codes_desc:0 "Though legal codes have been around for centuries, the current political and societal conditions are vastly different than that of previous generations. New and improved systems of law must be developed to address modern legal problems."
+
+ innovation_fortified_urban_centers:0 "Fortified Urban Centers"
+ innovation_fortified_urban_centers_desc:0 "Due to political instability and constant warfare in certain regions, there is an increased proliferation of fortified settlements, and extension of existing defensive systems in cities that already have them."
+
+ innovation_nsibidi_pictograms:0 "Nsibidi Pictograms"
+ innovation_nsibidi_pictograms_desc:0 "The Nsibi system of symbols, developed by the Ekpe secret society in southeastern Nigeria, is used for communication, both secret and public, and in judicial cases."
+
+ innovation_sky_lanterns:0 "Sky Lanterns"
+ innovation_sky_lanterns_desc:0 "In the far east, small balloons made of paper, called sky lanterns, are used for both recreational and military purposes."
+
+ innovation_military_manuals:0 "Military Manuals"
+ innovation_military_manuals_desc:0 "The art of composing military treasises is becoming increasingly intricate and deep, as newer manuals written particularly by soldiers are focused more on practical matters of warfare."
+
+
+
  ###################### 
  # Early Medieval Era # 
  ###################### 
@@ -175,6 +235,7 @@
 
  innovation_mangonel:0 "Мангонели"
  innovation_mangonel_desc:0 "Значительно улучшенные метательные машины, мангонели существенно мощнее и быстрее обычных рычажно-пращевых машин."
+ unlock_maa_mangonel: "Can recruit [GetMaA('mangonel').GetName] as [men_at_arms|E]"
  eligible_accolade_besieger_attribute_ACCOLADES_DLC:0 "[Concept('knights', 'Рыцари' )|E] этой [Concept('culture', 'культуры' )|E] могут получить [accolades|El] «[GetAccoladeType('besieger_attribute').GetName]»"
  eligible_accolade_besieger_attribute:0 "[AddLocalizationIf( HasDlcFeature( 'accolades' ), 'eligible_accolade_besieger_attribute_ACCOLADES_DLC')]"
   
@@ -191,6 +252,7 @@
  innovation_arched_saddle_desc:0 "Даже самая смертоносная легкая конница использует далеко не все возможности боевых лошадей. Седла с луками позволят нам отправлять в бой закованных в броню копейщиков, натиска которых не сдержит ни один противник."
  eligible_accolade_lancer_attribute_ACCOLADES_DLC:0 "[Concept('knights', 'Рыцари' )|E] этой [Concept('culture', 'культуры' )|E] могут получить [accolades|El] «[GetAccoladeType('lancer_attribute').GetName]»"
  eligible_accolade_lancer_attribute:0 "[AddLocalizationIf( HasDlcFeature( 'accolades' ), 'eligible_accolade_lancer_attribute_ACCOLADES_DLC')]"
+ unlock_maa_armored_horsemen: "Can recruit [GetMaA('armored_horsemen').GetName] as [men_at_arms|E]"
 
  #Civic 
  innovation_hereditary_rule:0 "Наследное правление"
@@ -238,6 +300,7 @@
 
  innovation_trebuchet:0 "Требушет"
  innovation_trebuchet_desc:0 "Чудо инженерной мысли, требушет с противовесом может запускать тяжелые снаряды на расстояния, превышающие все, доступные более ранним осадным орудиям."
+ unlock_maa_trebuchet: "Can recruit [GetMaA('trebuchet').GetName] as [men_at_arms|E]"
 
  innovation_castle_baileys:0 "Внутренний двор замка"
  innovation_castle_baileys_desc:0 "Донжон — сердце замка, но далеко не единственное важное здание. Построив конюшни и оружейную в защищенном внутреннем дворе, мы сможем размещать и оснащать ополчение в любых условиях."
@@ -250,6 +313,7 @@
 
  innovation_advanced_bowmaking:0 "Улучшенное изготовление луков"
  innovation_advanced_bowmaking_desc:0 "Хотя традиционно лучники сами изготавливали свои луки и заботились о них, ремесленники начали делать луки нового типа, более мощные и сложные. Приняв их на вооружение, мы превратим мастеров-лукоделов в бесценный военный ресурс."
+ unlock_maa_crossbowmen: "Can recruit [GetMaA('crossbowmen').GetName] as [men_at_arms|E]"
  eligible_accolade_crossbower_attribute_ACCOLADES_DLC:0 "[Concept('knights', 'Рыцари' )|E] этой [Concept('culture', 'культуры' )|E] могут получить [accolades|El] «[GetAccoladeType('crossbowmen_attribute').GetName]»"
  eligible_accolade_crossbower_attribute:0 "[AddLocalizationIf( HasDlcFeature( 'accolades' ), 'eligible_accolade_crossbower_attribute_ACCOLADES_DLC')]"
 
@@ -303,6 +367,7 @@
 
  innovation_bombard:0 "Бомбарды"
  innovation_bombard_desc:0 "Развитие порохового оружия позволило нам преодолеть ограничения рычагов и блоков. Новые осадные орудия могут разнести вражеские стены с силой, которая и не снилась нашим предкам."
+ unlock_maa_bombard: "Can recruit [GetMaA('bombard').GetName] as [men_at_arms|E]"
 
  innovation_royal_armory:0 "Королевская оружейная"
  innovation_royal_armory_desc:0 "С ростом численности войска мы должны быть уверены, что каждый солдат будет обеспечен оружием и броней. Строительство королевской оружейной, где будет производиться и складироваться все снаряжение для наших армий, поможет нам в этом."
@@ -360,8 +425,8 @@
  innovation_merchant_outposts_building_modifiers:0 "Все рынки предоставляют на #P +5%#! больше налогов"
  innovation_heavy_plow_farms_modifier:0 "Все поместья предоставляют на #P +2%#! больше налогов"
 
- innovation_equestrian_husbandry:0 "Подковы"
- innovation_equestrian_husbandry_desc:0 "Естественная защита копыт может быть достаточной для диких лошадей, но местность полей сражений и городов привела к значительному износу и травмам. Таким образом размещение слоя металла под копытом создает гораздо более сильное и эффективное в бою."
+ innovation_equestrian_husbandry:0 "Stirrup"
+ innovation_equestrian_husbandry_desc:0 "The stirrup is a looped frame attached to the side of a horse's saddle, meant to support a rider's foot and to allow for eaiser mounting of a horse. By making horseback riding easier, it has revolutionized the use of horses in warfare, communication, and transportation."
 
  innovation_merchant_outposts:0 "Торговые заставы"
  innovation_merchant_outposts_desc:0 "Торговые заставы значительно улучшают нашу способность покупать и продавать наши ресурсы нашему народу и другим державам."
@@ -383,6 +448,7 @@
  innovation_imperial_divinity_desc:0 "Наших правителей назначили наши боги, и поэтому мы должны поддерживать их цели и миссии."
  unlocks_imperial_authority_unlock:0 "Разблокирует последние 2 уровня Имперской власти."
 
+ #Taken out for now, no more T4N
  innovation_client_states:0 "Государства-сателлиты"
  innovation_client_states_desc:0 "Предоставляя внешним правителям более мягкие контракты, которые, тем не менее, гарантируют их независимость, они будут более склонны принять нашу просьбу, что по-прежнему гарантирует наше превосходство в регионе."
  unlocks_tributaries:0 "Разблокирует механику [Concept( 'T4N_tributary', 'данничества' )|E], её казус белли и взаимодействия\n Данники будут предоставлять часть своего золота и людей каждый месяц"

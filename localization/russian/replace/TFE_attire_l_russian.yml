@@ -4,111 +4,110 @@
  ###  Roman  ### 
  ############### 
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_war_01: "Позднеримский шлем 'Замок Бург'"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_war_01: "@fe_icon! Позднеримский шлем 'Замок Бург'"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_roman_war_01: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_war_01$"
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_war_02: "Позднеримский спангенхельм"
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_war_03: "Позднеримский гребневой шлем"
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_war_04: "Позднеримский высокий шлем"
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_war_05: "Позднеримский шлем Кристи"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_war_02: "@fe_icon! Позднеримский спангенхельм"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_war_03: "@fe_icon! Позднеримский гребневой шлем"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_war_04: "@fe_icon! Позднеримский высокий шлем"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_war_05: "@fe_icon! Позднеримский шлем Кристи"
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_diadem: "Имперская римская диадема"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_diadem: "@fe_icon! Имперская римская диадема"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_roman_diadem: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_roman_diadem$"
   
- PORTRAIT_MODIFIER_custom_headgear_male_imperial_crown_zoroastrian: "Зороастрийская императорская корона"
- PORTRAIT_MODIFIER_female_headgear_secular_roman_diadem: "Римская диадема императорской супруги"
+ PORTRAIT_MODIFIER_custom_headgear_male_imperial_crown_zoroastrian: "@fe_icon! Зороастрийская императорская корона"
+ PORTRAIT_MODIFIER_female_headgear_secular_roman_diadem: "@fe_icon! Римская диадема императорской супруги"
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_aurelian_helmet: "Шлем Аврелиана"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_aurelian_helmet: "@fe_icon! Шлем Аврелиана"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_aurelian_helmet: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_aurelian_helmet$"
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_centurion_helmet: "Шлем центуриона"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_centurion_helmet: "@fe_icon! Шлем центуриона"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_centurion_helmet: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_centurion_helmet$"
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_galea_helmet: "Шлем Галеа"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_galea_helmet: "@fe_icon! Шлем Галеа"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_galea_helmet: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_galea_helmet$"
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_pref_diadem: "Римская диадема префекта"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_pref_diadem: "@fe_icon! Римская диадема префекта"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_pref_diadem: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_pref_diadem$"
   
- PORTRAIT_MODIFIER_custom_headgear_male_crown_of_justinian_01: "Корона Юстиниана"
+ PORTRAIT_MODIFIER_custom_headgear_male_crown_of_justinian_01: "@fe_icon! Корона Юстиниана"
  fem_byz_crown_of_theodora_01: "Корона Феодоры" #NT!
- PORTRAIT_MODIFIER_custom_headgear_fem_byz_crown_of_theodora_01: "Корона Феодоры"
+ PORTRAIT_MODIFIER_custom_headgear_fem_byz_crown_of_theodora_01: "@fe_icon! Корона Феодоры"
   
- PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_war: "Римские доспехи"
- PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_war_high: "Имперские римские доспехи"
+ PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_war: "@fe_icon! Римские доспехи"
+ PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_war_high: "@fe_icon! Имперские римские доспехи"
   
- PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_nobility_01: "Обычная римская туника"
+ PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_nobility_01: "@fe_icon! Обычная римская туника"
   
- PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_nobility_02: "Римская туника низкого дворянства"
+ PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_nobility_02: "@fe_icon! Римская туника низкого дворянства"
   
- PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_nobility_03: "Римская туника высшего дворянства"
+ PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_nobility_03: "@fe_icon! Римская туника высшего дворянства"
   
- PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_senate_01: "Сенаторская тога"
+ PORTRAIT_MODIFIER_custom_clothes_male_clothes_roman_senate_01: "@fe_icon! Сенаторская тога"
   
- PORTRAIT_MODIFIER_custom_cloaks_male_byzantine_imperial_sagum_01: "Imperial Sagum 1"
- PORTRAIT_MODIFIER_custom_cloaks_male_byzantine_imperial_sagum_02: "Imperial Sagum"
- PORTRAIT_MODIFIER_custom_cloaks_female_byzantine_imperial_sagum_02: "Imperial Sagum 1"
+ PORTRAIT_MODIFIER_custom_cloaks_male_byzantine_imperial_sagum_01: "@fe_icon! Imperial Sagum 1"
+ PORTRAIT_MODIFIER_custom_cloaks_male_byzantine_imperial_sagum_02: "@fe_icon! Imperial Sagum"
+ PORTRAIT_MODIFIER_custom_cloaks_female_byzantine_imperial_sagum_02: "@fe_icon! Imperial Sagum 1"
   
   
- PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_01_high: "Высокий римский паннонский колпак 1"
- PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_03_high: "High Roman Pannonian Cap 2"
- PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_04_high: "High Roman Pannonian Cap 3"
- PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_01_common: "Обычная римская паннонская шапочка 1"
- PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_02_common: "Common Roman Pannonian Cap 2"
- PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_03_common: "Common Roman Pannonian Cap 3"
- PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_04_common: "Common Roman Pannonian Cap 4"
- PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_01_low: "Низкий римский паннонский колпак 1"
- PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_02_low: "Низкий римский паннонский колпак 2"
- PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_03_low: "Низкий римский паннонский колпак 3"
- PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_04_low: "Низкий римский паннонский колпак 4"
+ PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_01_high: "@fe_icon! Высокий римский паннонский колпак 1"
+ PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_03_high: "@fe_icon! High Roman Pannonian Cap 2"
+ PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_04_high: "@fe_icon! High Roman Pannonian Cap 3"
+ PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_01_common: "@fe_icon! Обычная римская паннонская шапочка 1"
+ PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_02_common: "@fe_icon! Common Roman Pannonian Cap 2"
+ PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_03_common: "@fe_icon! Common Roman Pannonian Cap 3"
+ PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_04_common: "@fe_icon! Common Roman Pannonian Cap 4"
+ PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_01_low: "@fe_icon! Низкий римский паннонский колпак 1"
+ PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_02_low: "@fe_icon! Низкий римский паннонский колпак 2"
+ PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_03_low: "@fe_icon! Низкий римский паннонский колпак 3"
+ PORTRAIT_MODIFIER_custom_headgear_male_epe_byz_pannonian_hat_04_low: "@fe_icon! Низкий римский паннонский колпак 4"
   
  ################ 
  ###  Celtic  ### 
  ################ 
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_torque_01: "Благородный крутящий момент"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_torque_01: "@fe_icon! Благородный крутящий момент"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_celtic_torque_01: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_torque_01$"
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_torque_02: "Высокий крутящий момент"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_torque_02: "@fe_icon! Высокий крутящий момент"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_celtic_torque_02: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_torque_02$"
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_torque_03: "Имперский крутящий момент"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_torque_03: "@fe_icon! Имперский крутящий момент"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_celtic_torque_03: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_torque_03$"
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_waterloo: "Шлем Ватерлоо"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_waterloo: "@fe_icon! Шлем Ватерлоо"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_celtic_waterloo: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_waterloo$"
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_berru: "Шлем Берру"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_berru: "@fe_icon! Шлем Берру"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_celtic_berru: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_celtic_berru$"
-  
- PORTRAIT_MODIFIER_special_celtic_warpaint_custom: "Боевая раскраска"
- PORTRAIT_MODIFIER_special_celtic_warpaint_custom_celtic_warpaint1: "Кельтская боевая раскраска 1"
- PORTRAIT_MODIFIER_special_celtic_warpaint_custom_celtic_warpaint2: "Кельтская боевая раскраска 2"
- PORTRAIT_MODIFIER_special_celtic_warpaint_custom_celtic_warpaint3: "Кельтская боевая раскраска 3"
- PORTRAIT_MODIFIER_special_celtic_warpaint_custom_celtic_warpaint4: "Кельтская боевая раскраска 4"
- PORTRAIT_MODIFIER_special_celtic_warpaint_custom_celtic_warpaint5: "Кельтская боевая раскраска 5"
+
+ PORTRAIT_MODIFIER_special_makeup_celtic_warpaint1: "@fe_icon! Кельтская боевая раскраска 1"
+ PORTRAIT_MODIFIER_special_makeup_celtic_warpaint2: "@fe_icon! Кельтская боевая раскраска 2"
+ PORTRAIT_MODIFIER_special_makeup_celtic_warpaint3: "@fe_icon! Кельтская боевая раскраска 3"
+ PORTRAIT_MODIFIER_special_makeup_celtic_warpaint4: "@fe_icon! Кельтская боевая раскраска 4"
+ PORTRAIT_MODIFIER_special_makeup_celtic_warpaint5: "@fe_icon! Кельтская боевая раскраска 5"
   
  ############### 
  ###  Greek  ### 
  ############### 
   
- PORTRAIT_MODIFIER_custom_clothes_male_clothes_greek_war: "Линоторакс Александра"
+ PORTRAIT_MODIFIER_custom_clothes_male_clothes_greek_war: "@fe_icon! Линоторакс Александра"
   
  ################ 
  ###  Hunnic  ### 
  ################ 
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_hunnic_royal_diadem_01: "Гуннская королевская диадема"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_hunnic_royal_diadem_01: "@fe_icon! Гуннская королевская диадема"
  PORTRAIT_MODIFIER_custom_headgear_female_headgear_secular_hunnic_royal_diadem_01: "$PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_hunnic_royal_diadem_01$"
   
  ################### 
  ###  Gladiator  ### 
  ################### 
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_special_gladiator_murmillo_01: "Шлем мурмилло"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_special_gladiator_murmillo_01: "@fe_icon! Шлем мурмилло"
   
- PORTRAIT_MODIFIER_custom_clothes_male_clothes_gladiator_outfit_01: "Экипировка мурмилло"
- PORTRAIT_MODIFIER_custom_legwear_male_legwear_special_gladiator_outfit_01: "Поножи мурмилло"
+ PORTRAIT_MODIFIER_custom_clothes_male_clothes_gladiator_outfit_01: "@fe_icon! Экипировка мурмилло"
+ PORTRAIT_MODIFIER_custom_legwear_male_legwear_special_gladiator_outfit_01: "@fe_icon! Поножи мурмилло"
   
  ############# 
  ## Legwear ## 
@@ -125,18 +124,18 @@
  ##  Thracian ## 
  ############### 
   
- PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_thracianInfantry: "Фракийский шлем"
+ PORTRAIT_MODIFIER_custom_headgear_male_headgear_secular_thracianInfantry: "@fe_icon! Фракийский шлем"
   
   
  ############### 
  ##  Persian ## 
  ############### 
   
- PORTRAIT_MODIFIER_custom_headgear_headgear_sasanian_war_male_01: "Персидский шлем"
- PORTRAIT_MODIFIER_custom_headgear_headgear_sasanian_war_female_01: "Персидский шлем"
- PORTRAIT_MODIFIER_custom_clothes_clothes_sasanian_war_male_01: "Персидская броня (без упряжи)"
- PORTRAIT_MODIFIER_custom_clothes_clothes_sasanian_war_male_02: "Персидская броня (со сбруей)"
- PORTRAIT_MODIFIER_custom_clothes_clothes_sasanian_war_female_01: "Персидская броня (без упряжи)"
- PORTRAIT_MODIFIER_custom_clothes_clothes_sasanian_war_female_02: "Персидская броня (со сбруей)"
- PORTRAIT_MODIFIER_custom_cloaks_cloak_sasanian_war_male_01: "Сасанидские наплечники"
- PORTRAIT_MODIFIER_custom_cloaks_cloak_sasanian_war_female_01: "Сасанидские наплечники"
+ PORTRAIT_MODIFIER_custom_headgear_headgear_sasanian_war_male_01: "@fe_icon! Персидский шлем"
+ PORTRAIT_MODIFIER_custom_headgear_headgear_sasanian_war_female_01: "@fe_icon! Персидский шлем"
+ PORTRAIT_MODIFIER_custom_clothes_clothes_sasanian_war_male_01: "@fe_icon! Персидская броня (без упряжи)"
+ PORTRAIT_MODIFIER_custom_clothes_clothes_sasanian_war_male_02: "@fe_icon! Персидская броня (со сбруей)"
+ PORTRAIT_MODIFIER_custom_clothes_clothes_sasanian_war_female_01: "@fe_icon! Персидская броня (без упряжи)"
+ PORTRAIT_MODIFIER_custom_clothes_clothes_sasanian_war_female_02: "@fe_icon! Персидская броня (со сбруей)"
+ PORTRAIT_MODIFIER_custom_cloaks_cloak_sasanian_war_male_01: "@fe_icon! Сасанидские наплечники"
+ PORTRAIT_MODIFIER_custom_cloaks_cloak_sasanian_war_female_01: "@fe_icon! Сасанидские наплечники"

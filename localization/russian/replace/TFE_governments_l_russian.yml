@@ -1,5 +1,6 @@
 ﻿l_russian:
  imperial_government: "Бюрократия"
+ imperial_government_with_icon:0 "@government_type_imperial! $imperial_government$"
  imperial_government_adjective: "Бюрократическ"
  imperial_government_realm: "Бюрократическое государство"
  imperial_government_vassals_label: "Бюрократические [obligations|El] определяются [Concept( 'feudal_contract', 'вассальным договором' )|El] каждого [Concept( 'vassal', 'вассала' )|El]"
@@ -210,9 +211,8 @@
  NOT_TFE_HAS_AT_LEAST_AMOUNT_CIVIC_COMPETENCE_THIRD: "[CHARACTER.GetName] имеет меньше, чем $VALUE|V0$ [civic_comp|E]"
  TFE_HAS_AT_LEAST_AMOUNT_CIVIC_COMPETENCE_GLOBAL: "Имеет не менее $VALUE|V0$ [civic_comp|E]"
  NOT_TFE_HAS_AT_LEAST_AMOUNT_CIVIC_COMPETENCE_GLOBAL: "Имеет менее $VALUE|V0$ [civic_comp|E]"
-  
- government_is_tribal: "Тип [government|E] — [GetGovernment( 'tribal_government' ).GetName], [GetGovernment( 'nomadic_government' ).GetName] или [GetGovernment( 'gana_sangha_government' ).GetName]."
- government_is_nomadic: "[government|E] тип [GetGovernment( 'nomadic_government' ).GetName]"
+ 
+ government_is_tribal:0 "[government|E] type is [GetGovernment( 'tribal_government' ).GetName] or [GetGovernment( 'gana_sangha_government' ).GetName]"
  government_is_gupta: "[government|E] тип [GetGovernment( 'gupta_government' ).GetName]"
  government_is_eranshar: "[government|E] тип [GetGovernment( 'eranshar_government' ).GetName]"
  government_is_imperial: "[government|E] тип [GetGovernment( 'imperial_government' ).GetName]"
@@ -220,6 +220,7 @@
  government_is_city_state: "[government|E] тип [GetGovernment( 'city_state_government' ).GetName]"
  government_is_legion: "[government|E] тип [GetGovernment( 'legion_government' ).GetName]"
  government_is_autocratic: "[government|E] тип [GetGovernment( 'autocratic_government' ).GetName]"
+ government_is_autocratic_ep3:0 "[government|E] type is [GetGovernment( 'autocratic_government_ep3' ).GetName]"
  government_is_roman: "[government|E] тип [GetGovernment( 'roman_government' ).GetName]"
  government_is_caliphate: "[government|E] тип [GetGovernment( 'caliphate_government' ).GetName]"
  government_is_muslim: "[government|E] тип [GetGovernment( 'muslim_government' ).GetName]"

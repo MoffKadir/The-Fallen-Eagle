@@ -40,4 +40,18 @@
  relocate_legion_domain_interaction: "Переместить легион в пределах домена"
  recently_relocated_legion_tt: "Этот легион уже перемещался в течение последних 5 лет!"
  capital_county_legion_relocate_tt: "Вы не можете перебросить легион в свою столицу!"
+
+ high_obligations:0 "High [obligations|E]"
+ normal_obligations:0 "Normal [obligations|E]"
+ low_obligations:0 "Low [obligations|E]"
+
+ high_obligations_eranshar:1 "[vassal_contract|E] starts with [GetSubjectContractType( 'eranshar_centralization' ).GetObligationName( 'high_eranshar_centralization' )]"
+ low_obligations_eranshar:1 "[vassal_contract|E] starts with [GetSubjectContractType( 'eranshar_centralization' ).GetObligationName( 'low_eranshar_centralization' )]"
+ normal_obligations_eranshar:1 "[vassal_contract|E] starts with [GetSubjectContractType( 'eranshar_centralization' ).GetObligationName( 'moderate_eranshar_centralization' )]"
  
+ high_obligations_taxes_roman:1 "[vassal_contract|E] starts with [GetSubjectContractType( 'imperial_government_taxes' ).GetObligationName( 'imperial_tax_high' )]"
+ high_obligations_levies_roman:1 "[vassal_contract|E] starts with [GetSubjectContractType( 'imperial_government_levies' ).GetObligationName( 'imperial_levies_high' )]"
+ normal_obligations_taxes_roman:1 "[vassal_contract|E] starts with [GetSubjectContractType( 'imperial_government_taxes' ).GetObligationName( 'imperial_tax_normal' )]"
+ normal_obligations_levies_roman:1 "[vassal_contract|E] starts with [GetSubjectContractType( 'imperial_government_levies' ).GetObligationName( 'imperial_levies_normal' )]"
+ low_obligations_taxes_roman:1 "[vassal_contract|E] starts with [GetSubjectContractType( 'imperial_government_taxes' ).GetObligationName( 'imperial_tax_low' )]"
+ low_obligations_levies_roman:1 "[vassal_contract|E] starts with [GetSubjectContractType( 'imperial_government_levies' ).GetObligationName( 'imperial_levies_low' )]"

@@ -11,7 +11,15 @@
   
  trait_restitutor_orbis: "Восстановитель сферы"
  trait_restitutor_orbis_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] успешно восстановил разрозненные владения Рима под одной короной, одной империей."
-  
+
+ trait_augustus_desc:0 "Bears the purple as a member of the Imperial College — recognized by the reigning Senior Augustus."
+ trait_augustus_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] bears the purple as a member of the Imperial College, recognized by the reigning Senior Augustus."
+
+ trait_senior_augustus:0 "Senior Augustus"
+ trait_senior_augustus_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] is the Senior Augustus, the legitimacy arbiter of the Imperial College and the foremost of the co-emperors."
+ senior_augustus:0 "Senior Augustus"
+ senior_augustus_desc:0 "The foremost member of the Imperial College, holding the symbolic primacy among co-emperors."
+
  trait_sahabi_trait: "Сахаби"
  trait_sahabi_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] был на стороне Пророка и способствовал возникновению и распространению ислама."
   
@@ -32,7 +40,7 @@
  trait_former_gladiator_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] пережил достаточно боев на арене в качестве [ROOT.GetCharacter.Custom('GetGladiatorGladiatrix')], чтобы получить [ROOT.GetCharacter.GetHerHis] свободу"
   
  #Reasons 
-  #Already in vanilla 
+ #Already in vanilla 
  #ALREADY_CONTAINTS_TRAIT: "@warning_icon!#X $CHARACTER_NAME$ уже имеет черту [TRAIT.GetName( CHARACTER.Self )]#!"
  #CONTAINTS_OPPOSITE_TRAIT: "@warning_icon!#X [TRAIT.GetName( CHARACTER.Self )] нельзя добавить, потому что $CHARACTER_NAME$ уже имеет противоположный признак [TRAIT_2.GetName( CHARACTER.Self )]#!"
  #IS_POTENTIAL_TRAIT_FALSE: "@warning_icon!#X [TRAIT.GetName( CHARACTER.Self )] нельзя добавить, потому что $CHARACTER_NAME$ заблокирован от владения им#!"
@@ -43,15 +51,15 @@
  #SEX_MALE: "Мужской"
  #SEX_FEMALE: "Женский"
   
-  # Decision Traits 
+ # Decision Traits 
  restitutor_orbis: "Restitutor Orbis"
  restitutor_orbis_desc: "Этот персонаж смог вновь завоевать все земли Римской империи, заслужив признание и похвалу за свои усилия."
   
-  # Attila Trait 
+ # Attila Trait 
  trait_the_hun: "Гунн"
  trait_the_hun_desc: "Гунн - это прозвище, данное кочевому военачальнику, известному как Аттила, которого также называли Бичом из-за его репутации не щадить ни один христианский город во время своего разрушительного набега на Европу."
   
-  # Heir of Attila Trait 
+ # Heir of Attila Trait 
  trait_heir_of_attila: "Наследник Аттилы"
  trait_heir_of_attila_desc: "Этот персонаж смог воссоединить Гуннскую империю и провозгласить себя законным наследником Аттилы."
   
@@ -82,3 +90,24 @@
  trait_shudra: "Шудра"
  trait_shudra_desc: "Шудры родились из стоп Пуруши, и их [varna|E] призваны служить высшим варнам."
  trait_shudra_character_desc: "[ROOT.GetCharacter.GetFirstNameNoTooltip] является частью шудры [varna|E], традиционного рабского класса Индийского субконтинента\n\nНередко шудры становятся правителями, но большинство царей шудр принимают более высокие варнские идентичности, чтобы добиться легитимности своего правления.\n\n недопустимый союз женщины Высшей Варны и Мужчины Низшей Варны приведет к шудрам независимо от варны родителей."
+
+ # Wushisan
+ wushi_san_user_trait:0 "Wushisan User"
+ wushi_san_addict_trait:0 "Wushisan Addict"
+ wushi_san_ruined_trait:0 "Ruined by Wushisan"
+
+ wushi_san_progressive_trait_desc:0 "Taking the Five Mineral Powder grants fleeting inspiration and detachment from worldly cares, but its poisonous nature inexorably erodes the body and mind."
+
+ wushi_san_user_trait_character_desc:0 "This character has begun taking the famed Five Mineral Powder. Their senses are heightened and thoughts race with profound insights, but their body feels strangely feverish and disconnected from worldly affairs."
+ wushi_san_addict_trait_character_desc:0 "This character is now deeply addicted to the Five Mineral Powder. Moments of mad genius are interspersed with paranoia and erratic behavior, and their health is clearly beginning to fail."
+ wushi_san_ruined_trait_character_desc:0 "This character's body and mind have been shattered by the Five Mineral Powder. They are a withered husk of their former self, constantly tormented and barely clinging to life."
+
+ trait_track_wushi_san_addiction:0 "Addiction"
+ trait_commander:0 "Commander"
+ trait_commander_desc:0 "This character has gained valuable skills in their role as a commander."
+ trait_commander_1_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] has gained valuable skills in [ROOT.GetCharacter.GetHerHis] role as a commander."
+ trait_commander_2_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] has plenty of experience leading troops in the field, and performs well as a commander."
+ trait_commander_3_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] is a skilled tactician and battlefield leader, excelling in [ROOT.GetCharacter.GetHerHis] role as a commander."
+ trait_commander_4_character_desc:0 "[ROOT.GetCharacter.GetFirstNameNoTooltip] is an exceptional general, making [ROOT.GetCharacter.GetHimHer] a perfect fit as a commander."
+ trait_track_commander:0 "Commander"
+ trait_track_commander_desc:0 "Experience earned leading Roman field armies and sieges."

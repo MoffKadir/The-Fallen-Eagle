@@ -38,4 +38,22 @@
  gothic_elective_electors_tooltip: "Чтобы быть выборщиком, персонаж должен быть прямым вассалом того же наследия."
 
  tooltip_gothic_elector_vote_candidate_ruling_house: "[candidate.GetShortUIName|U] принадлежит к правящей династии: $VALUE|=+0$"
- 
+
+ hunnic_elective_succession_law:1 "Nomadic Elective"
+ hunnic_elective_succession_law_subname:0 "Nomadic"
+ hunnic_elective_succession_law_effects:2 "The [ruler|E] and all same heritage or nomadic [vassals|E] (except Barons) can nominate a [title_heir|E] amongst the ruler's [extended_family|E], any available [claimants|E], and themselves. [voting_power|E] in this [succession_law|E] is influenced primarily by the [elector|E]'s martial and prowess."
+
+ hunnic_elective_candidates:0 "Same Heritage or Nomadic Vassals, Claimants, and Family"
+ hunnic_elective_candidates_tooltip:0 "In order to be a valid candidate, a character must be a same heritage or nomadic direct vassal, a claimant, or part of the ruler's extended family."
+
+ hunnic_elective_electors:0 "Same Heritage or Nomadic Vassals"
+ hunnic_elective_electors_tooltip:0 "In order to be a valid elector, a character must be a same heritage direct vassal."
+
+ tooltip_hunnic_vote_strength_elector_martial:0 "Elector's Martial: $VALUE|=+0$"
+ tooltip_hunnic_vote_strength_elector_prowess:0 "Elector's Prowess: $VALUE|=+0$"
+ tooltip_hunnic_vote_strength_elector_marshal:0 "Competence as Counselor: $VALUE|=+0$"
+
+ culture_parameter_hunnic_elective_enabled:0 "Can enact the #high $hunnic_elective_succession_law$#! [succession_law|E]"
+ tooltip_hun_elector_vote_candidate_hun:0 "[candidate.GetShortUIName|U] is the Hun: $VALUE|=+0$"
+ tooltip_hunnic_vote_strength_candidate_martial:0 "Candidate's Martial: $VALUE|=+0$"
+ tooltip_hunnic_vote_strength_candidate_prowess:0 "Candidate's Prowess: $VALUE|=+0$"

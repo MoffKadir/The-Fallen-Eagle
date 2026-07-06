@@ -10,7 +10,31 @@
  game_concept_bayt_al_maal: "Байт аль-мал"
  game_concept_caliph_autho_desc: "Власть халифата определяет, насколько народ признает вас халифом. Это зависит от многих факторов, в том числе от уровня вашего благочестия и количества святых мест, которые вы контролируете. Вы можете посмотреть авторитет других халифов, наведя курсор на модификатор их правителя"
  game_concept_zakah_bank_desc: "Байт аль-мал — это национальная казна, куда правители со всего мира отправляли закят, чтобы он использовался для помощи бедным, бездомным и путешественникам."
-  
+
+ game_concept_praetorian_prefect:0 "Praetorian Prefect"
+ game_concept_praetorian_prefects:0 "Praetorian Prefects"
+ game_concept_prefect:0 "Prefect"
+ game_concept_prefects:0 "Prefects"
+ game_concept_praefectus_praetorio:0 "Praefectus Praetorio"
+ game_concept_praetorian_prefect_desc:0 "The $game_concept_praetorian_prefect$ — Latin #high Praefectus Praetorio#! — is the supreme civil deputy of an Augustus, governing one of the four Praetorian Prefectures (Oriens, Illyricum, Galliae, Italiae). The Prefect commands the imperial bureaucracy, taxation, justice appeals, and grain distribution — the highest non-imperial office in the Late Roman state."
+
+ imperial_vassal:0 "Imperial Contract"
+ imperial_vassal_desc:0 "Under the Imperial Government Form, all authority flows from the Emperor. Vassals hold power not through inherited land, but through office and imperial appointment. In return, they are expected to provide [taxes|E] and [soldiers|E] directly to the state, their rights and duties regulated by the imperial contract binding them to the imperial authority."
+
+ eranshar_vassal:0 "Eransher Contract"
+ eranshahr_vassal_desc:0 "Under the Eranshahr Government Form, all authority radiates from the King of Kings, whose dominion is upheld by ancient Persian law and courtly tradition. Provincial governors and nobles rule only as his appointed stewards, their offices bound to the throne rather than to hereditary right. They are required to furnish [taxes|E] and [soldiers|E] to the royal host, their duties fixed by decree and sustained by the centralizing order of the Eranshahr."
+
+
+ gana_sangha_vassal:0 "Ghana Sangha Contract"
+ gana_sangha_vassal_desc:0 "Under the Gana Sangha, authority rests with the assembly of clans and its council, not a single crown. Magistracies are elective and recallable, offices held by consent rather than hereditary right. Each house owes assembly dues, furnishes contingents when the confederacy votes for war, and pays tolls and levies set by common ordinance. All rights and obligations are contracted before the hall and enforced by the sangha’s judgment, so loyalty runs to the republic and its law."
+
+ legion_vassal:0 "Legion Contract"
+ legion_vassal_desc:0 "Under the Legion system, vassal authority is tied to command of Rome’s standing armies rather than to hereditary estates. Governors and generals hold their posts through imperial commission, their prestige rooted in the legions they lead. In return, they must maintain their troops, supply revenues to the state, and uphold the unity of the Empire. Their rights and obligations are fixed by military law and the authority of the Emperor, ensuring that loyalty lies first with the legions and the imperial order."
+
+ gupta_vassal:0 "Gupta Contract"
+ gupta_vassal_desc:0 "Under the Gupta Janapada Government Form, authority is exercised through local dynasties and assemblies rather than a single universal crown. Rulers govern their territories as hereditary chiefs or appointed governors, bound by duty to uphold dharma and sustain the prosperity of their realm. They render tribute, provide troops in times of war, and acknowledge the supremacy of the royal house, yet retain considerable autonomy in their internal affairs, reflecting the decentralized nature of the Gupta age."
+ 
+
  game_concept_official_imperial_faith: "Официальная имперская религия"
  game_concept_official_faith: "Официальная религия"
  game_concept_imperial_faith: "Имперская религия"
@@ -47,6 +71,8 @@
  game_concept_military_comp_empire_size_desc: "Каждое [county|El] империи #N уменьшает вашу [Concept('military_comp', 'военную компетенцию')|E] на [EmptyScope.ScriptValue('mil_competence_empire_size_penalty')]#!\n\n#F Наша империя велика и обширна, но она также слишком тяжела и неповоротлива. Каждая провинция нуждается в гарнизоне, а каждый неохраняемый уголок представляет собой потенциальную угрозу.#!"
  game_concept_military_comp_unprotected_borders: "Незащищённые границы"
  game_concept_military_comp_unprotected_borders_desc: "Сосед каждого графства, чей главный сюзерен не соответствует этим критериям,#N уменьшит вашу [Concept('military_comp', 'военную компетенцию')|E] на [EmptyScope.ScriptValue('mil_competence_unprotected_borders_penalty')]#! (штраф уменьшается за каждый [fort_level|El]):\n$EFFECT_LIST_BULLET$Имеет [truce|El] с вами\n$EFFECT_LIST_BULLET$Является вашим [Concept('ally','союзником')|E] \n$EFFECT_LIST_BULLET$Вы имеете [strong_hook|El], и если они могут совершать [raid|El], а вы разбили их армию в поле\n\n\n#F Каждое графство, граничащее с потенциальным врагом, является слабым местом. Умиротворите своих соседей и укрепите свои провинции, иначе ваша империя потеряет стабильность.#!"
+ game_concept_mil_competence_ungarrisoned_duchies:0 "Ungarrisoned Borders"
+ game_concept_mil_competence_ungarrisoned_duchies_desc:0 "Every border [duchy|E] without a stationed Dux #N reduces your [military_comp|E] by [EmptyScope.ScriptValue('mil_competence_ungarrisoned_duchy_penalty')]#!.\n\n#F A border without a garrison commander is an invitation to invasion. Station a Dux in every frontier duchy to secure the Empire's borders.#!"
  game_concept_mil_competence_allies_nhc: "Сильные союзники"
  game_concept_mil_competence_allies_nhc_desc: "Объединённая военная мощь ваших внешних [Concept('allies', 'союзников')|E], разделённая на #V [EmptyScope.ScriptValue('mil_competence_allies_ratio')]#!, #P добавляется#! к вашей [Concept('military_comp', 'военной компетенции')|E].\n\n#F Наличие сильных союзников для поддержки ваших кампаний будет иметь решающее значение в грядущих войнах и веках.#!"
  game_concept_mil_competence_legions: "Легионы"
@@ -66,7 +92,7 @@
  game_concept_civic_comp_stewardship_steward: "Навык управления управляющего"
  game_concept_civic_comp_stewardship_steward_desc: "Каждое очко [Concept('stewardship', 'управления')|E] [Concept('steward', 'управляющего')|E] #P добавляется к вашей [Concept('civic_comp', 'гражданской компетенции')|E]#!.\n\n#F Императорский двор должен быть укомплектован только лучшими советниками, а те, кто возглавляет нашу казну или другие гражданские делегации, должны быть компетентны, иначе нашу империю втопчут в грязь и забудут.#!"
  game_concept_civic_comp_administrative_court: "Грандиозный административный двор"
- game_concept_civic_comp_administrative_court_desc: "Поскольку у вас административный [royal_court|El], каждый [court_grandeur_level|El] #P увеличивает вашу [Concept( 'civic_comp', 'гражданскую компетенцию' )|E] на [EmptyScope.ScriptValue('civic_competence_stewardship_court_grandeur_bonus')]#!.\n\n"
+ game_concept_civic_comp_administrative_court_desc: "Поскольку у вас административный [royal_court|El], каждый [court_grandeur_level|El] #P увеличивает вашу [Concept( 'civic_comp', 'гражданскую компетенцию' )|E]#!.\n\n"
  game_concept_civic_comp_empire_size: "Интегрированные территории"
  game_concept_civic_comp_empire_size_desc: "Каждое [Concept('county', 'графство')|E] в пределах границ [Concept('empire', 'империи')|E] которой вы владеете, #N снижает вашу [Concept('civic_comp', 'гражданскую компетенцию')|E]#!.\nНизкое [county_opinion|El] и низкий [control|El] #N делают этот штраф больше#!, в то время как высокое [county_opinion|El] или [absolute_control|El] будут #P снижать его#!.\n\nОни составляют ваши [integrated_counties|El].\n\n#F Огромная империя означает, что бесчисленные бюрократы и местные правители должны быть названы и умиротворены. Мы должны быть осторожны с бездумной экспансией, и могут быть случаи, когда лучше отступить из провинции, чтобы потом снова завоевать её...#!"
  game_concept_civic_comp_empire_size_unintegrated: "Неитегрированные территории"
@@ -203,3 +229,16 @@
  game_concept_struggle_phase_north_indian_interchange_desc: "Будь то усталость от хаоса и нестабильности, вызванных [Concept( 'struggle_phase_north_indian_invasion', 'вторжениями' )|E], или стабилизация и рост во время [Concept( 'struggle_phase_north_indian_glory', 'фазы славы' )|E], фаза обмена представляет собой усиление политического, культурного и религиозного обмена во время борьбы. Иностранцы, такие как гунны, все больше стремятся перенять индийские обычаи и идеи, а народы всех [Concept( 'cultures', 'культур' )|E] и [Concept( 'faiths', 'конфессий' )|E] сосуществуют.\n\nОднако такой период относительного спокойствия не может длиться долго. Гунны (или другие чужеземные народы) могут попытаться захватить богатства региона, начав новые [Concept( 'struggle_phase_north_indian_invasion', 'вторжения' )|E]; даже если они этого не сделают, местные [rulers|El] станут всё более конкурентоспособными, стремясь доказать, что они величайшие из монархов, и тем самым спровоцировать [Concept( 'struggle_phase_north_indian_glory', 'фазу славы' )|E]."
  game_concept_struggle_phase_north_indian_glory: "Фаза славы"
  game_concept_struggle_phase_north_indian_glory_desc: "После того как [Concept( 'struggle_phase_north_indian_invasion', 'вторжения' )|E] гуннов утихают или наступает [Concept( 'struggle_phase_north_indian_interchange', 'фаза обмена' )|E], у индийских и гуннских [Concept( 'rulers', 'правителей' )|E] появляется возможность завоевать большую славу и влияние в регионе борьбы. Фаза славы —  это эпоха могущественных монархов, как индийских, так и гуннских, которые стремятся возвысить свою власть, будь то политическую, экономическую или иную, над мелкими соперниками.\n\nЕсли ни одной из держав не удастся возвыситься и доминировать над другими с помощью изощрённых или не очень средств, эта [struggle_phase_phase|El] в конце концов заканчивается: либо с приходом новых волн чужаков, таких как гунны, во время [Concept( 'struggle_phase_north_indian_invasion', 'фазы вторжения' )|E], либо с наступлением периода относительного мира в регионе, когда различные [Concept( 'cultures', 'культуры' )|E] и [Concept( 'faiths', 'конфессии' )|E] сосуществуют бок о бок во время [Concept( 'struggle_phase_north_indian_interchange', 'фазы обмена' )|E]."
+
+
+ # Struggle Concepts - Italian/Gothic Struggle
+ game_concept_italian_struggle:1 "Fall of Rome"
+ game_concept_italian_struggle_desc:2 "The $game_concept_italian_struggle$ depicts the aftermath of the collapse of the Western Roman Empire, and the question of what it means to be Roman in a world without the Western Empire. This [struggle|E] shifts through [struggle_phase_phases|E] of turmoil and brutal warfare and destruction, and attempts to rebuild and synthesize political and cultural systems, amongst peoples of different [faiths|E] and [cultures|E] on the Italian peninsula."
+ game_concept_struggle_phase_italian_devastation:1 "Devastation Phase"
+ game_concept_struggle_phase_italian_devastation_desc:2 "In the $game_concept_struggle_phase_italian_devastation$, years of warfare and destruction have taken its toll on [GetGeographicalRegion('TFE_italian_struggle_region').GetName]. There is no longer any true Roman civilization on the peninsula, only the bones of the dead and the bitterness of those who remain."
+ game_concept_struggle_phase_italian_rebuilding:1 "Rebuilding Phase"
+ game_concept_struggle_phase_italian_rebuilding_desc:2 "Hi Ho Hi Ho It's Off to Rebuilding Rome we go\n\nMamma Mia, itsa the Romano Imperio!"
+ game_concept_struggle_phase_italian_turmoil:1 "Turmoil Phase"
+ game_concept_struggle_phase_italian_turmoil_desc:1 "Mamma Mia, itsa the Romano Imperio!"
+
+ BOOKMARK_CHARACTER_DIFFICULTY_VERY_HARD:2 "#difficulty_very_hard Herculean#!"

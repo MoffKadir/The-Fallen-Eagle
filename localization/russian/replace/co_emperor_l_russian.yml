@@ -1,11 +1,9 @@
 ﻿l_russian:
- succ_exp_co_emperor_court_position: "Со-император"
- succ_exp_co_emperor_court_position_desc: "Должность соправителя императора дает ему все права и привилегии старшего императора, включая способность порождать багранородных наследников.  Эта должность является самой престижной из всех, которые может занимать человек, и оказывает большие почести ее обладателю.."
  court_position_eunuch_trait: "[GetTrait('eunuch').GetName( ROOT.Char )]"
  court_position_born_in_the_purple_trait: "[GetTrait('born_in_the_purple').GetName( ROOT.Char )]"
  court_position_august_trait: "[GetTrait('august').GetName( ROOT.Char )]"
  court_position_strategist_trait: "[GetTrait('strategist').GetName( ROOT.Char )]"
-  #Already in vanilla 
+ #Already in vanilla 
  #court_position_diplomat_trait: "[GetTrait('diplomat').GetName( ROOT.Char )]"
  #court_position_administrator_trait: "[GetTrait('administrator').GetName( ROOT.Char )]"
  #court_position_just_trait: "[GetTrait('just').GetName( ROOT.Char )]"

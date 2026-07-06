@@ -29,6 +29,8 @@
  tradition_court_eunuchs_desc:0 "Евнухи играют большую роль в придворной жизни этой культуры. Они занимают должности от обычных слуг до управляющих и даже полководцев. Мужчины, лишенные желаний, вызывают больше доверия."
  tradition_byzantine_succession_name:0 "Византийские традиции"
  tradition_byzantine_succession_desc:0 "Эту культура тесно связана с имперскими традициями Восточной Римской империи и ее наследием в виде сложного и запутанного придворного этикета."
+ tradition_byzantine_succession_ep3_name:1 "Byzantine Traditions"
+ tradition_byzantine_succession_ep3_desc:1 "This culture is closely associated with the imperial traditions of the Eastern Roman Empire and its legacy in the form of a complex and intricate code of courtly conduct."
  tradition_african_tolerance_name:0 "Африканская терпимость"
  tradition_african_tolerance_desc:0 "Хотя некоторые сочтут это слабостью, держава, выстроенная на понимании и терпимости, стоит на прочном основании."
  tradition_memories_of_bactria_name:0 "Память о Бактрии"
@@ -46,6 +48,8 @@
  tradition_xenophilic_desc:0 "Эта культура принимает всех и искренне восхищается другими культурами."
  tradition_legalistic_name:0 "Законничество"
  tradition_legalistic_desc:0 "Эта культура считает власть закона и наличие свода законов обязательными качествами цивилизованного общества."
+ tradition_legalistic_ep3_name:0 "Legalistic"
+ tradition_legalistic_ep3_desc:1 "This culture regards the rule of law and its codification as being the most important parameter of a civilized society."
  tradition_warrior_culture_name:0 "Культура воинов"
  tradition_warrior_culture_desc:0 "Эта культура превыше всего ценит воинскую доблесть и силу. Детей учат драться и отваживают от науки. Слабым здесь не место."
  tradition_philosopher_culture_name:0 "Культура философов"
@@ -224,6 +228,7 @@
  tradition_desert_nomads_desc:0 "Эта культура привычна к суровым пустынным землям и научилась приручать верблюдов в качестве вьючных, боевых и просто домашних животных."
  tradition_gardening_name:0 "Строители садов"
  tradition_gardening_desc:0 "Представители этой культуры традиционно разбивают и поддерживают различные типы садов, создавая для себя небольшой уголок рая."
+ can_appoint_court_gardener_name: "[GetCultureTradition('tradition_gardening').GetName]"
  tradition_monogamous_name:0 "Моногамия"
  tradition_monogamous_desc:0 "Представители этой культуры ограничиваются одной супругой, независимо от конфессии."
  tradition_polygamous_name:0 "Полигамия"
@@ -262,6 +267,8 @@
  tradition_monastic_communities_desc:0 "У этой культуры есть древняя традиция отправлять представителей благородных семейств в ряды духовенства. Уважаемые политические деятели часто происходят из монашеских орденов."
  tradition_roman_legacy_name:0 "Римские легионы"
  tradition_roman_legacy_desc:0 "Даже в наше кризисное время идея и идеал сильной и мощной постоянной армии находит отклик в сердце этого народа, и известно, что могущественные правители делегируют части своего королевства командирам, кормя и размещая тысячи солдат, готовых защищать свою империю."
+ tradition_roman_legacy_ep3_name:1 "Roman Legacy"
+ tradition_roman_legacy_ep3_desc:1 "The military organization of the Roman Empire is still in living memory within this culture. A professional army is favored over levied troops."
  tradition_longbow_competitions_name:0 "Соревнования с длинным луком"
  tradition_longbow_competitions_desc:0 "Эта культура предпочитает луки, слишком тугие для большинства других народов, и еженедельные упражнения с ними считаются ритуалом. Они распространены всюду, от деревенской глуши до густонаселенных городов."
  tradition_illyrian_grit_name:0 "Иллирийская стойкость"
@@ -315,11 +322,11 @@
  tradition_artisans_name:0 "Опытные ремесленники"
  tradition_artisans_desc:0 "Профессии в этой культуре передаются по наследству, и мастерство растет с каждым поколением."
   
-  # Debug Traditions 
+ # Debug Traditions 
  tradition_debug_name:0 "Mercurial Ways"
  tradition_debug_desc:0 "This culture is known for its many eclectic & contradictory stances."
   
-  # FP1 Traditions 
+ # FP1 Traditions 
  tradition_fp1_coastal_warriors_name:0 "Воины побережий"
  tradition_fp1_coastal_warriors_desc:0 "Нас всегда тянуло к берегам. Морской ветер, крики чаек, запах копченой рыбы... да какой воин решит жить вдали от воды и свободы?"
  tradition_fp1_performative_honour_name:0 "Честь исполнения"
@@ -331,7 +338,7 @@
  tradition_fp1_the_right_to_prove_name:0 "Право на подвиг"
  tradition_fp1_the_right_to_prove_desc:0 "Не все рождаются воинами, но твердый характер и крепкая рука позволят всякому доказать, что у него в груди бьется сердце воина."
   
-  # Tradition effects - Base Title 
+ # Tradition effects - Base Title 
  culture_parameter_city_buildings_more_county_opinion: "[Concept( 'city', 'Городские' )|E] [Concept( 'holdings', 'владения' )|E] сильнее повышают [Concept( 'county_opinion', 'мнение графства' )|E] с каждым уровнем"
  culture_parameter_monastic_expectations: "[characters|E] этой [Concept( 'culture', 'культуры' )|E], особенно ваши несовершеннолетние дети, охотнее отправляются в монастырь"
  culture_parameter_temperate_trait_bonuses: "[traits|E] «[GetTrait('temperate').GetName( GetNullCharacter )]» дают дополнительные бонусы"
@@ -351,7 +358,7 @@
  culture_parameter_female_only_inheritance: "Доступен [Concept( 'gender_law', 'закон примогенитуры' )|E] #high $female_only_law$#!"
  culture_parameter_can_blind_prisoners: "[rulers|E] могут ослеплять [Concept( 'prisoners', 'узников' )|E]"
  culture_parameter_can_castrate_prisoners: "[rulers|E] могут кастрировать [Concept( 'prisoners', 'узников' )|E]"
- culture_parameter_children_can_be_born_in_the_purple: "[children|E] [Concept( 'ruler', 'правителя' )|E] державы $e_byzantium$ могут рождаться со [Concept( 'trait', 'свойством' )|E] «[GetTrait('born_in_the_purple').GetName( GetNullCharacter )]» и получать приоритет в [Concept( 'line_of_succession', 'линии наследования' )|E]"
+ culture_parameter_children_can_be_born_in_the_purple:2 "[children|E] born to a [ruler|E] holding the $e_byzantium$ may gain the [GetTrait('born_in_the_purple').GetName( GetNullCharacter )] [trait|E]. Having the Born in the Purple Trait increases a character's candidate score under $acclamation_succession_law$."
  culture_parameter_development_gain_on_building_complete: "Получить #V 25#! ед. [Concept( 'development_growth', 'прироста развития' )|E] после постройки [Concept( 'building', 'здания' )|E] #weak (до одного раза в год)#!"
  culture_parameter_strong_traits_more_valued: "[traits|E], такие, как «[GetTrait('strong').GetName( GetNullCharacter )]» или «[GetTrait('physique_good_1').GetName( GetNullCharacter )]», считаются [prestige_i][Concept( 'prestigious', 'престижными' )|E]"
  culture_parameter_weak_traits_looked_down_upon: "[traits|E], вроде «[GetTrait('weak').GetName( GetNullCharacter )]» или «[GetTrait('physique_bad_1').GetName( GetNullCharacter )]», презираются"
@@ -369,6 +376,7 @@
  culture_parameter_prowess_from_religious_traits: "[traits|E], вроде «[GetTrait('education_learning_3').GetName( GetNullCharacter )]» или «[GetTrait('theologian').GetName( GetNullCharacter )]», увеличивают [Concept( 'prowess', 'доблесть' )|E]"
  culture_parameter_prowess_traits_more_valued: "[traits|E] «[GetTrait('education_martial_prowess_1').GetName( GetNullCharacter )]», «[GetTrait('education_martial_prowess_2').GetName( GetNullCharacter )]», «[GetTrait('education_martial_prowess_3').GetName( GetNullCharacter )]» и «[GetTrait('education_martial_prowess_4').GetName( GetNullCharacter )]» ценятся выше"
  culture_parameter_culture_clergy_can_fight: "$doctrine_parameter_clergy_can_fight$"
+ culture_parameter_monastery_prowess_martial_bonus: "The #V $building_type_monastic_schools_01$#! line of [buildings|E] provide additional [prowess|E] and [martial|E] bonuses"
  culture_parameter_can_recruit_prisoners_easily: "[prisoners|E] с большей вероятностью согласятся на вербовку, получат положительный [Concept( 'modifier', 'модификатор' )|E] к [Concept( 'opinion', 'мнению' )|E], а завербовавший их персонаж получит [Concept( 'strong_hook', 'сильное влияние' )|E]"
  culture_parameter_better_knights_from_decision: "По [Concept( 'decision', 'решению' )|E] #V «$invite_knights_decision$»#! прибывают более умелые [Concept( 'knights', 'рыцари' )|E]"
  culture_parameter_pardoning_gives_loyalty: "[interaction|E] #V $pardon_interaction$#! дает больше положительного [Concept( 'opinion', 'мнения' )|E] и [Concept( 'strong_hook', 'сильное влияние' )|E]"
@@ -387,6 +395,7 @@
  culture_parameter_wanderers_gain_extra_economic_skills: "[wanderers|E] со временем получают дополнительные экономические навыки, например [Concept( 'stewardship', 'управление' )|E] или [Concept( 'lifestyle_traits', 'приобретенные свойства' )|E]"
  culture_parameter_mercenary_courtiers_gain_extra_skills: "[knights|E] при [Concept( 'courts', 'дворах' )|E] [Concept( 'mercenary', 'наемников' )|E] быстро накапливают [Concept( 'prowess', 'доблесть' )|E]"
  culture_parameter_more_likely_to_leave_court: "Бездействующие [Concept( 'courtiers', 'придворные' )|E] с большей вероятностью станут [Concept( 'wanderers', 'скитальцами' )|E]"
+ culture_parameter_unlocks_contract_assistance: "Unlocks the #V $contract_assistance_interaction$#! [interaction|E]"
  culture_parameter_courtiers_less_likely_to_leave_same_culture_court: "Бездействующие [Concept( 'courtiers', 'придворные' )|E] с большей вероятностью станут [Concept( 'wanderers', 'скитальцами' )|E], если их [Concept( 'liege', 'сюзерен' )|E] принадлежит к той же [Concept( 'culture', 'культуре' )|E]"
  culture_parameter_dislikes_marrying_outside_of_culture: "Согласие на [Concept( 'marriage', 'брак' )|E] с представителями других [Concept( 'cultures', 'культур' )|E]: #N -50#!"
  culture_parameter_ai_doesnt_marry_outside_culture: "Крайне маловероятно заключить [Concept( 'marriages', 'брак' )|E] с представителями других [Concept( 'cultures', 'культур' )|E]"
@@ -410,14 +419,16 @@
  culture_parameter_dry_trait_bonuses: "Некоторые из [Concept( 'commander_traits', 'свойств командира' )|E] и [Concept( 'personality_traits', 'личностных свойств' )|E] дают дополнительные бонусы в засушливых землях"
  culture_parameter_hill_trait_bonuses: "Некоторые из [Concept( 'commander_traits', 'свойств командира' )|E] и [Concept( 'personality_traits', 'личностных свойств' )|E] дают дополнительные бонусы в холмах"
  culture_parameter_jungle_trait_bonuses: "Некоторые из [Concept( 'commander_traits', 'свойств командира' )|E] и [Concept( 'personality_traits', 'личностных свойств' )|E] дают дополнительные бонусы в джунглях"
- culture_parameter_eunuch_trait_bonuses: "[trait|E] «[GetTrait('eunuch').GetName( GetNullCharacter )]» дает дополнительные бонусы"
- culture_parameter_can_appoint_chief_eunuch: "Доступна [Concept( 'court_position', 'придворная должность' )|E] #high $chief_eunuch_court_position$#!"
+ culture_parameter_eunuch_trait_bonuses:0 "The [GetTrait('eunuch_1').GetName( GetNullCharacter )] and [GetTrait('beardless_eunuch').GetName( GetNullCharacter )] [traits|E] grant additional [skills|E], [aptitude|E], and [influence|E]"
+ culture_parameter_can_appoint_chief_eunuch:0 "Can appoint the #high [GetCourtPositionType( 'chief_eunuch_court_position' ).GetName()]#! [court_position|E]"
+ culture_parameter_palace_politics_trait_bonuses: "[GetTrait('loyal').GetName( GetNullCharacter )], [GetTrait('deceitful').GetName( GetNullCharacter )], [GetTrait('ambitious').GetName( GetNullCharacter )], [GetTrait('arbitrary').GetName( GetNullCharacter )], and [GetTrait('paranoid').GetName( GetNullCharacter )] [characters|E] gain additional monthly [influence|E]"
+ culture_parameter_palace_politics_trait_maluses: "[GetTrait( 'shy' ).GetName( GetNullCharacter )], [GetTrait( 'trusting' ).GetName( GetNullCharacter )], [GetTrait( 'maimed' ).GetName( GetNullCharacter )], [GetTrait( 'one_eyed' ).GetName( GetNullCharacter )], [GetTrait( 'one_legged' ).GetName( GetNullCharacter )], and [GetTrait( 'disfigured' ).GetName( GetNullCharacter )] [characters|E] have reduced monthly [influence|E]"
  culture_parameter_physical_disfigurement_blocks_inheritance: "Обезображенные или бесплодные [Concept( 'claimants', 'претенденты' )|E] не могут навязывать [Concept( 'claims', 'претензии' )|E] [Concept( 'rulers', 'правителям' )|E] этой [Concept( 'culture', 'культуры' )|E]"
  culture_parameter_infertility_blocks_inheritance: "Бесплодные персонажи не наследуют [Concept( 'titles', 'титулы' )|E]"
  culture_parameter_can_recruit_winter_specialist: "Получено [Concept( 'decision', 'решение' )|E] для найма [Concept( 'commanders', 'командиров' )|E] с бонусами к сражениям зимой"
  culture_parameter_can_recruit_forest_specialist: "Получено [Concept( 'decision', 'решение' )|E] для найма [Concept( 'commanders', 'командиров' )|E] с бонусами к сражениям в лесах"
  culture_parameter_can_recruit_open_specialist: "Получено [Concept( 'decision', 'решение' )|E] для найма [Concept( 'commanders', 'командиров' )|E] с бонусами к сражениям на открытой местности"
- culture_parameter_unlock_horse_pastures_building: "Можно устраивать [GetBuilding('horse_pastures_01').GetName] во [Concept( 'holdings', 'владениях' )|E] этой [Concept( 'culture', 'культуры' )|E]"
+ culture_parameter_unlock_horse_pastures_building:0 "Can always build #V $building_type_horse_pastures_01$#! in [holdings|E] of this [culture|E]"
  culture_parameter_can_recruit_mountain_specialist: "Получено [Concept( 'decision', 'решение' )|E] для найма [Concept( 'commanders', 'командиров' )|E] с бонусами к сражениям в горах"
  culture_parameter_can_recruit_dry_specialist: "Получено [Concept( 'decision', 'решение' )|E] для найма [Concept( 'commanders', 'командиров' )|E] с бонусами к сражениям в засушливых землях"
  culture_parameter_can_recruit_hill_specialist: "Получено [Concept( 'decision', 'решение' )|E] для найма [Concept( 'commanders', 'командиров' )|E] с бонусами к сражениям в холмах"
@@ -427,7 +438,7 @@
  culture_parameter_rough_terrain_expert_trait_more_common: "[commander_trait|E] «[GetTrait('rough_terrain_expert').GetName( GetNullCharacter )]» встречается чаще"
  culture_parameter_desert_warrior_trait_more_common: "[commander_trait|E] «[GetTrait('desert_warrior').GetName( GetNullCharacter )]» встречается чаще"
  culture_parameter_jungle_stalker_trait_more_common: "[commander_trait|E] «[GetTrait('jungle_stalker').GetName( GetNullCharacter )]» встречается чаще"
- culture_parameter_elephant_bonuses_for_rank_4_education: "[rulers|E] со [Concept( 'traits', 'свойствами' )|E] «[GetTrait('education_diplomacy_4').GetName( GetNullCharacter )]», «[GetTrait('education_stewardship_4').GetName( GetNullCharacter )]», «[GetTrait('education_learning_4').GetName( GetNullCharacter )]» или «[GetTrait('education_martial_4').GetName( GetNullCharacter )]» считаются #EMP Гаджапати#! и получают значительные бонусы к [Concept( 'elephant_cavalry', 'элефантерии' )|E]"
+ culture_parameter_elephant_bonuses_for_rank_4_education:1 "[rulers|E] with high $game_concept_education_traits$ are considered a #EMP Gajapati#! and gain significant [elephant_cavalry|E] bonuses"
  culture_parameter_build_bonuses_on_religious_traits: "[traits|E] «[GetTrait('education_learning_2').GetName( GetNullCharacter )]», «[GetTrait('mystic_2').GetName( GetNullCharacter )]», «[GetTrait('humble').GetName( GetNullCharacter )]» и #EMP в особенности#! «[GetTrait('zealous').GetName( GetNullCharacter )]» дают бонусы к строительству [Concept( 'temple', 'храмов' )|E]"
  culture_parameter_more_fervor_on_church_construction: "Строительство [Concept( 'temples', 'храмов' )|E] дает больше [Concept( 'fervor', 'рвения' )|E]"
  culture_parameter_zealous_trait_more_common: "[trait|E] «[GetTrait('zealous').GetName( GetNullCharacter )]» встречается чаще"
@@ -465,13 +476,12 @@
  culture_parameter_plantations_building_bonuses: "Цепочка [Concept( 'buildings', 'зданий' )|E] #V $building_type_plantations_01$#! предоставляет дополнительные бонусы [Concept( 'counties', 'графствам' )|E] этой [Concept( 'culture', 'культуры' )|E]"
  culture_parameter_outposts_building_bonuses: "Цепочка [Concept( 'buildings', 'зданий' )|E] #V $building_type_outposts_01$#! предоставляет дополнительные бонусы [Concept( 'counties', 'графствам' )|E] этой [Concept( 'culture', 'культуры' )|E]"
  culture_parameter_introverted_trait_bonuses: "[traits|E] «[GetTrait('chaste').GetName( GetNullCharacter )]», «[GetTrait('content').GetName( GetNullCharacter )]», «[GetTrait('humble').GetName( GetNullCharacter )]», «[GetTrait('shy').GetName( GetNullCharacter )]» и «[GetTrait('temperate').GetName( GetNullCharacter )]» дают бонусы"
- culture_parameter_poorly_educated_leaders_distrusted: "[rulers|E] со слабыми [Concept( 'education_traits', 'свойствами образования' )|E], вроде «[GetTrait('education_stewardship_1').GetName( GetNullCharacter )]» или «[GetTrait('education_diplomacy_1').GetName( GetNullCharacter )]», не пользуются доверием"
+ culture_parameter_knight_errant_trait_bonuses: "The [GetTrait('knight_errant').GetName( GetNullCharacter )] [trait|E] has additional bonuses"
  culture_parameter_city_buildings_more_powerful: "[city_holdings|E] дают больше [Concept( 'taxes', 'налогов' )|E], [Concept( 'development', 'развития' )|E] и [Concept( 'levies', 'ополчения' )|E]"
  culture_parameter_city_buildings_less_control: "[city_holdings|E] значительно медленнее увеличивают [Concept( 'control', 'контроль' )|E]"
  culture_parameter_peasant_and_populist_factions_less_common: "[peasant_factions|E] и [popular_factions|El] другой [Concept( 'culture', 'культуры' )|E] встречаются реже"
  culture_parameter_unlock_garuda_warrior_title: "Можно назначать [Concept( 'knights', 'рыцарей' )|E] на [Concept( 'court_position', 'придворную должность' )|E] воина-гаруды, что увеличит их [Concept( 'prowess', 'доблесть' )|E] и шансы гибели в бою"
- culture_parameter_can_travel_along_rivers: "$unlocks_sailable_major_rivers$"
- culture_parameter_wanderers_learn_languages: "[wanderers|E] склонны к изучению новых [Concept( 'languages', 'языков' )|E]"
+ culture_parameter_unlock_garuda_warrior_title:0 "Can appoint [knights|E] to the #V [GetCourtPositionType( 'garuda_court_position' ).GetName()]#! [court_position|E]" culture_parameter_can_travel_along_rivers:0 "$unlocks_sailable_major_rivers$"
  culture_parameter_extra_language_cap: "Можно изучить #V 1#! дополнительный [Concept( 'language', 'язык' )|E] без штрафов"
  culture_parameter_extra_language_cap_2: "$culture_parameter_extra_language_cap$"
  culture_parameter_coastal_agriculture_building_bonuses: "Цепочки [Concept( 'buildings', 'зданий' )|E] #V $building_type_pastures_01$#!, #V $building_type_cereal_fields_01$#!, #V $building_type_peat_quarries_01$#!, #V $building_type_farm_estates_01$#! и #V $building_type_orchards_01$#! получают дополнительные бонусы в прибрежных [Concept( 'baronies', 'баронствах' )|E] [Concept( 'counties', 'графств' )|E] этой [Concept( 'culture', 'культуры' )|E]"
@@ -480,6 +490,10 @@
  culture_parameter_archer_era_improvement: "[men_at_arms|E] [GetMaA('longbowmen').GetName] становятся лучше с каждой новой [Concept( 'era', 'эпохой' )|E]"
  culture_parameter_next_level_trade_ports: "Цепочку [Concept( 'buildings', 'зданий' )|E] #V $building_type_common_tradeport_01$#! можно построить на одну [Concept( 'era', 'эпоху' )|E] раньше"
  culture_parameter_maritime_mercantilism_coastal_holdings: "Прибрежные [Concept( 'holdings', 'владения' )|E] в [Concept( 'counties', 'графствах' )|E] этой [Concept( 'culture', 'культуры' )|E] платят на #P +[EmptyScope.ScriptValue('maritime_mercantilism_coastal_holdings_value_tt')|0]%#! больше [gold_i][Concept( 'tax', 'налогов' )|E]"
+ culture_parameter_next_level_military_camps: "The #V $building_type_military_camps_01$#! line of [buildings|E] can be constructed one [era|E] early"
+ culture_parameter_next_level_barracks: "The #V $building_type_barracks_01$#! line of [buildings|E] can be constructed one [era|E] early"
+ culture_parameter_next_level_stables: "The #V $building_type_stables_01$#! line of [buildings|E] can be constructed one [era|E] early"
+ culture_parameter_formation_fighting_strategist: "The [GetTrait('strategist').GetName( GetNullCharacter )] [trait|E] has additional bonuses"
  culture_parameter_coastal_holdings_give_defensive_bonus: "Прибрежные [Concept( 'holdings', 'владения' )|E] в [Concept( 'counties', 'графствах' )|E] этой [Concept( 'culture', 'культуры' )|E] обеспечивают дополнительное [Concept( 'advantage', 'преимущество' )|E] обороняющимся"
  culture_parameter_castle_fortifications_increase: "$MOD_DEFENDER_HOLDING_ADVANTAGE$ от [Concept( 'castles', 'замков' )|E]  в [Concept( 'counties', 'графствах' )|E] этой [Concept( 'culture', 'культуры' )|E] увеличено на #V 5#! за каждый уровень [Concept( 'holding', 'владения' )|E]"
  culture_parameter_castle_keepers_levies_and_gold: "[Concept( 'castle', 'Замковые' )|E] [Concept( 'holdings', 'владения' )|E] предоставляют меньше [Concept( 'levies', 'ополчений' )|E] и [Concept( 'income', 'золота' )|E] за уровень"
@@ -511,11 +525,71 @@
  culture_parameter_can_make_republican_vassals: "[rulers|E] этой [Concept( 'culture', 'культуры' )|E] могут назначать до #V [EmptyScope.ScriptValue('republican_vassal_interaction_limit')|0]#! [Concept( 'counts', 'графов' )|E] присматривать за местными городами, превращая их в [Concept( 'republican', 'республиканских' )|E] [Concept( 'vassals', 'вассалов' )|E]"
  culture_parameter_republican_vassals_pay_more: "Республиканские [Concept( 'vassals', 'вассалы' )|E] рангом выше [Concept( 'baron', 'баронов' )|E] предоставляют больше [Concept( 'taxes', 'налогов' )|E] и [Concept( 'levies', 'ополчения' )|E]"
  culture_parameter_characters_are_better_court_musicians: "[characters|E] этой [Concept( 'culture', 'культуры' )|E] лучше проявляют себя в [Concept( 'court_position', 'должности' )|E] #high $court_musician_court_position$#!"
- culture_parameter_characters_are_better_food_tasters: "[characters|E] этой [Concept( 'culture', 'культуры' )|E] лучше проявляют себя в [Concept( 'court_position', 'должности' )|E] #high $food_taster_court_position$#!"
- culture_parameter_characters_are_better_court_poets: "[characters|E] этой [Concept( 'culture', 'культуры' )|E] лучше проявляют себя в [Concept( 'court_position', 'должности' )|E] #high $court_poet_court_position$#!"
-  
-  
- ### Decision loc 
+ culture_parameter_characters_are_better_court_musicians:1 "[characters|E] of this [culture|E] perform better when appointed to the #high [GetCourtPositionType('court_musician_court_position').GetName]#! [court_position|E]"
+ culture_parameter_better_court_musicians: "[SelectLocalization( HasDlcFeature( 'royal_court' ), 'culture_parameter_better_court_musicians_has_dlc', 'culture_parameter_better_court_musicians_no_dlc' )]"
+ culture_parameter_better_court_musicians_has_dlc: "Unlock the #V [GetCourtPositionType('court_musician_court_position').GetName]#! [court_position|E] one [title_tier|E] earlier\n$EFFECT_LIST_BULLET$The #V [GetCourtPositionType('court_musician_court_position').GetName]#! [court_position|E] increases monthly [prestige_i][prestige|E]"
+ culture_parameter_better_court_musicians_no_dlc: "" # Intentionally empty
+ court_position_musicians_free: "Improved #V [GetCourtPositionType('court_musician_court_position').GetName]#!"
+ culture_parameter_characters_are_better_food_tasters:0 "[characters|E] of this [culture|E] perform better when appointed to the #high [GetCourtPositionType('food_taster_court_position').GetName]#! [court_position|E]"
+ culture_parameter_better_food_tasters: "[SelectLocalization( HasDlcFeature( 'royal_court' ), 'culture_parameter_better_food_tasters_has_dlc', 'culture_parameter_better_food_tasters_no_dlc' )]"
+ culture_parameter_better_food_tasters_has_dlc: "Unlock the #V [GetCourtPositionType('food_taster_court_position').GetName]#! [court_position|E] one [title_tier|E] earlier\n$EFFECT_LIST_BULLET$The #V [GetCourtPositionType('food_taster_court_position').GetName]#! [court_position|E] increases monthly [prestige_i][prestige|E]"
+ culture_parameter_better_food_tasters_no_dlc: "" # Intentionally empty
+ court_position_food_tasters_free: "Improved #V [GetCourtPositionType('food_taster_court_position').GetName]#!"
+ culture_parameter_characters_are_better_court_poets:0 "[characters|E] of this [culture|E] perform better when appointed to the #high [GetCourtPositionType('court_poet_court_position').GetName]#! [court_position|E]"
+ culture_parameter_better_court_poets: "[SelectLocalization( HasDlcFeature( 'royal_court' ), 'culture_parameter_better_court_poets_has_dlc', 'culture_parameter_better_court_poets_no_dlc' )]"
+ culture_parameter_better_court_poets_has_dlc: "Unlock the #V [GetCourtPositionType('court_poet_court_position').GetName]#! [court_position|E] one [title_tier|E] earlier\n$EFFECT_LIST_BULLET$The #V [GetCourtPositionType('court_poet_court_position').GetName]#! [court_position|E] increases monthly [prestige_i][prestige|E]"
+ culture_parameter_better_court_poets_no_dlc: "" # Intentionally empty
+ court_position_poets_free: "Improved #V [GetCourtPositionType('court_poet_court_position').GetName]#!"
+
+ culture_parameter_frugal_blacksmith_maa_size: "The #V $building_type_smiths_01$#! line of [buildings|E] increase the #V Number of [knight_i][knights|E]#! and the #V Size of [men_at_arms|E] [regiments|E]#!"
+ culture_parameter_warrior_lodges_lift_restrictions: "The #V $building_type_warrior_lodges_01$#! line of [buildings|E] can always be constructed in [counties|E] of this [culture|E]"
+ culture_parameter_strength_in_numbers_maa_limit_bonus: "The #V $building_type_barracks_01$#! and #V $building_type_war_camps_01$#! lines of [buildings|E] increase the #V [men_at_arms|E] Regiment Limit#!"
+ culture_parameter_strength_in_numbers_heavy_maa_ban: "@warning_icon! #X [heavy_infantry|E], [heavy_cavalry|E] and [elephant_cavalry|E] [men_at_arms|E] cannot be recruited by [rulers|E] of this [culture|E]#!"
+ culture_parameter_next_level_w_mills: "The #V $building_type_watermills_01$#! and #V $building_type_windmills_01$#! lines of [buildings|E] can be constructed one [era|E] early"
+ culture_parameter_next_level_smiths: "The #V $building_type_smiths_01$#! line of [buildings|E] can be constructed one [era|E] early"
+ culture_parameter_astute_diplomat_bonus: "The [GetTrait('diplomat').GetName( GetNullCharacter )] [trait|E] provides additional bonuses"
+ culture_parameter_unlocks_purchase_truce: "Unlocks the #V $purchase_truce_interaction$#! [interaction|E]"
+ culture_parameter_collective_lands_farms_bonuses: "The #V $building_type_cereal_fields_01$#! line of [buildings|E] provide [stationed|E] [men_at_arms|E] bonuses"
+ culture_parameter_peasant_leader_is_inherited: "The [GetTrait('peasant_leader').GetName( GetNullCharacter )] [trait|E] is inherited upon reaching adulthood"
+ culture_parameter_watermills_windmills_cities: "#V $building_type_watermills_01$#! or #V $building_type_windmills_01$#! or #V $building_type_caravanserai_01$#! lines of [buildings|E] can be constructed in [city_holdings|E] after discovering the #V $innovation_windmills$#! [innovation|E]"
+ culture_parameter_temple_next_level: "[temple_holdings|E] can be upgraded one [era|E] early"
+ culture_parameter_tribals_can_into_temples: "[temple_holdings|E] can be constructed by [tribal|E] [rulers|E]"
+ culture_parameter_legalistic_administrator_bonuses: "The [GetTrait('administrator').GetName( GetNullCharacter )] [trait|E] has additional bonuses"
+ culture_parameter_next_level_monasteries: "The #V $building_type_monastic_schools_01$#! line of [buildings|E] can be built one [era|E] early"
+ culture_parameter_monastic_monastery_learning_bonus: "The #V $building_type_monastic_schools_01$#! line of [buildings|E] provide additional [learning|E] bonuses"
+ culture_parameter_next_level_fortification: "The #V Fortification#! lines of [buildings|E] can be built one [era|E] earlier"
+ culture_parameter_next_level_cities: "The #V [city|E]#! main [buildings|E] can be built one [era|E] earlier"
+ culture_parameter_maritime_mercantilism_avaricious_bonus: "The [GetTrait('avaricious').GetName( GetNullCharacter )] [trait|E] provides additional bonuses"
+ culture_parameter_vegetarian_building_ban: "The #V $building_type_hunting_grounds_01$#! line of [buildings|E] #X cannot#! be constructed in [counties|E] of this [culture|E]"
+ culture_parameter_vegetarian_next_level_cereal_fields: "The #V $building_type_cereal_fields_01$#! line of [buildings|E] can be built one [era|E] early"
+ culture_parameter_vegetarian_fruit_orchard_allowed: "The #V $building_type_orchards_01$#! line of [buildings|E] can always be constructed in [counties|E] of this [culture|E]"
+ culture_parameter_ancient_miners_quarries_building_bonuses: "The #V $building_type_quarries_01$#! line of [buildings|E] provide additional bonuses"
+
+ next_level_trade_ports_name: "#V $tradition_maritime_mercantilism_name$#!"
+ next_level_military_camps_name: "#V $tradition_adaptive_skirmishing_name$#!"
+ next_level_barracks_name: "#V $tradition_formation_fighting_name$#!"
+ next_level_stables_name: "#V $tradition_horse_breeder_name$#!"
+ next_level_guild_halls_name: "#V $tradition_city_keepers_name$#!"
+ next_level_w_mills_name: "#V $tradition_hard_working_name$#!"
+ next_level_smiths_name: "#V $tradition_metal_craftsmanship_name$#!"
+ temple_next_level_name: "#V $tradition_fervent_temple_builders_name$#!"
+ next_level_monasteries_name: "#V $tradition_monastic_communities_name$#!"
+ next_level_fortification_name: "#V $tradition_stalwart_defenders_name$#!"
+ next_level_cities_name: "#V $tradition_republican_legacy_name$#!"
+ vegetarian_next_level_cereal_fields_name: "#V $tradition_vegetarianism_name$#!"
+ vegetarian_building_ban_name: "#V $tradition_vegetarianism_name$#!"
+ warrior_lodges_lift_restrictions_name: "#V $tradition_reverence_for_veterans_name$#!"
+ farm_estates_pastures_unlock_name: "#V $tradition_pastoralists_name$#!"
+ watermills_forestries_unlock_name: "#V $tradition_forest_wardens_name$#!"
+ windmills_hill_farms_unlock_name: "#V $tradition_hill_dwellers_name$#!"
+ second_caravanserai_name: "#V $tradition_caravaneers_name$#!"
+
+ ### Decision loc
+ recruit_terrain_specialist_decision: "Recruit Terrain Specialist"
+ CHOOSE_TERRAIN_SPECIALIST_DECISION_NEXT_STEP_BUTTON: "Choose Terrain Specialist"
+ recruit_terrain_specialist_decision_confirm: "Recruit"
+ recruit_terrain_specialist_decision_tooltip: "You seek out a highly-skilled [commander|E] with the selected [commander_trait|E] to join your [court|E]\n\n#weak Your [culture_traditions|E] affect the types of commanders you may recruit#!"
+
  recruit_winter_specialist_decision: "Нанять специалиста по зимней войне"
  recruit_winter_specialist_decision_desc:0 "Мой стойкий народ, [ROOT.Char.GetCulture.GetName|l], прекрасно приспособлен к морозам. Если мне потребуется опытный командир, способный командовать войсками в суровые зимние холода, достаточно будет лишь позвать и на мой зов откликнется множество закаленных морозами ветеранов."
  recruit_winter_specialist_decision.tt: "[commander|E] с высоким значением навыка «[martial|E]» и [Concept( 'trait', 'свойством' )|E] «[GetTrait('winter_soldier').GetName( GetNullCharacter )]» присоединится к вашему [Concept( 'court', 'двору' )|E]"
@@ -602,7 +676,7 @@
  culture_parameter_hunting_traits_more_pious: "[traits|E] «[GetTrait('hunter_2').GetName( GetNullCharacter )]» считаются [piety_i][Concept( 'prestigious', 'престижными' )|E]"
  culture_parameter_reveler_traits_more_valued: "[traits|E] «[GetTrait('reveler_2').GetName( GetNullCharacter )]» считаются [prestige_i][Concept( 'prestigious', 'престижными' )|E]"
  culture_parameter_prestige_gain_on_building_complete_in_mountains: "Вы получаете [prestige_i][Concept( 'prestige', 'престиж' )|E], завершив возведение [Concept( 'building', 'здания' )|E] в #V горах#! или в #V пустынных горах#!"
- culture_parameter_more_frequent_feasts: "Задержка между [Concept( 'feast', 'пирами' )|E]: #P -50%#!"
+ culture_parameter_more_frequent_feasts:0 "Delay between [GetActivityType('activity_feast').GetName] and [GetActivityType('activity_camp_party').GetName] [activities|E]: #P -50% #!"
  culture_parameter_refined_feasts: "Успешное [Concept( 'activity', 'проведение' )|E] [Concept( 'feast', 'пира' )|E] дает больше [prestige_i][Concept( 'prestige', 'престижа' )|E]"
  culture_parameter_more_expensive_feasts: "Стоимость [Concept( 'activity', 'проведения' )|E] [Concept( 'feast', 'пира' )|E]: [gold_i]#N +100%#!"
  culture_parameter_renown_from_feasts: "Успешное [Concept( 'activity', 'проведение' )|E] [Concept( 'feast', 'пира' )|E] дает больше [dynasty_prestige_i][Concept( 'dynasty_prestige', 'признания' )|E]"
@@ -614,12 +688,13 @@
  culture_parameter_unlock_admiring_birds_activity: "Открывает [decision|El] «$admiring_birds_decision$»"
  culture_parameter_desert_warrior_trait_is_better: "[commander_trait|E] «[GetTrait('desert_warrior').GetName( GetNullCharacter )]» дает дополнительные бонусы"
  culture_parameter_humble_trait_more_common: "[trait|E] «[GetTrait('humble').GetName( GetNullCharacter )]» встречается чаще"
+ culture_parameter_diligent_trait_more_common: "The [GetTrait('diligent').GetName( GetNullCharacter )] [trait|E] встречается чаще"
  culture_parameter_content_trait_more_common: "[trait|E] «[GetTrait('content').GetName( GetNullCharacter )]» встречается чаще"
  culture_parameter_cheaper_guest_recruitment: "Стоимость вербовки [Concept( 'guest', 'гостей' )|E]: [gold_i]#P -20%#!"
  culture_parameter_cheaper_court_positions: "Расходы на [Concept( 'court_position', 'должности при дворе' )|E]: [gold_i]#P -20%#!"
  culture_parameter_cheaper_to_change_laws: "Штраф к стоимости [Concept( 'law', 'законов' )|E] от [Concept( 'realm_size', 'размера державы' )|E]: #P -50%#!"
  culture_parameter_court_physicians_are_better: "[characters|E] этой [Concept( 'culture', 'культуры' )|E] лучше проявляют себя в должности #high $court_physician_court_position$#!"
- culture_parameter_poet_trait_romance_bonuses: "[traits|E] «[GetTrait('poet').GetName( GetNullCharacter )]» и «[GetTrait('gallant').GetName( GetNullCharacter )]» дают значительные бонусы к [Concept( 'scheme', 'проискам' )|E] «[GetScheme('courting').GetTypeName]»"
+ culture_parameter_poet_trait_romance_bonuses: "[traits|E] «[GetTrait('lifestyle_poet').GetName( GetNullCharacter )]» и «[GetTrait('gallant').GetName( GetNullCharacter )]» дают значительные бонусы к [Concept( 'scheme', 'проискам' )|E] «[GetScheme('courting').GetTypeName]»"
  culture_parameter_ai_romance_scheme_increase: "[rulers|E] охотнее начинают [Concept( 'scheme', 'происки' )|E] «[GetScheme('courting').GetTypeName]»"
  culture_parameter_romance_scheme_bonuses: "Успешное завершение [Concept( 'scheme', 'происков' )|E] «[GetScheme('courting').GetTypeName]» дает [dynasty_prestige_i][Concept( 'dynasty_prestige', 'признание' )|E]"
  culture_parameter_romance_scheme_penalty: "Неудачные [Concept( 'scheme', 'происки' )|E] «[GetScheme('courting').GetTypeName]» увеличивают [Concept( 'stress', 'стресс' )|E]"
@@ -633,24 +708,25 @@
  culture_parameter_trade_port_building_bonuses: "Цепочка [Concept( 'buildings', 'зданий' )|E] #V $building_type_common_tradeport_01$#! увеличивает налоги с [Concept( 'counties', 'графств' )|E] этой [Concept( 'culture', 'культуры' )|E]"
  culture_parameter_peat_quarries_building_bonuses: "Цепочка [Concept( 'buildings', 'зданий' )|E] #V $building_type_peat_quarries_01$#! предоставляет дополнительные бонусы [Concept( 'counties', 'графствам' )|E] этой [Concept( 'culture', 'культуры' )|E]"
  culture_parameter_trade_ports_give_control_growth: "Цепочка [Concept( 'buildings', 'зданий' )|E] #V $building_type_common_tradeport_01$#! увеличивает #V прирост контроля#! в [Concept( 'counties', 'графствах' )|E] этой [Concept( 'culture', 'культуры' )|E]"
- culture_parameter_trade_ports_give_levies: "Цепочка [Concept( 'buildings', 'зданий' )|E] #V $building_type_common_tradeport_01$#! увеличивает #V ополчение#! в [Concept( 'counties', 'графствах' )|E] этой [Concept( 'culture', 'культуры' )|E]"
+ culture_parameter_trade_ports_give_levies:0 "The #V $building_type_common_tradeport_01$#! line of [buildings|E] increase #V Levies#! and #V Size of [men_at_arms|E] [regiments|E]#! in [counties|E] of this [culture|E]"
  culture_parameter_mystic_trait_gives_bonuses: "Цепочка [Concept( 'traits', 'свойств' )|E] «[GetTrait('mystic_2').GetName( GetNullCharacter )]» предоставляет дополнительные бонусы"
  culture_parameter_mystic_trait_more_common: "[traits|E] «[GetTrait('mystic_2').GetName( GetNullCharacter )]» встречаются чаще"
  culture_parameter_mendicant_mystics_may_appear: "При дворе могут появляться странствующие мистики, предлагая помощь или критикуя ваши действия"
  culture_parameter_enable_garden_duchy_building: "Правители могут возводить [Concept( 'duchy_building', 'герцогскую постройку' )|E] #high $building_type_royal_garden_01$#!"
- culture_parameter_can_appoint_court_gardener: "Доступна [Concept( 'court_position', 'придворная должность' )|E] #high $court_gardener_court_position$#!"
+ culture_parameter_can_appoint_court_gardener:0 "Can appoint the [GetCourtPositionType('court_gardener_court_position').GetName()] [court_position|E]"
  culture_parameter_can_recruit_gardeners: "Получите [Concept( 'decision', 'решение' )|E] для вербовки персонажей со [Concept( 'trait', 'свойством' )|E] «[GetTrait('lifestyle_gardener').GetName( GetNullCharacter )]»"
  culture_parameter_number_of_spouses: "$doctrine_parameter_number_of_spouses$"
  culture_parameter_number_of_spouses_1: "$doctrine_parameter_number_of_spouses_1$"
  culture_parameter_number_of_consorts: "$doctrine_parameter_number_of_consorts$"
- culture_parameter_poet_trait_gives_bonuses: "[trait|E] «[GetTrait('poet').GetName( GetNullCharacter )]» дает дополнительные бонусы"
- culture_parameter_poet_trait_more_common: "[trait|E] «[GetTrait('poet').GetName( GetNullCharacter )]» встречается чаще"
- culture_parameter_piety_gain_on_building_complete_in_forest_taiga: "Вы получаете [piety_i][Concept( 'piety', 'благочестие' )|E], завершив возведение [Concept( 'building', 'здания' )|E] в #V лесу#! или в #V тайге#!"
+ culture_parameter_poet_trait_gives_bonuses:0 "The [GetTrait('lifestyle_poet').GetName( GetNullCharacter )] [trait|E] has additional bonuses"
+ culture_parameter_poet_trait_more_common:0 "The [GetTrait('lifestyle_poet').GetName( GetNullCharacter )] [trait|E] is more common"
+ culture_parameter_piety_gain_on_building_complete_in_forest_taiga:0 "Gain [piety_i][piety|E] when completing [buildings|E] in [holdings|E] with either #V Forest#!, #V Jungle#! or #V Taiga#! [terrain|E]"
  culture_parameter_piety_gain_on_building_complete_in_mountains: "Вы получаете [piety_i][Concept( 'prestige', 'престиж' )|E], завершив возведение [Concept( 'building', 'здания' )|E] в #V горах#! или в #V пустынных горах#!"
  culture_parameter_can_duel_rivals: "$UNLOCKS_ABILITY_TO_DUEL_RIVALS$"
  culture_parameter_cannot_fire_court_chaplain: "[court_chaplain|E] не может быть уволен"
- culture_parameter_extra_piety_from_temple_construction: "Вы получаете намного больше [piety_i][Concept( 'piety', 'благочестия' )|E] от строительства [Concept( 'temple', 'храмовых' )|E] [Concept( 'holdings', 'владений' )|E]"
+ culture_parameter_extra_piety_from_temple_construction: "[piety|E] from constructing [temple|E] [holdings|E]: [piety_i]#P +1500#!"
  culture_parameter_renown_from_temple_construction: "Рост [dynasty_prestige_i][Concept( 'dynasty_prestige', 'признания' )|E] при строительстве и улучшении [Concept( 'temple', 'храмовых' )|E] [Concept( 'holdings', 'владений' )|E]"
+ culture_parameter_consolidate_rule_decision: "Gain access to the #high $consolidate_rule_decision$#! [decision|E] for [empires|E]"
  culture_parameter_prestige_from_temple_construction: "Вы получаете намного больше [prestige_i][Concept( 'prestige', 'престижа' )|E] от строительства [Concept( 'temple', 'храмовых' )|E] [Concept( 'holdings', 'владений' )|E]"
  culture_parameter_less_likely_to_force_conversion: "[rulers|E] с меньшей вероятностью потребуют обращения от своих [Concept( 'vassals', 'вассалов' )|E]"
  culture_parameter_enables_unite_africa_decision: "Открывает [Concept( 'decision', 'решение' )|E] «Объединить Африку» культурам без африканского [Concept( 'heritage', 'наследия' )|E]"
@@ -660,7 +736,7 @@
  culture_parameter_trade_ports_stationed_maa_bonus: "Цепочка [Concept( 'buildings', 'зданий' )|E] #V «$building_type_common_tradeport_01$»#! предоставляет дополнительные бонусы [Concept( 'stationed', 'размещенным' )|E] [Concept( 'men_at_arms', 'профессиональным солдатам' )|E]"
   
  culture_parameter_building_barracks_piety_bonuses: "Персонажи этой [Concept( 'culture', 'культуры' )|E] получают [piety_i][Concept( 'piety', 'благочестие' )|E] от цепочки [Concept( 'buildings', 'зданий' )|E] #V $building_type_barracks_01$#!"
- culture_parameter_can_build_quarries_in_hills: "Цепочку [Concept( 'buildings', 'зданий' )|E] #V $building_type_quarries_01$#! можно построить во [Concept( 'holdings', 'владениях' )|E] этой [Concept( 'culture', 'культуры' )|E], располагающихся в холмистой [Concept( 'terrain', 'местности' )|E]"
+ culture_parameter_can_build_quarries_everywhere:2 "The #V $building_type_quarries_01$#! line of [buildings|E] can always be constructed in [counties|E] of this [culture|E]"
  culture_parameter_better_armory_buildings: "Цепочка [Concept( 'buildings', 'зданий' )|E] #V $building_type_royal_armory_01$#! предоставляет дополнительные бонусы [Concept( 'counties', 'графствам' )|E] этой [Concept( 'culture', 'культуры' )|E]"
  culture_parameter_better_blacksmith_buildings: "Цепочка [Concept( 'buildings', 'зданий' )|E] #V $building_type_blacksmiths_01$#! предоставляет дополнительные бонусы [Concept( 'counties', 'графствам' )|E] этой [Concept( 'culture', 'культуры' )|E]"
  CHARACTER_INTERACTION_MYSTICAL_ANCESTORS_DISINHERIT: "[traditions|E] вашей [Concept( 'culture', 'культуры' )|E] запрещают вам [Concept( 'disinheriting', 'лишать наследства' )|E] [Concept( 'dynasty_members', 'членов вашей династии' )|E]"
@@ -715,14 +791,15 @@
  culture_parameter_grants_to_lowborns_bonuses: "Передача [Concept( 'counties', 'графств' )|E] [Concept( 'commoners', 'простолюдинам' )|E] увеличивает [Concept( 'county_control', 'контроль' )|E] и дает получателю свойство «[GetTrait('peasant_leader').GetName( GetNullCharacter )]»"
  culture_parameter_better_spouses: "[skills|E] [Concept( 'spouse', 'супруга/супруги' )|El] от [Concept( 'councillor_tasks', 'задания советников' )|El]: #P +25%#!"
  culture_parameter_marriage_acceptance_bonus: "Принятие [Concept( 'agent', 'заговорщика' )|E]: #P +10#!"
- culture_parameter_tribal_holding_fort_level_in_jungle_bonus: "[fort_level|E] для [Concept( 'tribes', 'племен' )|E] в джунглях: [fort_level_i]#P +[EmptyScope.ScriptValue('tribal_holding_fort_level_in_jungle_bonus_value')|0]#!"
- culture_parameter_castle_holding_fort_level_in_jungle_bonus: "[fort_level|E] для [Concept( 'castles', 'замков' )|E] в джунглях: [fort_level_i]#P +[EmptyScope.ScriptValue('castle_holding_fort_level_in_jungle_bonus_value')|0]#!"
+ culture_parameter_tribal_holding_fort_level_in_jungle_bonus:0 "[fort_level|E] per level of #V $building_type_castle_01$#! in Jungle [terrain|E]: [fort_level_i]#P +[EmptyScope.ScriptValue('tribal_holding_fort_level_in_jungle_bonus_value')|0]#!"
+ culture_parameter_castle_holding_fort_level_in_jungle_bonus:0 "[fort_level|E] per level of #V $building_type_tribe_01$#! in Jungle [terrain|E]: [fort_level_i]#P +[EmptyScope.ScriptValue('castle_holding_fort_level_in_jungle_bonus_value')|0]#!"
+ culture_parameter_tribal_holding_stationed_bonus: "The #V $building_type_tribe_01$#! line of [buildings|E] provide additional [stationed|E] [men_at_arms|E] bonuses"
   
  culture_parameter_close_family_better_councillors: "Базовый прогресс и влияние [Concept( 'skill', 'навыков' )|E] на [councillor_tasks|El]: #P +10%#! для [Concept( 'close_family', 'близких родственников' )|E]"
  culture_parameter_close_family_better_court_positions: "[aptitude|E] [Concept( 'close_family', 'близких родственников' )|E] к [Concept( 'court_position', 'работе при дворе' )|E]: #P +20#!"
  culture_parameter_vassals_more_likely_accept_punishments: "Принятие [Concept( 'vassal', 'вассалами' )|E] законных наказаний для [Concept( 'criminals', 'преступников' )|E]: #P +20#!"
   
-  # Tradition effects - FP1 
+ # Tradition effects - FP1 
  culture_parameter_more_levies_from_coastal_counties: "Прибрежные [Concept( 'counties', 'графства' )|E] предоставляют больше [Concept( 'levies', 'ополченцев' )|E]"
  culture_parameter_less_levies_from_inland_counties: "Отрезанные от моря [Concept( 'counties', 'графства' )|E] предоставляют чуть меньше [Concept( 'levies', 'ополченцев' )|E]"
  culture_parameter_has_access_to_shieldmaidens: "[characters|E] этой [Concept( 'culture', 'культуры' )|E] могут получить свойство «[GetTrait('shieldmaiden').GetName(GetNullCharacter)]», если [Concept( 'gender_doctrines', 'доктрины' )|E] их [Concept( 'faith', 'конфессии' )|E] ущемляют представителей их пола"
@@ -731,7 +808,7 @@
  culture_parameter_craven_trait_costs_prestige: "[trait|E] «[GetTrait('craven').GetName(GetNullCharacter)]» снижает [prestige_i] [Concept( 'prestige', 'престиж' )|E]"
  culture_parameter_blademaster_traits_give_learning: "[traits|E] «[GetTrait('blademaster_1').GetName(GetNullCharacter)]», «[GetTrait('blademaster_2').GetName(GetNullCharacter)]» и «[GetTrait('blademaster_3').GetName(GetNullCharacter)]» повышают [Concept( 'learning', 'ученость' )|E]"
   
-  # Triggers and Tooltips 
+ # Triggers and Tooltips 
  CULTURE_IS_NOT_PRESENT_IN_REALM_FOR_HYBRIDIZATION: "Выбранной [Concept( 'culture', 'культуры' )|E] #bold нет#! ни в одном из [Concept( 'county', 'графств' )|E] вашей державы"
  CULTURE_IS_PARENT_CULTURE: "Ваша [culture|El] происходит из указанной культуры"
  CULTURE_IS_CHILD_CULTURE: "Указанная [culture|El] происходит из вашей культуры"
@@ -747,22 +824,22 @@
  TRADITION_ASTUTE_DIPLOMATS_ACCEPTANCE_MODIFIER: "[tradition|E] «$tradition_astute_diplomats_name$»: $VALUE|=+0$"
  CULTURE_HARD_TO_CONVERT_REASON: "[culture_tradition|E] «$tradition_zealous_people_name$»: $VALUE|=+0$"
  TRADITION_RELIGION_BLENDING_CONVERSION_MODIFIER: "[culture_tradition|E] «$tradition_religion_blending_name$»"
- TRADITION_HARDER_TO_CONVERT_CONVERSION_MODIFIER: "$CULTURE_HARD_TO_CONVERT_REASON$"
+ TRADITION_HARDER_TO_CONVERT_CONVERSION_MODIFIER:0 "$tradition_zealous_people_name$ [culture_tradition|E]"
  TRADITION_BREAKDOWN_LAW_REALM_SIZE_COST: "$KEY$: $VALUE|=-0$ #Weak ([traditions|E]: от #P -50%#!)#!"
   
  faith_conversion_cost_tradition: "Нынешние [traditions|E]"
  cheaper_tradition_from_faith: "Нынешняя [faith|E]"
   
  tradition_female_only_inheritance_requirements: "Вы должны следовать [Concept( 'faith', 'конфессии' )|E] с доктриной «[GetFaithDoctrine('doctrine_gender_female_dominated').GetBaseName]» или иметь одно из следующих [Concept( 'heritage', 'наследий' )|E]: #V $heritage_akan_name$ое#!, #V $heritage_west_african_name$ое#!, #V $heritage_senegambian_name$ое#! или #V $heritage_yoruba_name$ое#!"
- no_eunuch_in_realms: "У вас должен быть хотя бы один [vassal|El], [councillor|El] или [councillor|El] с [Concept( 'trait', 'особенностью' )|E] «[GetTrait('eunuch').GetName( GetNullCharacter )]»"
- no_eunuch_councillors_desc:0 "У вас нет [Concept( 'councillor', 'советника' )|E] с [Concept( 'trait', 'особенностью' )|E] «[GetTrait('eunuch').GetName( GetNullCharacter )]»"
+ no_eunuch_in_realms:1 "You must have at least one [vassal|E], [courtier|E], or [councillor|E], with the [GetTrait('eunuch_1').GetName( GetNullCharacter )] or [GetTrait('beardless_eunuch').GetName( GetNullCharacter )] [trait|E]"
+ no_eunuch_councillors_desc:0 "You do not have a [councillor|E] with the [GetTrait('eunuch_1').GetName( GetNullCharacter )] or [GetTrait('beardless_eunuch').GetName( GetNullCharacter )] [trait|E]"
  no_glory_legacy_2_perk: "[dynasty|E] не имеет [Concept( 'dynasty_perk', 'достоинства династии' )|E] «$glory_legacy_2_name$»"
  faith_not_allowed_holy_war_desc:0 "Ваша [Concept( 'faith', 'конфессия' )|E] запрещает [Concept( 'holy_wars', 'священные войны' )|E]"
  has_other_cultures_in_council_desc:0 "У вас не должно быть [Concept( 'councillors', 'советников' )|E] с [Concept( 'culture', 'культурой' )|E], отличной от вашей"
  20_percent_churches: "[culture|E] не имеет [Concept( 'temple', 'храмов' )|E] в #V 20%#! своих [Concept( 'counties', 'графств' )|E]"
  must_be_feudal_or_clan: "Ваше [government|El] должно быть [Concept( 'feudal', 'феодальным' )|E] или [Concept( 'clan', 'клановым' )|E]"
  only_one_marriage_tradition_allowed: "Допустим только один [Concept( 'marriage', 'брачный' )|E] [Concept( 'tradition', 'обычай' )|E]. Следующие варианты несовместимы: $tradition_monogamous_name$, $tradition_polygamous_name$ и $tradition_concubines_name$"
- no_warrior_culture: "«$tradition_fp3_beacon_of_learning_name$» несовместим с традицией «$tradition_warrior_culture$»"
+ no_warrior_culture: "$tradition_fp3_beacon_of_learning_name$ is incompatible with $tradition_warrior_culture_name$"
  no_philosopher_culture: "«$tradition_fp3_beacon_of_learning_name$» несовместим с традицией «$tradition_philosopher_culture_name$»"
 
  culture_in_winter_geographical_region_trigger_desc:0 "[culture|E] не распространена в [Concept( 'region', 'регионах' )|E], подверженных зимам"
@@ -796,9 +873,9 @@
  culture_not_warlike_trigger_desc:0 "[culture|E] обладает одной или несколькими [Concept( 'war', 'военными' )|E] [Concept( 'traditions', 'традициями' )|E]"
  rulers_following_different_faiths_trigger_desc:0 "У вас должно быть не менее #V 2#! [Concept( 'vassals', 'вассалов' )|E]-[Concept( 'faith', 'иноверцев' )|E] вашей [Concept( 'culture', 'культуры' )|E]"
   
-  # NOTE: when localising ethos stuff, try to use the order they appear in in 00_ethos.txt. This minimises overlap without us having to localise every possible variation. 
+ # NOTE: when localising ethos stuff, try to use the order they appear in in 00_ethos.txt. This minimises overlap without us having to localise every possible variation. 
   
-  # Single lines. 
+ # Single lines. 
  not_bellicose_desc:0 "[culture|E] не обладает [Concept( 'trait', 'свойством' )|E] «$ethos_bellicose_name$»"
  not_stoic_desc:0 "[culture|E] не обладает [Concept( 'trait', 'свойством' )|E] «$ethos_stoic_name$»"
  not_bureaucratic_desc:0 "[culture|E] не обладает [Concept( 'trait', 'свойством' )|E] «$ethos_bureaucratic_name$»"
@@ -808,7 +885,7 @@
  not_communal_desc:0 "[culture|E] не обладает [Concept( 'trait', 'свойством' )|E] «$ethos_communal_name$»"
  northern_germanic_heritage_trigger: "[culture|E] должна обладать северогерманским [Concept( 'heritage', 'наследием' )|E]"
   
-  # Double lines. 
+ # Double lines. 
  not_bellicose_or_communal_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$ или $ethos_communal_name$"
  not_bellicose_or_stoic_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$ или $ethos_stoic_name$"
  not_bellicose_or_bureaucratic_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$ или $ethos_bureaucratic_name$"
@@ -824,30 +901,38 @@
  requires_tribal_or_clan_government_trigger: "Вы не являетесь [Concept( 'tribal_government', 'племенем' )|E] или [Concept( 'clan_government', 'кланом' )|E]"
  not_stoic_or_courtly_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] «$ethos_stoic_name$» или «$ethos_courtly_name$»"
   
-  # Triple lines. 
+ # Triple lines. 
  turkic_or_mongolic_and_capital_in_steppe_trigger: "[culture|E] должна обладать тюркским или монгольским [Concept( 'heritage', 'наследием' )|E], а ваша столица должна располагаться в степи"
-  ## Bellicose. 
+ ## Bellicose. 
  not_bellicose_egalitarian_or_communal_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$, $ethos_egalitarian_name$ или $ethos_communal_name$"
  not_bellicose_egalitarian_or_courtly_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$, $ethos_egalitarian_name$ или $ethos_courtly_name$"
  not_bellicose_egalitarian_or_bureaucratic_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$, $ethos_egalitarian_name$ или $ethos_bureaucratic_name$"
  not_bureaucratic_egalitarian_or_stoic_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bureaucratic_name$, $ethos_stoic_name$ или $ethos_egalitarian_name$"
+ not_bellicose_egalitarian_or_stoic_desc:0 "The [culture|E] does not have the $ethos_bellicose_name$, $ethos_stoic_name$ or $ethos_egalitarian_name$ [ethos|E]"
  not_bellicose_stoic_or_communal_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$, $ethos_stoic_name$ или $ethos_communal_name$"
  not_bellicose_stoic_or_bureaucratic_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$, $ethos_stoic_name$ или $ethos_bureaucratic_name$"
  not_bellicose_courtly_or_communal_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$, $ethos_courtly_name$ или $ethos_communal_name$"
  not_bellicose_stoic_or_courtly_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$, $ethos_stoic_name$ или $ethos_courtly_name$"
  not_bellicose_spiritual_or_stoic_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$, $ethos_spiritual_name$ или $ethos_stoic_name$"
  not_bellicose_bureaucratic_or_spiritual_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$, $ethos_bureaucratic_name$ или $ethos_spiritual_name$"
+ not_bellicose_egalitarian_or_spiritual_desc: "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bellicose_name$, $ethos_egalitarian_name$ or $ethos_spiritual_name$"
+ ## Stoic. 
   
-  ## Stoic. 
-  
-  ## Bureaucratic. 
+ ## Bureaucratic. 
  not_bureaucratic_courtly_or_egalitarian_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bureaucratic_name$, $ethos_courtly_name$ или $ethos_egalitarian_name$"
  not_bureaucratic_spiritual_or_egalitarian_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bureaucratic_name$, $ethos_spiritual_name$ или $ethos_egalitarian_name$"
  not_bureaucratic_courtly_or_spiritual_desc: "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_bureaucratic_name$, $ethos_courtly_name$ или $ethos_spiritual_name$"
+ culture_parameter_can_adopt_administrative_government_as_kingdom_tier: "[SelectLocalization( HasDlcFeature( 'royal_court' ), 'can_adopt_administrative_government_as_kingdom_tier_text', '' )]"
+ can_adopt_administrative_government_as_kingdom_tier_text: "Rulers can adopt [administrative|E] [government|E] type as a [king|E] as well when they are [emperors|E]"
 
-  ## Spiritual. 
-  
-  ## Courtly. 
+ ## Spiritual. 
+ culture_parameter_ethos_spiritual_better_consult_the_skies: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'ethos_spiritual_better_consult_the_skies_effects', '' )]"
+ ethos_spiritual_better_consult_the_skies_effects: "$mpo_divination_decision$ [decision|E] has additional effects"
+ culture_parameter_ethos_spiritual_better_court_astrologers: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'ethos_spiritual_better_court_astrologers_effects', '' )]"
+ ethos_spiritual_better_court_astrologers_effects: "[characters|E] of this [culture|E] have increased $court_astrologer_court_position$ [aptitude|E]"
+
+
+ ## Courtly. 
  not_courtly_communal_or_spiritual_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_courtly_name$, $ethos_communal_name$ или $ethos_spiritual_name$"
  not_courtly_communal_or_stoic_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_courtly_name$, $ethos_communal_name$ или $ethos_stoic_name$"
  not_courtly_or_spiritual_desc:0 "[culture|E] не обладает [Concept( 'ethos', 'моральным принципом' )|E] $ethos_courtly_name$ или $ethos_spiritual_name$"
@@ -874,7 +959,7 @@
  ## Tradition Cost Modifier Descs 
  replacing_tradition_cost_penalty_desc:0 "Замена существующей [traditions|El] #weak (+[EmptyScope.ScriptValue('tradition_replacement_cost_factor_tooltip')|0]%)#!"
  winter_percentage_desc:0 "Менее #V 30%#! [Concept( 'counties', 'графств' )|E] этой [Concept( 'culture', 'культуры' )|E] располагается в [Concept( 'region', 'регионе' )|E], подверженном зимним морозам"
- sahara_percentage_desc:0 "Менее #V 30%#! [Concept( 'counties', 'графств' )|E] этой [Concept( 'culture', 'культуры' )|E] располагается в регионе [GetGeographicalRegion('world_africa_sahara').GetName]"
+ sahara_percentage_desc:0 "Менее #V 30%#! [Concept( 'counties', 'графств' )|E] этой [Concept( 'culture', 'культуры' )|E] располагается в регионе [GetGeographicalRegion('custom_sahara_proper').GetName]"
  forest_percentage_desc:0 "Менее #V 30%#! [Concept( 'counties', 'графств' )|E] этой [Concept( 'culture', 'культуры' )|E] располагается в лесах или тайге"
  mountain_percentage_desc:0 "Менее #V 30%#! [Concept( 'counties', 'графств' )|E] этой [Concept( 'culture', 'культуры' )|E] располагается в горах или пустынных горах"
  mountain_true_percentage_desc:0 "Менее #V 30%#! [Concept( 'counties', 'графств' )|E] этой [Concept( 'culture', 'культуры' )|E] располагается в гористой [Concept( 'terrain', 'местности' )|E]"
@@ -900,6 +985,7 @@
  culture_head_archers_desc:0 "У вас нет #V 800#! [Concept( 'archers', 'лучников' )|E]"
  culture_head_light_cavalry_desc:0 "У вас нет #V 500#! [Concept( 'light_cavalry', 'легких всадников' )|E]"
  culture_head_skirmishers_desc:0 "У вас нет #V 800#! [Concept( 'skirmishers', 'застрельщиков' )|E]"
+ culture_head_archer_cavalry_desc: "You do not have #V 600#! [archer_cavalry|E]"
  culture_head_has_elephants_desc:0 "У вас нет [Concept( 'regiment', 'полка' )|E] [Concept( 'elephant_cavalry', 'элефантерии' )|E]"
  turkic_or_mongolic_desc:0 "[culture|E] не обладает тюркским или монгольским [Concept( 'heritage', 'наследием' )|E]"
  iranian_desc:0 "[culture|E] не обладает иранским [Concept( 'heritage', 'наследием' )|E]"
@@ -928,11 +1014,12 @@
  rulers_with_adulterer_desc:0 "Не меньше #V 5#! [Concept( 'rulers', 'правителей' )|E] этой [Concept( 'culture', 'культуры' )|E] обладают [Concept( 'trait', 'свойством' )|E] «[GetTrait('adulterer').GetName( GetNullCharacter )]»"
  march_building_desc:0 "[culture|E] не распространена в [Concept( 'county', 'графстве' )|E] с [Concept( 'герцогской постройкой' )|E] #V $building_march_01$#!"
  rulers_with_reaver_desc:0 "[culture|E] не обладает #V 3#! [Concept( 'rulers', 'правителями' )|E] со [Concept( 'trait', 'свойством' )|E] «[GetTrait('reaver').GetName( GetNullCharacter )]»"
- rulers_with_poet_desc:0 "[culture|E] не обладает #V 3#! [Concept( 'rulers', 'правителями' )|E] со [Concept( 'trait', 'свойством' )|E] «[GetTrait('poet').GetName( GetNullCharacter )]»"
+ rulers_with_poet_desc:0 "[culture|E] не обладает #V 3#! [Concept( 'rulers', 'правителями' )|E] со [Concept( 'trait', 'свойством' )|E] «[GetTrait('lifestyle_poet').GetName( GetNullCharacter )]»"
  rulers_with_mystic_desc:0 "[culture|E] не обладает #V 3#! [Concept( 'rulers', 'правителями' )|E] со [Concept( 'trait', 'свойством' )|E] «[GetTrait('mystic_2').GetName( GetNullCharacter )]»"
  rulers_with_lifestyle_herbalist_desc:0 "[culture|E] не обладает #V 3#! [Concept( 'rulers', 'правителями' )|E] со [Concept( 'trait', 'свойством' )|E] «[GetTrait('lifestyle_herbalist').GetName( GetNullCharacter )]»"
  rulers_following_different_faiths_desc:0 "У вас должно быть не менее #V 5#! [Concept( 'vassals', 'вассалов' )|E]-[Concept( 'faith', 'иноверцев' )|E] вашей [Concept( 'culture', 'культуры' )|E]"
  culture_head_cavalry_desc:0 "У вас нет [Concept( 'regiment', 'полков' )|E] [Concept( 'light_cavalry', 'легкой' )|E], [Concept( 'heavy_cavalry', 'тяжелой конницы' )|E] или [Concept( 'archer_cavalry', 'конных лучников' )|E] числом равных #V 8#!"
+ culture_head_heavy_cavalry_desc: "You do not have a [regiment|E] of [heavy_cavalry|E] of at least #V 8#! in size"
  tradition_cultural_head_affinity_penalty_desc:0 "[culture_head|E] не обладает соответствующими [Concept( 'traits', 'свойствами' )|E]"
  tradition_cultural_head_trait_bonus: "[traits|E] [Concept( 'culture_head', 'культурного идеолога' )|E]"
  tradition_cultural_head_learning_penalty: "[culture_head|E] обладает низким [Concept( 'learning_skill', 'навыком учености' )|E]"
@@ -952,8 +1039,8 @@
  lack_iberian_heritage_or_language_penalty_desc:0 "[culture|E] не обладает $heritage_iberian_name$им [Concept( 'heritage', 'наследием ' )|E] #EMP и#! [culture_head|El] не знает $language_iberian_name$ [Concept( 'language', 'язык' )|E]"
  lack_martial_learning_or_chess_board_penalty_desc:0 "Ваш [Concept( 'martial', 'навык военного дела' )|E] ниже [EmptyScope.ScriptValue('very_high_skill_rating')|0], ваш [Concept( 'learning', 'навык учености' )|E] ниже [EmptyScope.ScriptValue('very_high_skill_rating')|0], и у вас нет [Concept( 'artifact', 'артефакта' )|E], позволяющего играть в [Concept( 'board_games', 'настольные игры' )|E]"
   
- culture_head_lacks_storytelling_traits_desc:0 "У вас нет [Concept( 'law', 'закона' )|E] «[GetTrait('poet').GetName( GetNullCharacter )]», «[GetTrait('arrogant').GetName( GetNullCharacter )]» или «[GetTrait('journaller').GetName( GetNullCharacter )]»"
- rulers_lacks_storytelling_traits_desc:0 "[culture|E] не имеет #V 5#! [Concept( 'rulers', 'правителей' )|E] со [Concept( 'traits', 'свойствами' )|E] «[GetTrait('poet').GetName( GetNullCharacter )]», «[GetTrait('arrogant').GetName( GetNullCharacter )]» или «[GetTrait('journaller').GetName( GetNullCharacter )]»"
+ culture_head_lacks_storytelling_traits_desc:0 "У вас нет [Concept( 'law', 'закона' )|E] «[GetTrait('lifestyle_poet').GetName( GetNullCharacter )]», «[GetTrait('arrogant').GetName( GetNullCharacter )]» или «[GetTrait('journaller').GetName( GetNullCharacter )]»"
+ rulers_lacks_storytelling_traits_desc:0 "[culture|E] не имеет #V 5#! [Concept( 'rulers', 'правителей' )|E] со [Concept( 'traits', 'свойствами' )|E] «[GetTrait('lifestyle_poet').GetName( GetNullCharacter )]», «[GetTrait('arrogant').GetName( GetNullCharacter )]» или «[GetTrait('journaller').GetName( GetNullCharacter )]»"
  culture_head_lacks_archer_maa_desc:0 "[culture_head|E] не имеет в своем распоряжении хотя бы [EmptyScope.ScriptValue('longbow_competitions_minimum_archer_maa_value')|0] [Concept( 'men_at_arms', 'профессиональных полков' )|E] [Concept( 'archer', 'лучников' )|E]"
  no_imprisoned_claimant_desc:0 "У вас [Concept( 'imprisoned', 'в плену' )|E] нет [Concept( 'claimant', 'претендентов' )|E] на один из ваших [Concept( 'titles', 'титулов' )|E]"
  no_prisoner_with_harsh_reason_desc:0 "У вас нет [Concept( 'prisoner', 'узников' )|E], которых можно законно [Concept( 'banish', 'изгнать' )|E] или [Concept( 'execute', 'казнить' )|E]"
@@ -1126,10 +1213,11 @@
  culture_tradition_events.0141.b.tt.success: "[mendicant_mystic.GetFirstNameNoTooltip] прислушивается к вам"
  culture_tradition_events.0141.b.tt.failure: "Ваша попытка проваливается"
  culture_tradition_events.0141.c: "Как же, [mendicant_mystic.GetFaith.HighGodName]! И сколько же войск может [mendicant_mystic.GetFaith.HighGodNameSheHe|U] выставить?"
-  
-  # TFE stuff idk where to put 
+
+ # TFE stuff idk where to put 
  culture_parameter_female_allowed_council: "Женщины могут назначаться [chancellors|E], [stewards|E] и [marshals|E] независимо от вероисповедания [doctrine|E]"
  culture_parameter_grandeur_from_script: "#P +1#! [court_grandeur|E] Базовый уровень на 50 округов, использующих этот скрипт"
+
  #EP2 Traditions 
  tradition_ep2_avid_falconers_name:0 "Avid Falconers"
  tradition_ep2_avid_falconers_desc:0 "The art of breeding, training, and hunting with raptors like falcons and hawks is one of most prestigious past-times among this culture's elite."
@@ -1141,9 +1229,24 @@
  culture_parameter_mountains_hunt_success_chance: "Increased [hunt_success_chance|E] in [GetTerrain( 'mountains' ).GetName] and [GetTerrain( 'desert_mountains' ).GetName]"
  culture_parameter_drylands_hunt_success_chance: "Increased [hunt_success_chance|E] in [GetTerrain( 'drylands' ).GetName] and [GetTerrain( 'desert' ).GetName]"
  culture_parameter_jungle_hunt_success_chance: "Increased [hunt_success_chance|E] in [GetTerrain( 'jungle' ).GetName]"
- culture_parameter_wetlands_hunt_success_chance: "Increased [hunt_success_chance|E] in [GetTerrain( 'wetlands' ).GetName] and [GetTerrain( 'wetlands' ).floodplains]"
-  
-  #BP2 Traditions 
+ culture_parameter_wetlands_hunt_success_chance: "Increased [hunt_success_chance|E] in [GetTerrain( 'wetlands' ).GetName] and [GetTerrain( 'floodplains' ).floodplains]"
+
+ can_host_joust_contests_name: "[GetCultureTradition('tradition_chanson_de_geste').GetName] or [GetCultureTradition('tradition_chivalry').GetName]"
+ 
+ #CE1 Traditions
+ tradition_ce1_ritual_washing_name: "Water Rituals"
+ tradition_ce1_ritual_washing_desc: "The purifying properties of water are an essential part of life for this culture and the ritual of ablution occupies a prominent position in their society."
+ culture_parameter_better_disease_resistance: "[characters|E] of this [culture|E] are less likely to get infected by [epidemics|E]"
+ doesnt_employ_court_physician_desc: "The [culture|E] does not have #high 5#! [rulers|E] employing a [GetCourtPositionType('court_physician_court_position').GetName()]"
+ cheaper_tradition_physician_or_whole_of_body: "You have the [GetTrait('lifestyle_physician').GetName( GetNullCharacter )] or [GetTrait('whole_of_body').GetName( GetNullCharacter )] [traits|E]"
+ cheaper_tradition_norse_washing: "$heritage_north_germanic_name$ [heritage|E]"
+ culture_parameter_always_unlock_legendary_hunting_lodge: "[SelectLocalization( HasDlcFeature( 'legends' ), 'culture_parameter_always_unlock_legendary_hunting_lodge_HAS_LEGENDS_DLC', 'culture_parameter_always_unlock_legendary_hunting_lodge_NO_LEGENDS_DLC' )]"
+ culture_parameter_always_unlock_legendary_hunting_lodge_NO_LEGENDS_DLC: ""
+ culture_parameter_always_unlock_legendary_hunting_lodge_HAS_LEGENDS_DLC: "[rulers|E] of this [culture|E] can always construct a $building_type_legendary_hunting_lodge$ after completing a [legend|E]"
+ culture_parameter_less_plague_spread_culture: "[characters|E] of this [culture|E] have a higher chance of [epidemics|E] not spreading into their lands"
+
+
+ #BP2 Traditions 
  tradition_noble_adoption_name:0 "Благородное усыновление"
  tradition_noble_adoption_desc:0 "В этом обществе распространена практика принятия сирот в благородные дома. Кровь соглашения для них важнее кровного родства."
  culture_parameter_allows_adoption: "[characters|E] этой [Concept( 'culture', 'культуры' )|E] могут предложить [Concept( 'adoption', 'усыновление' )|E] [Concept( 'children', 'детям' )|E], не являющимся родственниками кого-либо из действующих [Concept( 'rulers', 'правителей' )|E]"
@@ -1152,3 +1255,169 @@
  traditionalist_discount_desc:0 "[culture_head|E] направил эту [Concept( 'culture', 'культуру' )|E] на путь традиционализма"
  culture_parameter_more_hostage_acceptance: "[characters|E] этой [Concept( 'culture', 'культуры' )|E] более охотно отсылают, принимают и возвращают [Concept( 'hostages', 'заложников' )|E]"
  culture_parameter_more_hostage_acceptance_for_vassals: "[characters|E] этой [Concept( 'culture', 'культуры' )|E] более охотно отсылают, принимают и возвращают [Concept( 'hostages', 'заложников' )|E] своему [Concept( 'liege', 'сюзерену' )|E]"
+
+#EP3 Traditions
+ tradition_ep3_indomitable_azatani_name: "Indomitable Azatani"
+ tradition_ep3_indomitable_azatani_desc: "For this culture's fiercely proud nobles, riding down thunderously from their high strongholds, "The wound of a dagger heals, but that of a tongue — never!""
+ culture_parameter_house_hostility_more_common: "[rulers|E] act more aggressively against other [houses|E]"
+ culture_parameter_vassals_more_likely_to_refuse_demands: "[characters|E] are more likely to refuse [imprisonment|E], [retractions|E] and [revocations|E]"
+
+ tradition_ep3_audacious_cadets_name: "Audacious Cadets"
+ tradition_ep3_audacious_cadets_desc: "Restless throngs of younger sons define this culture. Bold and unscrupulous, these horsemen chase dreams of faraway adventure, of mercenary cruelties, and of glorious conquest."
+
+ culture_parameter_ambitious_trait_more_common: "The [GetTrait('ambitious').GetName( GetNullCharacter )] [trait|E] is more common"
+ culture_parameter_reduced_bodyguard_aptitude: "Reduced [GetCourtPositionType('bodyguard_court_position').GetName()] [aptitude|E]"
+
+ tradition_ep3_imperial_tagmata_name: "Imperial Tagmata"
+ tradition_ep3_imperial_tagmata_desc: "Elite, well-armored regiments form the backbone of this culture's military campaigns. Their haughty troops have little regard for petty warrior nobles and reckless acts of personal valor; instead, they honor discipline and the hallowed names of their units. #EMP Exkoubitoi! Scholai! Hikanatoi!#!"
+
+ domain_counties_with_stables_desc: "The [culture_head|E] does not hold #high 8#! [counties|E] with $building_type_stables_01$ built in one of their [holdings|E]"
+
+ tradition_ep3_roman_ceremonies_name: "Roman Ceremonies"
+ tradition_ep3_roman_ceremonies_desc: "The emperors of the past have bestowed this culture with lingering grandeur, spectacular rites, an awe for the imperial office... and a public life rich with unrest."
+
+ tradition_ep3_palace_politics_name: "Palace Politics"
+ tradition_ep3_palace_politics_desc: "Powerful eunuchs and silk-robed sycophants man a vast political apparatus, impressing with fineries, flattering with honors, and plotting viciously in the name of advancement."
+ culture_head_court_grandeur_desc: "The [culture_head|E] does not have a [court_grandeur_level|E] of #high 8#! or higher"
+ culture_parameter_unlock_akolouthos: "Can appoint the [GetCourtPositionType('akolouthos_court_position').GetName()] [court_position|E], when the Varangian Guard has been founded."
+
+ capital_province_development_level_desc: "The [culture_head|E]'s capital does not have a [county_development|E] of #high 30#! or higher"
+
+ culture_parameter_other_cultures_more_likely_to_hybridize: "Other-[culture|E] [rulers|E] are more likely to [hybridize|E] with this [culture|E]"
+ culture_parameter_estate_building_upgrade_development_gain: "Constructing or upgrading [estate_buildings|E] provides #P [EmptyScope.ScriptValue('cultivated_sophistication_development_gain')|=+0]#! [development_growth|E] to the [estate|E]'s [county|E]"
+
+ tradition_ep3_cultivated_sophistication_name: "Cultivated Sophistication"
+ tradition_ep3_cultivated_sophistication_desc: "Barbarians gaze in envy upon this culture's resplendent luxuries, their society's sophistication. Fueled by a sense of primacy, this culture rejects any contradictions that lie outside their cosmopolitan sphere of influence."
+ must_have_administrative_government_tt: "The [culture_head|E]'s [government|E] type must be [administrative|E]"
+
+ hosts_chariot_races_name: "[GetCultureTradition('tradition_ep3_roman_ceremonies').GetName]"
+ culture_parameter_hosts_chariot_races: "May host the [GetActivityType('activity_chariot_race').GetName] [activity|E] and hire both a [GetCourtPositionType('charioteer_court_position').GetName] and a [GetCourtPositionType('bookmaker_court_position').GetName]"
+ culture_parameter_unlock_voluntary_laampdom: "[SelectLocalization( HasDlcFeature( 'landless_playable' ), 'culture_parameter_unlock_voluntary_laampdom_DLC', 'culture_parameter_unlock_voluntary_laampdom_NO_DLC' )]"
+ culture_parameter_unlock_voluntary_laampdom_DLC: "Allows the [GetDecisionWithKey('become_landless_adventurer_decision').GetName] [decision|E]"
+ culture_parameter_unlock_voluntary_laampdom_NO_DLC: ""
+ unlock_voluntary_laampdom_name: "[GetCultureTradition('tradition_swords_for_hire').GetName], [GetCultureTradition('tradition_horse_lords').GetName], [GetCultureTradition('tradition_futuwaa').GetName], [GetCultureTradition('tradition_ep3_audacious_cadets').GetName], [GetCultureTradition('tradition_hird').GetName], [GetCultureTradition('tradition_caravaneers').GetName], [GetCultureTradition('tradition_diasporic').GetName], or [GetCultureTradition('tradition_fp1_coastal_warriors').GetName], [GetCultureTradition('tradition_migrations').GetName]"
+
+ unlock_junior_emperors_name: "[nominal_duumvirates|E]"
+ culture_parameter_unlock_junior_emperors: "[administrative|E] [emperors|E] may appoint one of their [children|E] as [junior_emperor|E], entering into a [nominal_duumvirate|E] until the $game_concept_child$ comes of age"
+ unlock_co_emperors_name: "[duumvirates|E]"
+ culture_parameter_unlock_co_emperors: "[administrative|E] [emperors|E] may enter into [duumvirates|E], voluntarily [sharing_power|E] with another [character|E] for powerful bonuses"
+ 
+ holds_triumphs_name: "Holds Triumphs"
+ culture_parameter_holds_triumphs: "Gain a [decision|E] to Hold a Triumph"
+
+ culture_parameter_farm_estates_pastures_unlock: "The construction of #V $building_pastures_04$#! [building|E] unlocks the first four tiers of #V $building_type_farm_estates_01$#! line of [buildings|E]"
+ culture_parameter_watermills_forestries_unlock: "The construction of #V $building_logging_camps_04$#! [building|E] unlocks the first four tiers of #V $building_type_watermills_01$#! line of [buildings|E]"
+ culture_parameter_windmills_hill_farms_unlock: "The construction of #V $building_hill_farms_04$#! [building|E] unlocks the first four tiers of #V $building_type_windmills_01$#! line of [buildings|E]"
+ culture_parameter_second_caravanserai: "A second #V $building_type_caravanserai_01$#! can be constructed in [counties|E] of this [culture|E]"
+
+ culture_parameter_family_castration: "Can use the $castrate_child_interaction$ [interaction|E]"
+
+ EVENT_BONUS_INTERMARRYING_ADMIN: "Longstanding ties between [houses|E]: $VALUE|+=0$"
+
+ culture_parameter_allows_noble_family_adoption: "[administrative|E] [noble_family|E] [house_heads|E] may use the #V $noble_family_adoption_interaction$#! [interaction|E]"
+
+ culture_parameter_much_more_likely_to_be_laamps: "[SelectLocalization( HasDlcFeature( 'landless_playable' ), 'culture_parameter_much_more_likely_to_be_laamps_DLC', 'culture_parameter_much_more_likely_to_be_laamps_NO_DLC' )]"
+ culture_parameter_much_more_likely_to_be_laamps_DLC: "[characters|E] are much more likely to become [adventurers|E]"
+ culture_parameter_much_more_likely_to_be_laamps_NO_DLC: ""
+ culture_parameter_more_likely_to_be_laamps: "[SelectLocalization( HasDlcFeature( 'landless_playable' ), 'culture_parameter_more_likely_to_be_laamps_DLC', 'culture_parameter_more_likely_to_be_laamps_NO_DLC' )]"
+ culture_parameter_more_likely_to_be_laamps_DLC: "[characters|E] are much more likely to become [adventurers|E]"
+ culture_parameter_more_likely_to_be_laamps_NO_DLC: ""
+
+ culture_parameter_frontier_themes_borrow_neighbor_troops: "Frontier Administration [governorships|E] may borrow the [title_men_at_arms|E] of non-Frontier neighbors"
+
+ culture_parameter_less_likely_to_culture_convert: "The #high Convert to Local Culture#! [decision|E] causes [stress|E] gain and is avoided by [rulers|E]"
+ culture_parameter_less_likely_to_promote_culture: "[rulers|E] will seldom use the #V $task_promote_culture$#! [councillor_task|E]"
+
+ culture_parameter_resistant_to_desert_privation: ""
+ culture_parameter_resistant_to_mountain_privation: ""
+ culture_parameter_resistant_to_winter_privation: ""
+
+ allows_brewery: "Unlocks the #color_white $building_type_breweries_01$#! line of [buildings|E]"
+ culture_parameter_allows_brewery: "$allows_brewery$ for [city_holdings|E]"
+ culture_parameter_brewery_farming_bonus: "The #color_white $building_type_cereal_fields_01$#! and #color_white $building_type_farm_estates_01$#! line of [buildings|E] provide [county_opinion|E] bonuses"
+ tradition_brewery_name: "Brewing Culture"
+ tradition_brewery_desc: "This culture has a culture where brewing and drinking alcohol is an important role both in festivities and in daily life."
+ culture_in_farm_or_mansion_count_desc: "The [culture|E] is not present in at least #V 5#! [counties|E] with a #color_white $building_type_cereal_fields_01$#! or #color_white $building_type_farm_estates_01$#! [building|E]"
+
+ can_appoint_chief_eunuch_name_tt: "[root_scope.GetCulture.GetName] [culture|E] has one of the followings [traditions|E]:\n\t$EFFECT_LIST_BULLET$[GetCultureTradition('tradition_court_eunuchs').GetName]\n\t$EFFECT_LIST_BULLET$[GetCultureTradition('tradition_byzantine_succession').GetName]\n\t$EFFECT_LIST_BULLET$[GetCultureTradition('tradition_ep3_palace_politics').GetName]"
+
+ #MPO
+ tradition_mpo_iron_cavalry_name: "Iron Cavalry"
+ tradition_mpo_iron_cavalry_desc: "Even horse peoples can be bested by cavalry clad head-to-hoof in lamellar plate. This culture has not only developed a taste for such expensive armament, but employs those born in the saddle — bow in hand — as its heavily armored riders."
+ culture_parameter_unlock_maa_cataphract_archers: "Can recruit [GetMaA('cataphract_archers').GetName] as [men_at_arms|E]"
+ 
+ tradition_mpo_wolves_of_the_deep_steppe_name: "Wolves of the Deep Steppe"
+ tradition_mpo_wolves_of_the_deep_steppe_desc: "Far from the touch of 'civilized' comforts, men live by what they can take, and dream of death on their horse's back. Weaker peoples are driven before these warriors."
+ culture_parameter_unlock_maa_mangudai: "Can recruit [GetMaA('mangudai').GetName] as [men_at_arms|E]"
+ 
+ tradition_mpo_northern_tribes_name: "Tribes of the North"
+ tradition_mpo_northern_tribes_desc: "This is one of the cultures known generally as the 'Forest People' to their southern neighbors. These northerners are in some places reputable hunters, in others fine river-fishers, sometimes iron-smelters, and often herders."
+ culture_parameter_unlock_maa_maturkan_warriors: "Can recruit [GetMaA('maturkan_warriors').GetName] as [men_at_arms|E]"
+ 
+ tradition_devoted_horsemanship_name: "Devoted Horsemanship"
+ tradition_devoted_horsemanship_desc: "Even palatial comforts cannot keep the people of this culture from the saddle. Wherever they find themselves, their herds are there too, and the horses are tended to with a careful eye."
+ 
+ inspired_by_culture_desc: "Inspired by [tradition|E]"
+ inspire_by_culture_tt: "[tradition_scope.GetName]:\n\t$BULLET$Cost of [tradition|E]: [prestige_i]#P -50%#!"
+
+ culture_parameter_metalworkers_internal_yurt_unlock: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_metalworkers_nomadic_desc', 'blank_line' )]"
+ culture_parameter_sorcerous_metallurgy_internal_yurt_unlock: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_sorcerous_metallurgy_nomadic_desc', 'blank_line' )]"
+ culture_parameter_nomadic_metal_artifact_unlock: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_nomadic_metal_nomadic_desc', 'blank_line' )]"
+ culture_parameter_zealous_people_internal_yurt_unlock: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_zealous_people_nomadic_desc', 'blank_line' )]"
+ culture_parameter_loyal_soldiers_internal_yurt_unlock: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_loyal_soldiers_nomadic_desc', 'blank_line' )]"
+ culture_parameter_nomadic_loyal_soldiers_obedience: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_nomadic_loyal_nomadic_desc', 'blank_line' )]"
+ culture_parameter_forbearing_internal_yurt_unlock: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_forbearing_nomadic_desc', 'blank_line' )]"
+ culture_parameter_stalwart_defenders_internal_yurt_unlock: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_stalwart_defenders_nomadic_desc', 'blank_line' )]"
+ culture_parameter_legalistic_internal_yurt_unlock: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_legalistic_nomadic_desc', 'blank_line' )]"
+ culture_parameter_forest_nomadic_cultrad_stationing_bonus: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_forest_nomadic_desc', 'blank_line' )]"
+ culture_parameter_hills_nomadic_cultrad_stationing_bonus: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_hills_nomadic_desc', 'blank_line' )]"
+ culture_parameter_mountains_nomadic_cultrad_stationing_bonus: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_mountains_nomadic_desc', 'blank_line' )]"
+ culture_parameter_desert_nomadic_cultrad_stationing_bonus: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_desert_nomadic_desc', 'blank_line' )]"
+ culture_parameter_skirmisher_nomadic_cultrad_stationing_bonus: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_skirmisher_nomadic_desc', 'blank_line' )]"
+ culture_parameter_formation_nomadic_cultrad_stationing_bonus: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_formation_nomadic_desc', 'blank_line' )]"
+ culture_parameter_stand_fight_nomadic_cultrad_stationing_bonus: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_stand_fight_nomadic_desc', 'blank_line' )]"
+ culture_parameter_hit_run_nomadic_cultrad_stationing_bonus: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_hit_run_nomadic_desc', 'blank_line' )]"
+ culture_parameter_horse_breeder_internal_yurt_unlock: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'cultrad_horse_breeder_nomadic_desc', 'blank_line' )]"
+
+ cultrad_metalworkers_nomadic_desc: "Unlocks the [GetDomicileBuilding('metalworkers_cultrad_yurt_01').GetName] [domicile_building_upgrade|E] for [GetGovernment( 'nomad_government' ).GetName] [domiciles|E]"
+ cultrad_sorcerous_metallurgy_nomadic_desc: "Unlocks the [GetDomicileBuilding('sorcerous_metallurgy_yurt_01').GetName] [domicile_building_upgrade|E] for [GetGovernment( 'nomad_government' ).GetName] [domiciles|E]"
+ cultrad_nomadic_metal_nomadic_desc: "Unlocks the #V $commission_artifact_decision$#! [decision|E] for metal [artifacts|E]"
+ cultrad_zealous_people_nomadic_desc: "Unlocks the [GetDomicileBuilding('zealous_people_yurt_01').GetName] [domicile_building_upgrade|E] for [GetGovernment( 'nomad_government' ).GetName] [domiciles|E]"
+ cultrad_loyal_soldiers_nomadic_desc: "Unlocks the [GetDomicileBuilding('loyal_soldiers_yurt_01').GetName] [domicile_building_upgrade|E] for [GetGovernment( 'nomad_government' ).GetName] [domiciles|E]"
+ cultrad_nomadic_loyal_nomadic_desc: "[characters|E] of this [culture|E] are more likely to become [obedient|E]"
+ cultrad_forbearing_nomadic_desc: "Unlocks the [GetDomicileBuilding('forbearing_yurt_01').GetName] [domicile_building_upgrade|E] for [GetGovernment( 'nomad_government' ).GetName] [domiciles|E]"
+ cultrad_stalwart_defenders_nomadic_desc: "Unlocks the [GetDomicileBuilding('stalwart_defenders_yurt_01').GetName] [domicile_building_upgrade|E] for [GetGovernment( 'nomad_government' ).GetName] [domiciles|E]"
+ cultrad_legalistic_nomadic_desc: "Unlocks the [GetDomicileBuilding('legalistic_yurt_01').GetName] [domicile_building_upgrade|E] for [GetGovernment( 'nomad_government' ).GetName] [domiciles|E]"
+ cultrad_forest_nomadic_desc: "Increased [stationed|E] [men_at_arms|E] bonuses for [nomads|E] in #V Forest#! and #V Taiga#! [terrain|E]"
+ cultrad_hills_nomadic_desc: "Increased [stationed|E] [men_at_arms|E] bonuses for [nomads|E] in #V Hills#! [terrain|E]"
+ cultrad_mountains_nomadic_desc: "Increased [stationed|E] [men_at_arms|E] bonuses for [nomads|E] in #V Mountains#! and #V Desert Mountains#! [terrain|E]"
+ cultrad_desert_nomadic_desc: "Increased [stationed|E] [men_at_arms|E] bonuses for [nomads|E] in #V Desert#! and #V Drylands#! [terrain|E]"
+ cultrad_skirmisher_nomadic_desc: "Increased [skirmishers|E] and [archers|E] [stationed|E] [men_at_arms|E] bonuses for [nomads|E]"
+ cultrad_formation_nomadic_desc: "Increased [stationed|E] [men_at_arms|E] bonuses for [nomads|E]"
+ cultrad_stand_fight_nomadic_desc: "Increased [stationed|E] [men_at_arms|E] [toughness|E] bonus for [nomads|E]"
+ cultrad_hit_run_nomadic_desc: "Increased [stationed|E] [men_at_arms|E] [damage|E] bonus for [nomads|E]"
+ cultrad_horse_breeder_nomadic_desc: "Unlocks the [GetDomicileBuilding('horse_breeder_yurt_01').GetName] [domicile_building_upgrade|E] for [GetGovernment( 'nomad_government' ).GetName] [domiciles|E]"
+
+
+ culture_parameter_better_herders_pasturalists: "$culture_parameter_ethos_communal_herders_bonus$"
+ culture_parameter_ethos_communal_herders_bonus: "[SelectLocalization( HasDlcFeature( 'khans_of_the_steppe' ), 'ethos_communal_herders_bonus_effects', '' )]"
+ ethos_communal_herders_bonus_effects: "[herders|E] have a higher $MOD_MONTHLY_COUNTY_FERTILITY_GROWTH$"
+
+ cultrad_not_nomadic_government_type: "Your [government|E] is [GetGovernment( 'nomad_government' ).GetName]"
+
+ mpo_northern_tribes_percentage_desc:0 "The [culture|E] does not have #V 50%#! of its [counties|E] with the #V $mpo_siberian_permafrost_modifier$#! [modifier|E]"
+ permafrost_feudal_ban: "Your [culture|E] has #V $tradition_mpo_northern_tribes_name$#! [culture_tradition|E]"
+ culture_parameter_permafrost_unlock_tribal_building: "[tribal|E] [building|E] upgrades do not require [innovations|E] in [counties|E] of this [culture|E] that have #V $mpo_siberian_permafrost_modifier$#! [modifier|E]"
+ culture_parameter_permafrost_cannot_become_feudal: "Can not take the #V Adopt Feudal Ways#! and #V Adopt Feudal Ways through Liege#! [decisions|E]"
+ culture_parameter_permafrost_modifier_mechanic: "[counties|E] of this [culture|E] start with #V $mpo_siberian_permafrost_modifier$#! [modifier|E] that reduces [development|E] and [control|E]. If the [holder|E] and [county|E] have [culture|E] with this [culture_tradition|E], #V $mpo_siberian_permafrost_modifier$#! does not lower [control|E] and provides bonuses."
+ culture_parameter_permafrost_modifier_removal_condition: "#V $mpo_siberian_permafrost_modifier$#! [modifier|E] can be removed by the #V $expand_the_steppe_decision_generic$#! [decision|E] or #V $feudalize_holding_interaction$#! [interaction|E]"
+ permafrost_modifier_removal_desc: "Removes #V $mpo_siberian_permafrost_modifier$#! from every [county|E] that has it"
+ culture_parameter_martial_traits_give_out_hcav_bonus: "[GetTrait('gallant').GetName( GetNullCharacter )], [GetTrait('overseer').GetName( GetNullCharacter )], and [GetTrait('strategist').GetName( GetNullCharacter )] [traits|E] provide bonuses to [heavy_cavalry|E] [men_at_arms|E]"
+ culture_parameter_stewardship_traits_give_out_cav_bonus: "[GetTrait('avaricious').GetName( GetNullCharacter )], [GetTrait('architect').GetName( GetNullCharacter )], and [GetTrait('administrator').GetName( GetNullCharacter )] [traits|E] provide bonuses to [light_cavalry|E], [heavy_cavalry|E], and [archer_cavalry|E] [men_at_arms|E]"
+
+ mpo_siberian_permafrost_modifier: "Siberian Permafrost"
+ mpo_siberian_permafrost_modifier_desc: "Soil frozen for milennia, no groundwater access, sparse vegetation. Terrain shifts every year due to repeated melting and refreezing. To make these lands their own, those who live here need centuries to adapt. Everybody, everything else will perish and join the ancient dead beneath the ice.\n\n#weak This modifier can be removed either by the #V $feudalize_holding_interaction$#! [interaction|E] or after conquering the whole North by the #V $expand_the_steppe_decision_generic$#! [decision|E] for the #V $dlc_mpo_steppe_siberia_further_expansion_tooltip$#! region#!\n\n"
+
+ mpo_siberian_permafrost_modifier_bad: "$mpo_siberian_permafrost_modifier$"
+ mpo_siberian_permafrost_modifier_bad_desc: "$mpo_siberian_permafrost_modifier$"
+ cannot_hybridize_northern_tribes: "The [tradition|E] #high $tradition_mpo_northern_tribes_name$#! cannot be picked for a [hybrid_culture|E]"

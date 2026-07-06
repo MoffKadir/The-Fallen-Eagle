@@ -1,5 +1,7 @@
 ﻿l_russian:
-  
+ activity_TFE_games_host_an_a: "$host_activity_a$"
+ activity_TFE_races_host_an_a: "$host_activity_a$"
+
  activity_TFE_games: "Гладиаторское состязание"
  activity_TFE_games_desc: "Проведение ludi (публичных игр) одновременно продемонстрирует мою власть и престиж, а также развлечёт местных жителей."
  activity_TFE_games_selection_tooltip: "Устроить захватывающие гладиаторские бои!\nПредполагаемые награды:\n$BULLET_WITH_TAB$Случайное количество [piety_i|E][Concept( 'piety', 'благочестия' )|E], [prestige_i|E][Concept( 'prestige', 'престижа' )|E] и [dynasty_prestige_i|E][Concept( 'dynasty_prestige', 'признания' )|E]\n$BULLET_WITH_TAB$Улучшение [Concept( 'county_opinion', 'мнения графства' )|E] в принимающем графстве."

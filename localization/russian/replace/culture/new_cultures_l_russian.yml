@@ -89,39 +89,63 @@
  sitonian_collective_noun:0 "Квенск"
  ####################à 
  # Latin cultures 
+
  illyro_roman:0 "Иллиро-римляне"
  illyro_roman_prefix:0 "Иллиро-римско"
  illyro_roman_collective_noun:0 "Иллиро-римск"
+
  hispano_roman:0 "Испано-римляне"
  hispano_roman_prefix:0 "Испано-римско"
  hispano_roman_collective_noun:0 "Испано-римск"
+
  gallo_roman:0 "Галло-римляне"
  gallo_roman_prefix:0 "Галло-римско"
  gallo_roman_collective_noun:0 "Галло-римск"
+
  afro_roman:0 "Афро-римляне"
  afro_roman_prefix:0 "Афро-римско"
  afro_roman_collective_noun:0 "Афро-римск"
+
  mauro_roman:0 "Мавро-римляне"
  mauro_roman_prefix:0 "Мавро-римско"
  mauro_roman_collective_noun:0 "Мавро-римск"
+
  britano_roman:0 "Британо-римляне"
  britano_roman_prefix:0 "Британо-римско"
  britano_roman_collective_noun:0 "Британо-римск"
+
+ helleno_roman:0 "Helleno-Roman"
+ helleno_roman_prefix:0 "Helleno-Romano"
+ helleno_roman_collective_noun:0 "Helleno-Romans"
+
  thracio_roman:0 "Фрако-римляне"
  thracio_roman_prefix:0 "Фрако-римско"
  thracio_roman_collective_noun:0 "Фрако-римск"
+
  dacio_roman:0 "Дако-римляне"
  dacio_roman_prefix:0 "Дако-римско"
  dacio_roman_collective_noun:0 "Дако-римск"
+
+ sardino_roman:0 "Sardino-Roman"
+ sardino_roman_prefix:0 "Sardino-Romano"
+ sardino_roman_collective_noun:0 "Sardino-Romans"
+
+ germano_roman:0 "Germano-Roman"
+ germano_roman_prefix:0 "Germano-Romano"
+ germano_roman_collective_noun:0 "Germano-Romans"
+
  rhaetian:0 "Ретийцы"
  rhaetian_prefix:0 "Рето"
  rhaetian_collective_noun:0 "Ретийск"
+
  rhaetio_roman:0 "Рето-римляне"
  rhaetio_roman_prefix:0 "Рето-римско"
  rhaetio_roman_collective_noun:0 "Рето-римск"
+
  etruscan:0 "Этруски"
  etruscan_prefix:0 "Этруско"
  etruscan_collective_noun:0 "Этруск"
+
  nuragic:0 "Нураги"
  nuragic_prefix:0 "Нураго"
  nuragic_collective_noun:0 "Нурагийск"
@@ -131,40 +155,110 @@
  hispanian_collective_noun:0 "Испанск"
 
  # Latin Divergents 
- balearic:0 "Балеарцы"
- balearic_prefix:0 "Балеаро"
- balearic_collective_noun:0 "Балеарск"
- galecian:0 "Галисийцы"
- galecian_prefix:0 "Галисийско"
- galecian_collective_noun:0 "Галисийск"
+
+ # Hispano-Roman
+
  lusitanian:0 "Лузитаны"
  lusitanian_prefix:0 "Лузитано"
  lusitanian_collective_noun:0 "Лузитанск"
+
  baetican:0 "Бетикцы"
  baetican_prefix:0 "Бетико"
  baetican_collective_noun:0 "Бетикск"
- #iberian:0 "Иберы"
+
+ mozarabic:0 "Mozarab"
+ mozarabic_prefix:0 "Mozarabo"
+ mozarabic_collective_noun:0 "Mozarabs"
+
+# Afro-Roman
+
+ african_romance:0 "African"
+ african_romance_prefix:0 "Afro"
+ african_romance_collective_noun:0 "Africans"
+
+# Mauro-Roman
+
+ mauritanian_romance:0 "Mauritanian"
+ mauritanian_romance_prefix:0 "Mauritano"
+ mauritanian_romance_collective_noun:0 "Mauritanians"
+
+# Rhaetio-Roman/Gallo-Roman
+
+ romansh:0 "Romansh"
+ romansh_prefix:0 "Romansho" #idk lmao
+ romansh_collective_noun:0 "Romansh"
+
+# Thracio-Roman
+
+ aromanian:0 "Aromanian"
+ aromanian_prefix:0 "Aromeno"
+ aromanian_collective_noun:0 "Aromanians"
+
+# Daco-Roman/Thracio-Roman
+
+ vlach:0 "Romanian"
+ vlach_prefix:0 "Romeno"
+ vlach_collective_noun:0 "Romanians"
+
+# Illyro-Roman
+
+ dalmatian:0 "Dalmatian"
+ dalmatian_prefix:0 "Dalmatio"
+ dalmatian_collective_noun:0 "Dalmatians"
+
+ pannonian_latin:0 "Pannonian"
+ pannonian_latin_prefix:0 "Pannono"
+ pannonian_latin_collective_noun:0 "Pannonians"
+
+# Unused
+ iberian:0 "Иберы"
  iberian_prefix:0 "Иберо"
  iberian_collective_noun:0 "Иберийск"
+
+ balearic:0 "Balearic"
+ balearic_prefix:0 "Balearo"
+ balearic_collective_noun:0 "Balearics"
+
+ galecian:0 "Galecian"
+ galecian_prefix:0 "Galecio"
+ galecian_collective_noun:0 "Galecians"
+
+# Gallo-Roman
+ gallian:0 "Gallian"
+ gallian_prefix:0 "Gallo"
+ gallian_collective_noun:0 "Gallians"
+
  armorican:0 "Арморикцы"
  armorican_prefix:0 "Арморикско"
  armorican_collective_noun:0 "Арморикск"
+
  germanian:0 "Германцы"
  germanian_prefix:0 "Германско"
  germanian_collective_noun:0 "Германск"
- #Defined elsewhere
+
+# Britano-Roman
+ britanian:0 "Britannian"
+ britanian_prefix:0 "Britano"
+ britanian_collective_noun:0 "Britannians"
+
+ caledonian:0 "Caledonian"
+ caledonian_prefix:0 "Caledo"
+ caledonian_collective_noun:0 "Caledonians"
+
+ hibernian:0 "Hibernian"
+ hibernian_prefix:0 "Hiberno"
+ hibernian_collective_noun:0 "Hibernians"
+
+
+# Unused
  #helvetian:0 "Гельветы"
  #helvetian_prefix:0 "Гельвето"
  #helvetian_collective_noun:0 "Гельветск"
+
  aquitan:0 "Аквитаны"
  aquitan_prefix:0 "Аквитано"
  aquitan_collective_noun:0 "Аквитанск"
- gallian:0 "Галлийцы"
- gallian_prefix:0 "Галлийско"
- gallian_collective_noun:0 "Галлийск"
- britanian:0 "Британцы"
- britanian_prefix:0 "Британско"
- britanian_collective_noun:0 "Британск"
+
 
  aegyptian:0 "Египтяне"
  aegyptian_prefix:0 "Египетско"
@@ -233,9 +327,9 @@
  venedian_prefix:0 "Вистуловенедо"
  venedian_collective_noun:0 "Висло-венедск"
 
- wendish:0 "Лехиты"
- wendish_prefix:0 "Лехито"
- wendish_collective_noun:0 "Лехитск"
+ wendish:0 "Wendish"
+ wendish_prefix:0 "Wendo"
+ wendish_collective_noun:0 "Wends"
 
  castran:0 "Галлецийцы"
  castran_prefix:0 "Галлецийско"
@@ -321,17 +415,17 @@
  gothic_prefix:0 "Готско"
  gothic_collective_noun:0 "Готск"
   
- gothonic:0 "Вельбары"
- gothonic_prefix:0 "Вельбарско"
- gothonic_collective_noun:0 "Вельбарск"
+ gothonic:0 "Gothonic"
+ gothonic_prefix:0 "Gotho"
+ gothonic_collective_noun:0 "Goths"
 
  varinian:0 "Варины"
  varinian_prefix:0 "Варинско"
  varinian_collective_noun:0 "Варинск"
 
- przeworsk:0 "Пшеворцы"
- przeworsk_prefix:0 "Пшеворско"
- przeworsk_collective_noun:0 "Пшеворск"
+ przeworsk:0 "Lugian"
+ przeworsk_prefix:0 "Lugio"
+ przeworsk_collective_noun:0 "Lugian"
 
  tavastian:0 "Емь"
  tavastian_prefix:0 "Емьско"
@@ -343,6 +437,9 @@
  garamantian:0 "Гараманты"
  garamantian_prefix:0 "Гарамантско"
  garamantian_collective_noun:0 "Гарамантск"
+ laguatan:0 "Laguatan"
+ laguatan_prefix:0 "Laguato"
+ laguatan_collective_noun:1 "Laguatans"
  maurian:0 "Мавры"
  maurian_prefix:0 "Мавро"
  maurian_collective_noun:0 "Маврск"
@@ -499,6 +596,10 @@
  south_arabian:0 "Южные арабы"
  south_arabian_prefix:0 "Южно-арабско"
  south_arabian_collective_noun:0 "Южно-арабск"
+ oman:0 "Omani"
+ oman_prefix:0 "Omani"
+ oman_collective_noun:0 "Omanis"
+
 
  hebrew:0 "Иудеи"
  hebrew_prefix:0 "Иудейско"
@@ -575,9 +676,6 @@
  kwarezmian:0 "Хорезмийцы"
  kwarezmian_prefix:0 "Хорезмо"
  kwarezmian_collective_noun:0 "Хорезмийск"
- bactrian:0 "Бактрийцы"
- bactrian_prefix:0 "Бактрийско"
- bactrian_collective_noun:0 "Бактрийск"
  wusun:0 "Усуни"
  wusun_prefix:0 "Усуно"
  wusun_collective_noun:0 "Усунск"
@@ -642,6 +740,9 @@
  tuareg:0 "Туареги"
  tuareg_prefix:0 "Туарего"
  tuareg_collective_noun:0 "Туарегск"
+ etsi:0 "Etsi"
+ etsi_prefix:0 "Etsi"
+ etsi_collective_noun:0 "Etsi"
  sanhaja:0 "Санхаджи"
  sanhaja_prefix:0 "Санхаджо"
  sanhaja_collective_noun:0 "Санхаджийск"
@@ -666,8 +767,8 @@
  horse_prefix:0 "Лошадо"
  horse_collective_noun:0 "Лошадск"
  helleno_roman_name:0 "Эллино-римляне"
- helleno_roman_prefix:0 "Элинно-римско"
- helleno_roman_collective_noun:0 "Эллино-римск"
+ #helleno_roman_prefix:0 "Элинно-римско"
+ #helleno_roman_collective_noun:0 "Эллино-римск"
  hiberno_roman_name:0 "Иберо-римляне"
  hiberno_roman_prefix:0 "Иберо-римско"
  hiberno_roman_collective_noun:0 "Иберо-римск"
@@ -677,9 +778,9 @@
  caledo_roman_name:0 "Каледо-римляне"
  caledo_roman_prefix:0 "Каледо-римско"
  caledo_roman_collective_noun:0 "Каледо-римск"
- germano_roman_name:0 "Германо-римляне"
- germano_roman_prefix:0 "Германо-римско"
- germano_roman_collective_noun:0 "Германо-римск"
+ #germano_roman_name:0 "Германо-римляне"
+ #germano_roman_prefix:0 "Германо-римско"
+ #germano_roman_collective_noun:0 "Германо-римск"
  franco_roman_name:0 "Франко-римляне"
  franco_roman_prefix:0 "Франко-римско"
  franco_roman_collective_noun:0 "Франко-римск"
@@ -874,12 +975,12 @@
  vedda_prefix:0 "Веддо"
 
 
- heritage_semitic_name:0 "Семитская"
+ #heritage_syriac_name:0 "Семитская"
 
 
- noba:0 "Нобатейцы"
- noba_collective_noun:0 "Нобатейск"
- noba_prefix:0 "Нобато"
+ noba:0 "Makha" # Nobataean
+ noba_collective_noun:0 "Makha" # Nobataeans
+ noba_prefix:0 "Makha" # Nobataean
 
  meroitic:0 "Мероиты"
  meroitic_collective_noun:0 "Мероитск"
@@ -916,8 +1017,35 @@
  harla_collective_noun:0 "Харланск"
  harla_prefix:0 "Харло"
 
+ sidama:0 "Sidama"
+ sidama_prefix:0 "Sidama"
+ sidama_collective_noun:0 "Sidama"
+ aari:0 "Aari"
+ aari_prefix:0 "Aari"
+ aari_collective_noun:0 "Aari"
+ oromo:0 "Oromo"
+ oromo_collective_noun:0 "Oromos"
+ oromo_prefix:0 "Oromo"
+ oropom:0 "Oropom"
+ oropom_collective_noun:0 "Oropom"
+ oropom_prefix:0 "Oropom"
+
+ lydian:0 "Lydian"
+ lydian_prefix:0 "Lydio"
+ lydian_collective_noun:0 "Lydians"
+
+ chaldean:0 "Chaldean"
+ chaldean_prefix:0 "Chaldo"
+ chaldean_collective_noun:0 "Chaldeans"
+
+ yueban:0 "Yueban"
+ yueban_prefix:0 "Yueban"
+ yueban_collective_noun:0 "Yueban"
+
  #History loc 
- hispano_roman_history_loc:0 "Возникла из #L [CULTURE.GetCollectiveNoun]ой#! и культур кельтиберского [Concept( 'heritage', 'наследия' )|E] в 220 году до н.э."
+ germano_roman_history_loc:0 "Formed from [CULTURE.GetName] and several Germanic cultures in the year [DATE.GetYear]"
+ romansh_history_loc:0 "Formed from [CULTURE.GetName] and Rhaetian [TARGET_CULTURE.GetCollectiveNoun] in the year [DATE.GetYear]"
+ hispano_roman_history_loc:0 "Formed from [CULTURE.GetName] and several cultures of $celtiberian_group$ [heritage|E] in the year [DATE.GetYear]"
  gallo_roman_history_loc:0 "Возникла при смешении #L [CULTURE.GetCollectiveNoun]ой#! и #L [TARGET_CULTURE.GetCollectiveNoun]ой#! культур в 58 году до н.э."
  afro_roman_history_loc:0 "Возникла при смешении #L [CULTURE.GetCollectiveNoun]ой#! и #L [TARGET_CULTURE.GetCollectiveNoun]ой#! культур в 146 году до н.э."
  russian_history_loc:0 "Возникла из #L [CULTURE.GetCollectiveNoun]ой#! и нескольких культур восточно-славянского [Concept( 'heritage', 'наследия' )|E] в [DATE.GetYear] году"
@@ -952,3 +1080,6 @@
  pactyan_history_loc:0 "Возникла из мятежных племен на горных границах Ирана и Индии в 4 веке н.э."
  tujue_history_loc:0 "Возникла при смешении тюркских племен с [CULTURE.GetCollectiveNoun]им народом в Северном Китае."
  ferghanan_history_loc:0 "Возникла при смешении [CULTURE.GetCollectiveNoun]ой и [TARGET_CULTURE.GetCollectiveNoun]ой культур в Фергане в первом тысячелетии до н.э."
+ kemetic_history_loc:0 "Formed from Pharaonic-era [CULTURE.GetName] culture"
+ sumpa_history_loc:0 "Formed from Tibetanized [CULTURE.GetCollectiveNoun]"
+ yueban_history_loc:0 "Formed from Northern [CULTURE.GetCollectiveNoun] fleeing westward in the 1st century AD"
