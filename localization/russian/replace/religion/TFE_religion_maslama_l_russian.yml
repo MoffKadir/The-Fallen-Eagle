@@ -1,0 +1,13 @@
+﻿l_english:
+
+ maslama_religion:0 "Maslamism"
+ maslama_religion_adj:0 "Maslamist"
+ maslama_religion_adherent:0 "Maslamist"
+ maslama_religion_adherent_plural:0 "Maslamists"
+ maslama_religion_desc:0 "The followers of the Prophet Maslama believe he, like the Prophet Muhammed, received revelations from God, but that the Quraysh tribe and Muslims, who call Maslama by the diminutive “Musaylima” transgressed their station. Maslama stressed the importance of loyalty to tribal alliance, of an ascetic lifestyle refraining from excessive pleasure, and purportedly performed many miracles."
+
+ maslama_faith:0 "Maslamism"
+ maslama_faith_adj:0 "Maslamist"
+ maslama_faith_adherent:0 "Maslamist"
+ maslama_faith_adherent_plural:0 "Maslamists"
+ maslama_faith_desc:0 "$maslama_religion_desc$"

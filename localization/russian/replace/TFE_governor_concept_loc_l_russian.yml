@@ -1,0 +1,13 @@
+﻿l_english:
+ TFE_VICARIUS_CONCEPT:0 "[vicarius|E]"
+ TFE_VICARIUS_CONCEPT_NO_TOOLTIP:0 "$game_concept_vicarius$"
+ TFE_VICARIUS_CONCEPT_POSSESSIVE_NO_TOOLTIP:0 "$game_concept_vicarius$'"
+ TFE_PRAESES_CONCEPT:0 "[praeses|E]"
+ TFE_PRAESES_CONCEPT_NO_TOOLTIP:0 "$game_concept_praeses$"
+ TFE_PRAESES_CONCEPT_POSSESSIVE_NO_TOOLTIP:0 "$game_concept_praeses$'"
+ TFE_CURATOR_CONCEPT:0 "[curator|E]"
+ TFE_CURATOR_CONCEPT_NO_TOOLTIP:0 "$game_concept_curator$"
+ TFE_CURATOR_CONCEPT_POSSESSIVE_NO_TOOLTIP:0 "$game_concept_curator$'s"
+ TFE_VICARII_CONCEPT:0 "[vicarii|E]"
+ TFE_PRAESIDES_CONCEPT:0 "[praesides|E]"
+ TFE_CURATORES_CONCEPT:0 "[curators|E]"

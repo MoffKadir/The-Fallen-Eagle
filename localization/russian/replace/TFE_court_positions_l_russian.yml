@@ -1,0 +1,11 @@
+﻿l_russian:
+ COURT_POSITION_CATEGORY_MISSIONARY:0 "Миссионеры"
+
+ head_missionary: "Главный миссионер"
+ head_missionary_employer_custom_effect_description: "Отправляется на задания по обращению других народов и [Concept('rulers', 'правителей')|E] в вашу [Concept('faith', 'конфессию')|E]; у главных миссионеров повышен шанс на обращение цели"
+ head_missionary_desc: "Отправляется на задания по обращению других народов и [Concept('rulers', 'правителей')|E] в вашу [Concept('faith', 'конфессию')|E]; у главных миссионеров повышен шанс на обращение цели"
+ missionary: "Миссионер"
+ missionary_employer_custom_effect_description: "Отправляется на задания по обращению других народов и [Concept('rulers', 'правителей')|E] в вашу [Concept('faith', 'конфессию')|E]"
+ missionary_desc: "Отправляется на задания по обращению других народов и [Concept('rulers', 'правителей')|E] в вашу [Concept('faith', 'конфессию')|E]"
+
+ eparch_court_position: "Urban Prefect"

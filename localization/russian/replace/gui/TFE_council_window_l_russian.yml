@@ -1,0 +1,7 @@
+﻿l_english:
+ # Override TGP-DLC celestial council section headers for the FE Roman
+ # Imperial council. The ministry layout is FE-gated to Roman/celestial
+ # emperors (empire-tier primary) — celestial-gov empires aren't part of
+ # FE's playable scope, so renaming both headers globally is safe.
+ CELESTIAL_MINISTRY_HEADER_DEP: "Sacred Consistory"
+ CELESTIAL_MINISTRY_HEADER_MIN: "Palatine Bureaus"

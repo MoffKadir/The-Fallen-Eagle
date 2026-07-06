@@ -1,0 +1,62 @@
+﻿l_english:
+ 
+ # 361 Landless Titles
+ c_nf_TFE_valentinianus: "$dynn_Valentinianus$ Family"
+ c_nf_TFE_valentinianus_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_iovianus: "$dynn_Iovianus$ Family"
+ c_nf_TFE_iovianus_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_memmius: "$dynn_Memmius$ Family"
+ c_nf_TFE_memmius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_ablabius: "$dynn_Ablabius$ Family"
+ c_nf_TFE_ablabius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ 
+ # 395 Landless Titles
+ c_nf_TFE_gabinius: "$dynn_Gabinius$ Family"
+ c_nf_TFE_gabinius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_rufinus: "$dynn_Rufinus$ Family"
+ c_nf_TFE_rufinus_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_philippus: "$dynn_flaviusprefect$ Family"
+ c_nf_TFE_philippus_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_gaudentius: "$dynn_aetius$ Family"
+ c_nf_TFE_gaudentius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_constantius: "$dynn_Constantius$ Family"
+ c_nf_TFE_constantius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_valerius: "$dynn_Valerius$ Family"
+ c_nf_TFE_valerius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_symmachus: "$dynn_Symmachi$ Family"
+ c_nf_TFE_symmachus_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_constantinus: "$dynn_Constantinus$ Family"
+ c_nf_TFE_constantinus_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+
+ # 476 Landless Titles
+ c_nf_TFE_iustinianus: "$dynn_justinianline$ Family"
+ c_nf_TFE_iustinianus_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_pompeius: "$dynn_Pompeius$ Family"
+ c_nf_TFE_pompeius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_sabinianus: "$dynn_Sabinianus$ Family"
+ c_nf_TFE_sabinianus_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_theodosius: "$dynn_Theodosian$ Family"
+ c_nf_TFE_theodosius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_theodosius_west: "$dynn_Theodosian$ Family"
+ c_nf_TFE_theodosius_west_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_areobindus: "$dynn_Areobindus$ Family"
+ c_nf_TFE_areobindus_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_procopius: "$dynn_Procopius$ Family"
+ c_nf_TFE_procopius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_nepos_02: "$dynn_Nepos$ Family"
+ c_nf_TFE_nepos_02_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_syagri_06: "$dynn_Syagri$ Family"
+ c_nf_TFE_syagri_06_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ 
+ # 532 Landless Titles
+ c_nf_TFE_anicius: "$dynn_Anicii$ Family"
+ c_nf_TFE_anicius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_acacius: "$dynn_Acacius$ Family"
+ c_nf_TFE_acacius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ c_nf_TFE_masuna: "$dynn_masuna$ Family"
+ c_nf_TFE_masuna_article: "$DEFAULT_TITLE_NAME_ARTICLE$"
+ 
+ # 632 Landless Titles
+
+ c_nf_TFE_heraclius: "$dynn_Herakleios$ Family"
+ c_nf_TFE_heraclius_article: "$DEFAULT_TITLE_NAME_ARTICLE$"

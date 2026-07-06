@@ -1,0 +1,11 @@
+﻿l_english:
+ # Override vanilla diarch rank prefix for Roman Imperial Caesars. FE's
+ # tfe_caesar_diarchy and tfe_junior_caesar_diarchy set the diarchy-type
+ # hidden parameters diarchy_type_is_co_emperorship / _is_junior_emperorship,
+ # so the engine pulls the vanilla rank loc — which the Roman flavorization
+ # would otherwise rewrite into "Co-Augustus" / "Nominal Co-Augustus". Force
+ # "Caesar" to match FE's intended Caesar-rank semantics.
+ co_emperorship_diarch_title:9 "Caesar"
+ junior_emperorship_diarch_title:9 "Caesar"
+ game_concept_co_emperor:9 "Caesar"
+ game_concept_co_emperors:9 "Caesars"

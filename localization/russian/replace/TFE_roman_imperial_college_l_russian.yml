@@ -1,0 +1,11 @@
+﻿l_english:
+ # Imperial College — confederation entity name (renders as map label
+ # and confederation tooltip header in the confederations map mode).
+ TFE_imperial_college_name: "Roman Empire"
+ TFE_imperial_college_name_short: "Roman Empire"
+ TFE_imperial_college_desc: "The Imperial College is the collective body of co-Augusti who co-rule the Roman Empire. Each Augustus rules an autonomous portion of the realm; together they constitute the Imperium."
+
+ # Applied to ERE (e_byzantium) when the College has dissolved leaving
+ # one sole Augustus. Reverts to the default "Eastern Roman Empire" loc
+ # the moment the College re-forms (TFE_form / TFE_add reset the name).
+ TITLE_ROMAN_EMPIRE_SOLE_AUGUSTUS: "Roman Empire"
