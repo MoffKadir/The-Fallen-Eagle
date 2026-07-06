@@ -1,4 +1,4 @@
-﻿l_english:
+﻿l_russian:
 
  TFE_post_roman_devastation:1 "Post-Roman Devastation"
  TFE_post_roman_devastation_desc:1 "With the failure of any polity to unify or at least rebuild parts of [GetGeographicalRegion('TFE_italian_struggle_region').GetName] following the collapse of Roman authority in the region, standards of living and political stability have all but evaporated here."

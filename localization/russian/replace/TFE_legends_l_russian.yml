@@ -1,4 +1,4 @@
-﻿l_english:
+﻿l_russian:
 
  # Struggle
  eastern_iranian_struggle_ender_name: "The Fate of [GetGeographicalRegion('TFE_eastern_iranian_struggle_region').GetNameNoTooltip|U]"

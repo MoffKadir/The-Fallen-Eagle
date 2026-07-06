@@ -1,4 +1,4 @@
-﻿l_english:
+﻿l_russian:
  gallic_empire.0001.t:0 "The Gallic Roman Empire Reforged"
  gallic_empire.0001.desc:0 "Once again, the eagle has risen from the ashes. The [tfe_augustus_empire_title.GetName] thrives under [founder.GetTitledFirstName]'s name. My rule stretches from the ancient imperial seat of [GetTitleByKey('c_trier').GetName] and the loyal strongholds of [GetTitleByKey('d_valois').GetName], down the vital river valleys to the Mediterranean ports of [GetTitleByKey('d_provence').GetName] and the wealthy estates of [GetTitleByKey('d_aquitaine').GetName]. The provinces of Gaul are united once more, and from this reclaimed heartland, I shall defend civilization and forge a new Roman destiny in the West."
  gallic_empire.0001.a:0 "Roma Invicta!"

@@ -1,5 +1,5 @@
 ﻿#TFE: Changed Justinian Text.
-l_english: 
+l_russian: 
  ep3_emperor_yearly.8000.t: "Sharing the Load"
  ep3_emperor_yearly.8000.intro_byz: "[ROOT.Char.GetCapitalLocation.GetBaronyNameExplicitlyNoTooltip], the imperishable light of the empire, strains in these trying times."
  ep3_emperor_yearly.8000.intro: "[ROOT.Char.GetCapitalLocation.GetBaronyNameExplicitlyNoTooltip], our great capital, groans under the weight of [ROOT.Char.GetPrimaryTitle.GetNameNoTierPossessiveNoTooltip] many demands on its people."

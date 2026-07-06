@@ -1,4 +1,4 @@
-﻿l_english:
+﻿l_russian:
  tfe_roman_golden_era.0001.t:0 "Pax Romana"
  tfe_roman_golden_era.0001.desc:0 "I am the sole Emperor of [GetTitleByKey('h_roman_empire').GetName], undivided, divinely-ordained, unarguable. The armies parade in [ROOT.Char.GetCapitalLocation.GetNameNoTooltip], the Senate votes me the laurels, the populous celebrates my arrival, our rivals shiver, the world watches in awe.\n\nIt is done, the Empire is one. Indivisible. Inseparable. Eternal."
  tfe_roman_golden_era.0001.a.christian:0 "Unus Deus, Una Ecclesia, Unum Imperium." #for chad christian emperors

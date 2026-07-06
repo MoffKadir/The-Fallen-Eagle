@@ -1,4 +1,4 @@
-﻿l_english:
+﻿l_russian:
  tfe_send_imperial_treasury_aid:0 "Send Imperial Treasury Aid"
  tfe_send_imperial_treasury_aid_desc:0 "Aid [recipient.GetShortUIName] by providing much needed [treasury|E] from Our imperial fisc."
  tfe_send_imperial_treasury_aid_notification:0 "[actor.GetTitledFirstName] has sent Us a subsidy from the imperial fisc."

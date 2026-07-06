@@ -1,4 +1,4 @@
-﻿l_english:
+﻿l_russian:
  # Override vanilla diarch rank prefix for Roman Imperial Caesars. FE's
  # tfe_caesar_diarchy and tfe_junior_caesar_diarchy set the diarchy-type
  # hidden parameters diarchy_type_is_co_emperorship / _is_junior_emperorship,
